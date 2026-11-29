@@ -58,7 +58,7 @@ A geração gratuita usa o modo básico. Os créditos e planos exigidos pelos de
 
 ## 🏷️ Explorar por categoria
 
-[Todos (248)](README.md#all-cases) · [GIF e animação (90)](README.md#category-gif-animation) · [Personagens e consistência (40)](README.md#category-characters-consistency) · [Pôsteres e tipografia (35)](README.md#category-posters-typography) · [Imagens de marcas e produtos (23)](README.md#category-brand-products) · [Infográficos (21)](README.md#category-infographics) · [SVG e recursos de design (17)](README.md#category-svg-design-assets) · [Anotações e edições pontuais (14)](README.md#category-markup-edits) · [Interiores e arquitetura (8)](README.md#category-interiors-architecture)
+[Todos (261)](README.md#all-cases) · [GIF e animação (90)](README.md#category-gif-animation) · [Pôsteres e tipografia (48)](README.md#category-posters-typography) · [Personagens e consistência (40)](README.md#category-characters-consistency) · [Imagens de marcas e produtos (23)](README.md#category-brand-products) · [Infográficos (21)](README.md#category-infographics) · [SVG e recursos de design (17)](README.md#category-svg-design-assets) · [Anotações e edições pontuais (14)](README.md#category-markup-edits) · [Interiores e arquitetura (8)](README.md#category-interiors-architecture)
 
 <a id="contents"></a>
 
@@ -156,10 +156,10 @@ curl https://api.openai.com/v1/images/generations \
 | --- | --- |
 | 📝 Total de prompts | **156** |
 | ⭐ Destaques | **12** |
-| 🗂️ Materiais no CMS | **119** |
-| 🔄 Última atualização | **2026-11-28 UTC 16:53:38** |
+| 🗂️ Materiais no CMS | **132** |
+| 🔄 Última atualização | **2026-11-29 UTC 01:15:52** |
 
-<!-- cms-stats 119 2026-11-28T16:53:38Z -->
+<!-- cms-stats 132 2026-11-29T01:15:52Z -->
 
 <a id="featured"></a>
 
@@ -537,28 +537,28 @@ As prévias de vídeo mostram o primeiro quadro; abra o arquivo vinculado para v
 
 ## 📋 Todos os casos
 
-Esta edição localizada inclui a visão geral traduzida, o início rápido da API, estatísticas em tempo real e todos os casos em destaque. Para evitar duplicar prompts em inglês sem tradução em 14 arquivos, navegue pelo índice completo de 248 casos por categoria abaixo ou abra a galeria web localizada.
+Esta edição localizada inclui a visão geral traduzida, o início rápido da API, estatísticas em tempo real e todos os casos em destaque. Para evitar duplicar prompts em inglês sem tradução em 14 arquivos, navegue pelo índice completo de 261 casos por categoria abaixo ou abra a galeria web localizada.
 
 | Categoria | Casos | Explorar exemplos |
 | --- | ---: | --- |
 | GIF e animação | **90** | [Ler em inglês](README.md#category-gif-animation) |
+| Pôsteres e tipografia | **48** | [Ler em inglês](README.md#category-posters-typography) |
 | Personagens e consistência | **40** | [Ler em inglês](README.md#category-characters-consistency) |
-| Pôsteres e tipografia | **35** | [Ler em inglês](README.md#category-posters-typography) |
 | Imagens de marcas e produtos | **23** | [Ler em inglês](README.md#category-brand-products) |
 | Infográficos | **21** | [Ler em inglês](README.md#category-infographics) |
 | SVG e recursos de design | **17** | [Ler em inglês](README.md#category-svg-design-assets) |
 | Anotações e edições pontuais | **14** | [Ler em inglês](README.md#category-markup-edits) |
 | Interiores e arquitetura | **8** | [Ler em inglês](README.md#category-interiors-architecture) |
 
-**[👉 Ver a coleção completa em inglês (todos os 248 casos) →](README.md#all-cases)**
+**[👉 Ver a coleção completa em inglês (todos os 261 casos) →](README.md#all-cases)**
 
 [Abrir a galeria web Raphael em português ↗](https://raphael.app/pt/gpt-image-2-6-prompts?utm_source=github&utm_medium=repository&utm_campaign=gpt_image_2_6_launch&utm_content=localized_all_cases&utm_term=pt-BR)
 
 <a id="cms-latest"></a>
 
-## 🆕 Adicionado recentemente (119)
+## 🆕 Adicionado recentemente (132)
 
-[Adicionado recentemente (119) →](README.md#cms-latest)
+[Adicionado recentemente (132) →](README.md#cms-latest)
 
 <a id="using"></a>
 
