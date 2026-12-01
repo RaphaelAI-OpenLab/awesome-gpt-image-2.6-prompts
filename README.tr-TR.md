@@ -58,7 +58,7 @@ Neden web sitesinde oluşturmalısınız?
 
 ## 🏷️ Kategoriye göre göz atın
 
-[Tümü (323)](README.md#all-cases) · [GIF ve animasyon (90)](README.md#category-gif-animation) · [Afişler ve tipografi (82)](README.md#category-posters-typography) · [Karakterler ve tutarlılık (48)](README.md#category-characters-consistency) · [Marka ve ürün görselleri (31)](README.md#category-brand-products) · [SVG ve tasarım varlıkları (28)](README.md#category-svg-design-assets) · [İnfografikler (21)](README.md#category-infographics) · [İşaretleme ve hedefli düzenlemeler (14)](README.md#category-markup-edits) · [İç mekân ve mimari (9)](README.md#category-interiors-architecture)
+[Tümü (351)](README.md#all-cases) · [GIF ve animasyon (90)](README.md#category-gif-animation) · [Afişler ve tipografi (88)](README.md#category-posters-typography) · [Karakterler ve tutarlılık (49)](README.md#category-characters-consistency) · [Marka ve ürün görselleri (42)](README.md#category-brand-products) · [SVG ve tasarım varlıkları (36)](README.md#category-svg-design-assets) · [İnfografikler (21)](README.md#category-infographics) · [İşaretleme ve hedefli düzenlemeler (16)](README.md#category-markup-edits) · [İç mekân ve mimari (9)](README.md#category-interiors-architecture)
 
 <a id="contents"></a>
 
@@ -156,10 +156,10 @@ curl https://api.openai.com/v1/images/generations \
 | --- | --- |
 | 📝 Toplam istem | **156** |
 | ⭐ Öne çıkanlar | **12** |
-| 🗂️ CMS materyal sayısı | **194** |
-| 🔄 Son güncelleme | **2026-12-01 UTC 02:03:25** |
+| 🗂️ CMS materyal sayısı | **222** |
+| 🔄 Son güncelleme | **2026-12-01 UTC 22:39:08** |
 
-<!-- cms-stats 194 2026-12-01T02:03:25Z -->
+<!-- cms-stats 222 2026-12-01T22:39:08Z -->
 
 <a id="featured"></a>
 
@@ -537,28 +537,28 @@ Video önizlemeleri ilk sabit karedir; hareketi görmek için bağlantılı dosy
 
 ## 📋 Tüm örnekler
 
-Bu yerelleştirilmiş sürüm çevrilmiş genel bakışı, API hızlı başlangıcını, canlı istatistikleri ve öne çıkan tüm örnekleri içerir. Çevrilmemiş İngilizce istemlerin 14 dosyada tekrarlanmasını önlemek için aşağıdaki kategorilerden tüm 323 örneğe geçin veya yerelleştirilmiş web galerisini açın.
+Bu yerelleştirilmiş sürüm çevrilmiş genel bakışı, API hızlı başlangıcını, canlı istatistikleri ve öne çıkan tüm örnekleri içerir. Çevrilmemiş İngilizce istemlerin 14 dosyada tekrarlanmasını önlemek için aşağıdaki kategorilerden tüm 351 örneğe geçin veya yerelleştirilmiş web galerisini açın.
 
 | Kategori | Örnek sayısı | Örnekleri incele |
 | --- | ---: | --- |
 | GIF ve animasyon | **90** | [İngilizce okuyun](README.md#category-gif-animation) |
-| Afişler ve tipografi | **82** | [İngilizce okuyun](README.md#category-posters-typography) |
-| Karakterler ve tutarlılık | **48** | [İngilizce okuyun](README.md#category-characters-consistency) |
-| Marka ve ürün görselleri | **31** | [İngilizce okuyun](README.md#category-brand-products) |
-| SVG ve tasarım varlıkları | **28** | [İngilizce okuyun](README.md#category-svg-design-assets) |
+| Afişler ve tipografi | **88** | [İngilizce okuyun](README.md#category-posters-typography) |
+| Karakterler ve tutarlılık | **49** | [İngilizce okuyun](README.md#category-characters-consistency) |
+| Marka ve ürün görselleri | **42** | [İngilizce okuyun](README.md#category-brand-products) |
+| SVG ve tasarım varlıkları | **36** | [İngilizce okuyun](README.md#category-svg-design-assets) |
 | İnfografikler | **21** | [İngilizce okuyun](README.md#category-infographics) |
-| İşaretleme ve hedefli düzenlemeler | **14** | [İngilizce okuyun](README.md#category-markup-edits) |
+| İşaretleme ve hedefli düzenlemeler | **16** | [İngilizce okuyun](README.md#category-markup-edits) |
 | İç mekân ve mimari | **9** | [İngilizce okuyun](README.md#category-interiors-architecture) |
 
-**[👉 İngilizce tam koleksiyonu görüntüle (tüm 323 örnek) →](README.md#all-cases)**
+**[👉 İngilizce tam koleksiyonu görüntüle (tüm 351 örnek) →](README.md#all-cases)**
 
 [Raphael Türkçe web galerisini aç ↗](https://raphael.app/tr/gpt-image-2-6-prompts?utm_source=github&utm_medium=repository&utm_campaign=gpt_image_2_6_launch&utm_content=localized_all_cases&utm_term=tr-TR)
 
 <a id="cms-latest"></a>
 
-## 🆕 Son eklenenler (194)
+## 🆕 Son eklenenler (222)
 
-[Son eklenenler (194) →](README.md#cms-latest)
+[Son eklenenler (222) →](README.md#cms-latest)
 
 <a id="using"></a>
 
