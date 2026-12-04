@@ -58,7 +58,7 @@
 
 ## 🏷️ श्रेणी के अनुसार देखें
 
-[सभी (402)](README.md#all-cases) · [पोस्टर और टाइपोग्राफ़ी (127)](README.md#category-posters-typography) · [GIF और ऐनिमेशन (90)](README.md#category-gif-animation) · [पात्र और एकरूपता (56)](README.md#category-characters-consistency) · [ब्रांड और उत्पाद के दृश्य (45)](README.md#category-brand-products) · [SVG और डिज़ाइन संसाधन (38)](README.md#category-svg-design-assets) · [इन्फ़ोग्राफ़िक्स (21)](README.md#category-infographics) · [चिह्नांकन और लक्षित संपादन (16)](README.md#category-markup-edits) · [आंतरिक सज्जा और वास्तुकला (9)](README.md#category-interiors-architecture)
+[सभी (436)](README.md#all-cases) · [पोस्टर और टाइपोग्राफ़ी (137)](README.md#category-posters-typography) · [GIF और ऐनिमेशन (90)](README.md#category-gif-animation) · [पात्र और एकरूपता (75)](README.md#category-characters-consistency) · [ब्रांड और उत्पाद के दृश्य (48)](README.md#category-brand-products) · [SVG और डिज़ाइन संसाधन (40)](README.md#category-svg-design-assets) · [इन्फ़ोग्राफ़िक्स (21)](README.md#category-infographics) · [चिह्नांकन और लक्षित संपादन (16)](README.md#category-markup-edits) · [आंतरिक सज्जा और वास्तुकला (9)](README.md#category-interiors-architecture)
 
 <a id="contents"></a>
 
@@ -156,10 +156,10 @@ curl https://api.openai.com/v1/images/generations \
 | --- | --- |
 | 📝 कुल प्रॉम्प्ट | **156** |
 | ⭐ चुनिंदा | **12** |
-| 🗂️ CMS सामग्री की संख्या | **273** |
-| 🔄 अंतिम अपडेट | **2026-12-04 UTC 01:05:22** |
+| 🗂️ CMS सामग्री की संख्या | **307** |
+| 🔄 अंतिम अपडेट | **2026-12-04 UTC 13:53:55** |
 
-<!-- cms-stats 273 2026-12-04T01:05:22Z -->
+<!-- cms-stats 307 2026-12-04T13:53:55Z -->
 
 <a id="featured"></a>
 
@@ -537,28 +537,28 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 
 ## 📋 सभी उदाहरण
 
-इस स्थानीयकृत संस्करण में अनुवादित परिचय, API क्विकस्टार्ट, लाइव आँकड़े और सभी चुनिंदा उदाहरण शामिल हैं। 14 फ़ाइलों में अनूदित न हुए अंग्रेज़ी प्रॉम्प्ट की पुनरावृत्ति से बचने के लिए नीचे श्रेणी के अनुसार सभी 402 उदाहरण देखें या स्थानीयकृत वेब गैलरी खोलें।
+इस स्थानीयकृत संस्करण में अनुवादित परिचय, API क्विकस्टार्ट, लाइव आँकड़े और सभी चुनिंदा उदाहरण शामिल हैं। 14 फ़ाइलों में अनूदित न हुए अंग्रेज़ी प्रॉम्प्ट की पुनरावृत्ति से बचने के लिए नीचे श्रेणी के अनुसार सभी 436 उदाहरण देखें या स्थानीयकृत वेब गैलरी खोलें।
 
 | श्रेणी | उदाहरण | उदाहरण देखें |
 | --- | ---: | --- |
-| पोस्टर और टाइपोग्राफ़ी | **127** | [अंग्रेज़ी में पढ़ें](README.md#category-posters-typography) |
+| पोस्टर और टाइपोग्राफ़ी | **137** | [अंग्रेज़ी में पढ़ें](README.md#category-posters-typography) |
 | GIF और ऐनिमेशन | **90** | [अंग्रेज़ी में पढ़ें](README.md#category-gif-animation) |
-| पात्र और एकरूपता | **56** | [अंग्रेज़ी में पढ़ें](README.md#category-characters-consistency) |
-| ब्रांड और उत्पाद के दृश्य | **45** | [अंग्रेज़ी में पढ़ें](README.md#category-brand-products) |
-| SVG और डिज़ाइन संसाधन | **38** | [अंग्रेज़ी में पढ़ें](README.md#category-svg-design-assets) |
+| पात्र और एकरूपता | **75** | [अंग्रेज़ी में पढ़ें](README.md#category-characters-consistency) |
+| ब्रांड और उत्पाद के दृश्य | **48** | [अंग्रेज़ी में पढ़ें](README.md#category-brand-products) |
+| SVG और डिज़ाइन संसाधन | **40** | [अंग्रेज़ी में पढ़ें](README.md#category-svg-design-assets) |
 | इन्फ़ोग्राफ़िक्स | **21** | [अंग्रेज़ी में पढ़ें](README.md#category-infographics) |
 | चिह्नांकन और लक्षित संपादन | **16** | [अंग्रेज़ी में पढ़ें](README.md#category-markup-edits) |
 | आंतरिक सज्जा और वास्तुकला | **9** | [अंग्रेज़ी में पढ़ें](README.md#category-interiors-architecture) |
 
-**[👉 अंग्रेज़ी में पूरा संग्रह देखें (सभी 402 उदाहरण) →](README.md#all-cases)**
+**[👉 अंग्रेज़ी में पूरा संग्रह देखें (सभी 436 उदाहरण) →](README.md#all-cases)**
 
 [Raphael हिंदी वेब गैलरी खोलें ↗](https://raphael.app/hi/gpt-image-2-6-prompts?utm_source=github&utm_medium=repository&utm_campaign=gpt_image_2_6_launch&utm_content=localized_all_cases&utm_term=hi-IN)
 
 <a id="cms-latest"></a>
 
-## 🆕 हाल में जोड़े गए (273)
+## 🆕 हाल में जोड़े गए (307)
 
-[हाल में जोड़े गए (273) →](README.md#cms-latest)
+[हाल में जोड़े गए (307) →](README.md#cms-latest)
 
 <a id="using"></a>
 
