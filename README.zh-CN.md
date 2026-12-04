@@ -54,7 +54,7 @@
 
 ## 🏷️ 按分类浏览
 
-[全部 (436)](#all-cases) · [海报与文字排版 (137)](#category-posters-typography) · [GIF 与动画 (90)](#category-gif-animation) · [角色与一致性 (75)](#category-characters-consistency) · [品牌与商品 (48)](#category-brand-products) · [SVG 与设计素材 (40)](#category-svg-design-assets) · [信息图 (21)](#category-infographics) · [标注与局部编辑 (16)](#category-markup-edits) · [室内与建筑 (9)](#category-interiors-architecture)
+[全部 (443)](#all-cases) · [海报与文字排版 (139)](#category-posters-typography) · [GIF 与动画 (90)](#category-gif-animation) · [角色与一致性 (75)](#category-characters-consistency) · [品牌与商品 (49)](#category-brand-products) · [SVG 与设计素材 (43)](#category-svg-design-assets) · [信息图 (22)](#category-infographics) · [标注与局部编辑 (16)](#category-markup-edits) · [室内与建筑 (9)](#category-interiors-architecture)
 
 <a id="contents"></a>
 
@@ -152,10 +152,10 @@ curl https://api.openai.com/v1/images/generations \
 | --- | --- |
 | 📝 提示词总数 | **156** |
 | ⭐ 精选 | **12** |
-| 🗂️ CMS 素材总数 | **307** |
-| 🔄 最后更新 | **2026年12月4日星期五 UTC 13:53:55** |
+| 🗂️ CMS 素材总数 | **314** |
+| 🔄 最后更新 | **2026年12月4日星期五 UTC 23:15:08** |
 
-<!-- cms-stats 307 2026-12-04T13:53:55Z -->
+<!-- cms-stats 314 2026-12-04T23:15:08Z -->
 
 <a id="featured"></a>
 
@@ -807,10 +807,11 @@ n=10
 
 ---
 
-#### CMS 素材总数 (40)
+#### CMS 素材总数 (41)
 
 | 收录日期 | 案例 | 作者 | 原始来源 |
 | --- | --- | --- | --- |
+| 2026-12-04 | [浅景深电影感人像](cases/cms-94ab1507/README.zh-CN.md) | [@Naiknelofar788](https://x.com/Naiknelofar788) | [原帖](https://x.com/Naiknelofar788/status/2128350572583813383) · [R2](https://awesome.raphael.app/materials/5deea061-1358-43c8-8c09-ff1f383f56ed.jpg) |
 | 2026-12-04 | [照片与动漫插画剪贴簿（二）](cases/cms-8af5ccb1/README.zh-CN.md) | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [原帖](https://x.com/Goodmanprotocol/status/2128733725215392128) · [R2](https://awesome.raphael.app/materials/c9eb19c9-abf2-48bd-b871-de8b93a27585.jpg) |
 | 2026-12-04 | [照片与动漫插画剪贴簿（一）](cases/cms-313dff49/README.zh-CN.md) | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [原帖](https://x.com/Goodmanprotocol/status/2128733725215392128) · [R2](https://awesome.raphael.app/materials/bc423981-9ad8-41d7-87d7-1dab790504a4.jpg) |
 | 2026-12-04 | [千禧年闪光自拍三联照](cases/cms-9ffa0396/README.zh-CN.md) | [@mehvishs25](https://x.com/mehvishs25) | [原帖](https://x.com/mehvishs25/status/2128496854652654044) · [R2](https://awesome.raphael.app/materials/189acb9a-4d08-42d3-9acd-f2635fe2ed1c.jpg) |
@@ -1168,10 +1169,12 @@ n=6，9:16竪版。
 
 ---
 
-#### CMS 素材总数 (128)
+#### CMS 素材总数 (130)
 
 | 收录日期 | 案例 | 作者 | 原始来源 |
 | --- | --- | --- | --- |
+| 2026-12-04 | [复古欧洲城市旅行海报（二）](cases/cms-03844ac6/README.zh-CN.md) | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [原帖](https://x.com/Goodmanprotocol/status/2128870427217039678) · [R2](https://awesome.raphael.app/materials/404789b7-ce0f-4048-acb6-3239f45a47e3.jpg) |
+| 2026-12-04 | [复古欧洲城市旅行海报（一）](cases/cms-71e8f221/README.zh-CN.md) | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [原帖](https://x.com/Goodmanprotocol/status/2128870427217039678) · [R2](https://awesome.raphael.app/materials/0243491a-2a3f-4ddd-a72f-16121a33ef0d.jpg) |
 | 2026-12-04 | [金色流体环绕的面部精华广告](cases/cms-2bcb8ee1/README.zh-CN.md) | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [原帖](https://x.com/Goodmanprotocol/status/2128373584649478603) · [R2](https://awesome.raphael.app/materials/42df5ffd-54ee-4469-8e85-bb8566dc5c85.jpg) |
 | 2026-12-04 | [棱镜色散角色肖像（6）](cases/cms-860c3fc8/README.zh-CN.md) | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126253744048554148) · [R2](https://awesome.raphael.app/materials/0157ee38-799c-48ba-9036-337239faacb7.jpg) |
 | 2026-12-04 | [棱镜色散角色肖像（5）](cases/cms-a595a4dc/README.zh-CN.md) | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126253744048554148) · [R2](https://awesome.raphael.app/materials/bf7ee307-c97a-4c09-bbf8-70043845604a.jpg) |
@@ -1566,10 +1569,11 @@ Avoid clip art, stock photography, gradients, shadows, decorative elements, or a
 
 ---
 
-#### CMS 素材总数 (13)
+#### CMS 素材总数 (14)
 
 | 收录日期 | 案例 | 作者 | 原始来源 |
 | --- | --- | --- | --- |
+| 2026-12-04 | [四种灭绝级事件的几何图解](cases/cms-475bc38d/README.zh-CN.md) | [@Gdgtify](https://x.com/Gdgtify) | [原帖](https://x.com/Gdgtify/status/2128860124328628695) · [R2](https://awesome.raphael.app/materials/e716503f-1883-431f-8433-b7fe8760f064.jpg) |
 | 2026-11-27 | [粉色郁金香的象征解剖海报](cases/cms-8214056c/README.zh-CN.md) | [@Just_sharon7](https://x.com/Just_sharon7) | [原帖](https://x.com/Just_sharon7/status/2124546208442069073) · [R2](https://awesome.raphael.app/materials/0badfded-0b01-4367-b106-e71e410130ee.jpg) |
 | 2026-11-27 | [卡通小熊蛋糕的象征解剖海报](cases/cms-67afca68/README.zh-CN.md) | [@Just_sharon7](https://x.com/Just_sharon7) | [原帖](https://x.com/Just_sharon7/status/2124546208442069073) · [R2](https://awesome.raphael.app/materials/37fc3a69-110f-4973-9870-86a5847aafef.jpg) |
 | 2026-11-27 | [香蕉树的象征解剖海报](cases/cms-5b569108/README.zh-CN.md) | [@Just_sharon7](https://x.com/Just_sharon7) | [原帖](https://x.com/Just_sharon7/status/2124546208442069073) · [R2](https://awesome.raphael.app/materials/9daec806-f749-4b32-be9d-5a921e92c837.jpg) |
@@ -3139,10 +3143,13 @@ Place the UI mockup in an iPhone frame.
 
 ---
 
-#### CMS 素材总数 (36)
+#### CMS 素材总数 (39)
 
 | 收录日期 | 案例 | 作者 | 原始来源 |
 | --- | --- | --- | --- |
+| 2026-12-04 | [复古拍立得旅行拼贴（三）](cases/cms-4f6073db/README.zh-CN.md) | [@Naiknelofar788](https://x.com/Naiknelofar788) | [原帖](https://x.com/Naiknelofar788/status/2128720834676359525) · [R2](https://awesome.raphael.app/materials/677746f6-163c-43db-a5b4-de42add68f4c.jpg) |
+| 2026-12-04 | [复古拍立得旅行拼贴（二）](cases/cms-44d1468e/README.zh-CN.md) | [@Naiknelofar788](https://x.com/Naiknelofar788) | [原帖](https://x.com/Naiknelofar788/status/2128720834676359525) · [R2](https://awesome.raphael.app/materials/3cfb5122-46b6-4f6f-b2d9-014674837b39.jpg) |
+| 2026-12-04 | [复古拍立得旅行拼贴（一）](cases/cms-c12313f6/README.zh-CN.md) | [@Naiknelofar788](https://x.com/Naiknelofar788) | [原帖](https://x.com/Naiknelofar788/status/2128720834676359525) · [R2](https://awesome.raphael.app/materials/70f69b16-5f59-4270-bd4b-b5a8b698bcfe.jpg) |
 | 2026-12-04 | [童话雪城插画（二）](cases/cms-a81c4e1d/README.zh-CN.md) | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [原帖](https://x.com/Goodmanprotocol/status/2128802440434852109) · [R2](https://awesome.raphael.app/materials/decc42f1-d3a4-4fda-97db-77863674b409.jpg) |
 | 2026-12-04 | [童话雪城插画（一）](cases/cms-58f48154/README.zh-CN.md) | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [原帖](https://x.com/Goodmanprotocol/status/2128802440434852109) · [R2](https://awesome.raphael.app/materials/3fa65165-b28f-401f-a475-f3796f6dd8f6.jpg) |
 | 2026-12-02 | [外滩与东方明珠的上海水彩明信片](cases/cms-8fa1d5db/README.zh-CN.md) | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [原帖](https://x.com/Goodmanprotocol/status/2120574272011993514) · [R2](https://awesome.raphael.app/materials/6ad1c354-0634-4ac7-bb03-dd1bc7f6e356.jpg) |
@@ -6760,89 +6767,89 @@ Raphael web UI · GPT Image 2.6 Sunburst · 2026-11-13
 
 <a id="cms-latest"></a>
 
-## 🆕 最近收录 (307)
+## 🆕 最近收录 (314)
 
 由 GitHub Actions 从 Directus CMS 自动拉取至 `content/cms-materials.json`。图片均使用第一方 R2 外链加载不撑爆仓库，每条素材都在 `cases/cms-*/` 生成独立详情页。
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-a81c4e1d/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/decc42f1-d3a4-4fda-97db-77863674b409.jpg" alt="童话雪城插画（二）" width="360" /></a><br /><strong><a href="cases/cms-a81c4e1d/README.zh-CN.md">童话雪城插画（二）</a></strong><br /><sub>SVG 与设计素材 · 2026-12-04 · @Goodmanprotocol</sub><br /><sub>UNIVERSAL PROMPT — A MAGICAL WINTER WONDERLAND | WHIMSICAL ILLUSTRATED STORYBOOK CITYSCAPE  Create a breathtaking, highly detailed, whims…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-58f48154/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/3fa65165-b28f-401f-a475-f3796f6dd8f6.jpg" alt="童话雪城插画（一）" width="360" /></a><br /><strong><a href="cases/cms-58f48154/README.zh-CN.md">童话雪城插画（一）</a></strong><br /><sub>SVG 与设计素材 · 2026-12-04 · @Goodmanprotocol</sub><br /><sub>UNIVERSAL PROMPT — A MAGICAL WINTER WONDERLAND | WHIMSICAL ILLUSTRATED STORYBOOK CITYSCAPE  Create a breathtaking, highly detailed, whims…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-475bc38d/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/e716503f-1883-431f-8433-b7fe8760f064.jpg" alt="四种灭绝级事件的几何图解" width="360" /></a><br /><strong><a href="cases/cms-475bc38d/README.zh-CN.md">四种灭绝级事件的几何图解</a></strong><br /><sub>信息图 · 2026-12-04 · @Gdgtify</sub><br /><sub>2x2 grid, 16:9, do this for 4 extinction level events Style = { &lt;geometric_soul_diagram&gt; CORE IDEA: Transform the subject into a radicall…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-4f6073db/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/677746f6-163c-43db-a5b4-de42add68f4c.jpg" alt="复古拍立得旅行拼贴（三）" width="360" /></a><br /><strong><a href="cases/cms-4f6073db/README.zh-CN.md">复古拍立得旅行拼贴（三）</a></strong><br /><sub>SVG 与设计素材 · 2026-12-04 · @Naiknelofar788</sub><br /><sub>Create a beautiful vintage-inspired travel scrapbook collage celebrating [CITY / COUNTRY / LANDMARK NAME], presented as four authentic in…</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-8af5ccb1/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/c9eb19c9-abf2-48bd-b871-de8b93a27585.jpg" alt="照片与动漫插画剪贴簿（二）" width="360" /></a><br /><strong><a href="cases/cms-8af5ccb1/README.zh-CN.md">照片与动漫插画剪贴簿（二）</a></strong><br /><sub>品牌与商品 · 2026-12-04 · @Goodmanprotocol</sub><br /><sub>UNIVERSAL PROMPT — PHOTO TO ILLUSTRATED SCRAPBOOK TRANSFORMATION  Transform the uploaded reference photograph into a creative, premium-qu…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-2bcb8ee1/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/42df5ffd-54ee-4469-8e85-bb8566dc5c85.jpg" alt="金色流体环绕的面部精华广告" width="360" /></a><br /><strong><a href="cases/cms-2bcb8ee1/README.zh-CN.md">金色流体环绕的面部精华广告</a></strong><br /><sub>海报与文字排版 · 2026-12-04 · @Goodmanprotocol</sub><br /><sub>ORIGIN | PRIMAL REVIVE LUXURY FACIAL SERUM ADVERTISEMENT  Create an ultra-premium, photorealistic luxury skincare product advertisement f…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-03844ac6/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/404789b7-ce0f-4048-acb6-3239f45a47e3.jpg" alt="复古欧洲城市旅行海报（二）" width="360" /></a><br /><strong><a href="cases/cms-03844ac6/README.zh-CN.md">复古欧洲城市旅行海报（二）</a></strong><br /><sub>海报与文字排版 · 2026-12-04 · @Goodmanprotocol</sub><br /><sub>VINTAGE CITY TRAVEL POSTER | RETRO ILLUSTRATED ARCHITECTURAL COLLAGE  Create a stunning, highly detailed vintage European travel poster c…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-44d1468e/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/3cfb5122-46b6-4f6f-b2d9-014674837b39.jpg" alt="复古拍立得旅行拼贴（二）" width="360" /></a><br /><strong><a href="cases/cms-44d1468e/README.zh-CN.md">复古拍立得旅行拼贴（二）</a></strong><br /><sub>SVG 与设计素材 · 2026-12-04 · @Naiknelofar788</sub><br /><sub>Create a beautiful vintage-inspired travel scrapbook collage celebrating [CITY / COUNTRY / LANDMARK NAME], presented as four authentic in…</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-313dff49/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/bc423981-9ad8-41d7-87d7-1dab790504a4.jpg" alt="照片与动漫插画剪贴簿（一）" width="360" /></a><br /><strong><a href="cases/cms-313dff49/README.zh-CN.md">照片与动漫插画剪贴簿（一）</a></strong><br /><sub>品牌与商品 · 2026-12-04 · @Goodmanprotocol</sub><br /><sub>UNIVERSAL PROMPT — PHOTO TO ILLUSTRATED SCRAPBOOK TRANSFORMATION  Transform the uploaded reference photograph into a creative, premium-qu…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-388fc551/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/e85003f6-452f-4d96-886b-c78e9996c258.jpg" alt="斑马纹裹身裙时装肖像" width="360" /></a><br /><strong><a href="cases/cms-388fc551/README.zh-CN.md">斑马纹裹身裙时装肖像</a></strong><br /><sub>角色与一致性 · 2026-12-04 · @mehvishs25</sub><br /><sub>Create an ultra-realistic luxury fashion editorial photograph of the same woman from the provided reference image. Preserve her exact fac…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-71e8f221/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/0243491a-2a3f-4ddd-a72f-16121a33ef0d.jpg" alt="复古欧洲城市旅行海报（一）" width="360" /></a><br /><strong><a href="cases/cms-71e8f221/README.zh-CN.md">复古欧洲城市旅行海报（一）</a></strong><br /><sub>海报与文字排版 · 2026-12-04 · @Goodmanprotocol</sub><br /><sub>VINTAGE CITY TRAVEL POSTER | RETRO ILLUSTRATED ARCHITECTURAL COLLAGE  Create a stunning, highly detailed vintage European travel poster c…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-c12313f6/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/70f69b16-5f59-4270-bd4b-b5a8b698bcfe.jpg" alt="复古拍立得旅行拼贴（一）" width="360" /></a><br /><strong><a href="cases/cms-c12313f6/README.zh-CN.md">复古拍立得旅行拼贴（一）</a></strong><br /><sub>SVG 与设计素材 · 2026-12-04 · @Naiknelofar788</sub><br /><sub>Create a beautiful vintage-inspired travel scrapbook collage celebrating [CITY / COUNTRY / LANDMARK NAME], presented as four authentic in…</sub></td>
 </tr>
 </table>
 
 | # | 收录日期 | 案例 | 分类 | 作者 | 原始来源 |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-04 | [童话雪城插画（二）](cases/cms-a81c4e1d/README.zh-CN.md) | SVG 与设计素材 | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [原帖](https://x.com/Goodmanprotocol/status/2128802440434852109) · [R2](https://awesome.raphael.app/materials/decc42f1-d3a4-4fda-97db-77863674b409.jpg) |
-| 2 | 2026-12-04 | [童话雪城插画（一）](cases/cms-58f48154/README.zh-CN.md) | SVG 与设计素材 | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [原帖](https://x.com/Goodmanprotocol/status/2128802440434852109) · [R2](https://awesome.raphael.app/materials/3fa65165-b28f-401f-a475-f3796f6dd8f6.jpg) |
-| 3 | 2026-12-04 | [照片与动漫插画剪贴簿（二）](cases/cms-8af5ccb1/README.zh-CN.md) | 品牌与商品 | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [原帖](https://x.com/Goodmanprotocol/status/2128733725215392128) · [R2](https://awesome.raphael.app/materials/c9eb19c9-abf2-48bd-b871-de8b93a27585.jpg) |
-| 4 | 2026-12-04 | [金色流体环绕的面部精华广告](cases/cms-2bcb8ee1/README.zh-CN.md) | 海报与文字排版 | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [原帖](https://x.com/Goodmanprotocol/status/2128373584649478603) · [R2](https://awesome.raphael.app/materials/42df5ffd-54ee-4469-8e85-bb8566dc5c85.jpg) |
-| 5 | 2026-12-04 | [照片与动漫插画剪贴簿（一）](cases/cms-313dff49/README.zh-CN.md) | 品牌与商品 | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [原帖](https://x.com/Goodmanprotocol/status/2128733725215392128) · [R2](https://awesome.raphael.app/materials/bc423981-9ad8-41d7-87d7-1dab790504a4.jpg) |
-| 6 | 2026-12-04 | [斑马纹裹身裙时装肖像](cases/cms-388fc551/README.zh-CN.md) | 角色与一致性 | [@mehvishs25](https://x.com/mehvishs25) | [原帖](https://x.com/mehvishs25/status/2128141772257931590) · [R2](https://awesome.raphael.app/materials/e85003f6-452f-4d96-886b-c78e9996c258.jpg) |
-| 7 | 2026-12-04 | [千禧年闪光自拍三联照](cases/cms-9ffa0396/README.zh-CN.md) | 品牌与商品 | [@mehvishs25](https://x.com/mehvishs25) | [原帖](https://x.com/mehvishs25/status/2128496854652654044) · [R2](https://awesome.raphael.app/materials/189acb9a-4d08-42d3-9acd-f2635fe2ed1c.jpg) |
-| 8 | 2026-12-04 | [蕾丝头纱新娘写真（10）](cases/cms-73f0b761/README.zh-CN.md) | 角色与一致性 | [@sereinworld](https://x.com/sereinworld) | [原帖](https://x.com/sereinworld/status/2126705700353331674) · [R2](https://awesome.raphael.app/materials/5789c035-a638-47d0-a78b-e05cdd9fccdc.jpg) |
-| 9 | 2026-12-04 | [蕾丝头纱新娘写真（9）](cases/cms-fc8be584/README.zh-CN.md) | 角色与一致性 | [@sereinworld](https://x.com/sereinworld) | [原帖](https://x.com/sereinworld/status/2126705700353331674) · [R2](https://awesome.raphael.app/materials/4489d915-f765-4aed-b948-723b8b726560.jpg) |
-| 10 | 2026-12-04 | [魏晋风交领衫裙旅拍（8）](cases/cms-282d8d88/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127585252004806717) · [R2](https://awesome.raphael.app/materials/e61ae5aa-99bb-48e6-b5f9-cf0b625d8c10.jpg) |
-| 11 | 2026-12-04 | [蕾丝头纱新娘写真（8）](cases/cms-a8f97499/README.zh-CN.md) | 角色与一致性 | [@sereinworld](https://x.com/sereinworld) | [原帖](https://x.com/sereinworld/status/2126705700353331674) · [R2](https://awesome.raphael.app/materials/ad8a92c4-29c8-478d-b076-efb73bfabbbf.jpg) |
-| 12 | 2026-12-04 | [魏晋风交领衫裙旅拍（7）](cases/cms-a5c58adf/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127585252004806717) · [R2](https://awesome.raphael.app/materials/3a009708-9532-4d57-8247-4bb2834a41cc.jpg) |
-| 13 | 2026-12-04 | [蕾丝头纱新娘写真（7）](cases/cms-baad0ea1/README.zh-CN.md) | 角色与一致性 | [@sereinworld](https://x.com/sereinworld) | [原帖](https://x.com/sereinworld/status/2126705700353331674) · [R2](https://awesome.raphael.app/materials/515359e0-0d45-4c81-95bf-a489f0cf7f52.jpg) |
-| 14 | 2026-12-04 | [魏晋风交领衫裙旅拍（6）](cases/cms-4bf06c42/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127585252004806717) · [R2](https://awesome.raphael.app/materials/32fc0e0f-a002-4fc6-88ef-a5f428c60763.jpg) |
-| 15 | 2026-12-04 | [蕾丝头纱新娘写真（6）](cases/cms-4300e6c2/README.zh-CN.md) | 角色与一致性 | [@sereinworld](https://x.com/sereinworld) | [原帖](https://x.com/sereinworld/status/2126705700353331674) · [R2](https://awesome.raphael.app/materials/dd5a929c-5277-4567-8b7f-044f15be0fd4.jpg) |
-| 16 | 2026-12-04 | [棱镜色散角色肖像（6）](cases/cms-860c3fc8/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126253744048554148) · [R2](https://awesome.raphael.app/materials/0157ee38-799c-48ba-9036-337239faacb7.jpg) |
-| 17 | 2026-12-04 | [魏晋风交领衫裙旅拍（5）](cases/cms-3ad56f6b/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127585252004806717) · [R2](https://awesome.raphael.app/materials/3e284439-374d-4172-a61f-a7854c5778ea.jpg) |
-| 18 | 2026-12-04 | [蕾丝头纱新娘写真（5）](cases/cms-33702434/README.zh-CN.md) | 角色与一致性 | [@sereinworld](https://x.com/sereinworld) | [原帖](https://x.com/sereinworld/status/2126705700353331674) · [R2](https://awesome.raphael.app/materials/89053f75-413f-4da1-9a93-506c73bad221.jpg) |
-| 19 | 2026-12-04 | [棱镜色散角色肖像（5）](cases/cms-a595a4dc/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126253744048554148) · [R2](https://awesome.raphael.app/materials/bf7ee307-c97a-4c09-bbf8-70043845604a.jpg) |
-| 20 | 2026-12-04 | [魏晋风交领衫裙旅拍（4）](cases/cms-20ad4d82/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127585252004806717) · [R2](https://awesome.raphael.app/materials/9be01091-e195-434a-9d2e-4864ab9ed780.jpg) |
-| 21 | 2026-12-04 | [蕾丝头纱新娘写真（4）](cases/cms-3417e552/README.zh-CN.md) | 角色与一致性 | [@sereinworld](https://x.com/sereinworld) | [原帖](https://x.com/sereinworld/status/2126705700353331674) · [R2](https://awesome.raphael.app/materials/a15139fc-5e8b-4067-be7d-a232bbaa37da.jpg) |
-| 22 | 2026-12-04 | [棱镜色散角色肖像（4）](cases/cms-49d959a4/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126253744048554148) · [R2](https://awesome.raphael.app/materials/30e620db-53dc-4e1f-b724-f50876ce747c.jpg) |
-| 23 | 2026-12-04 | [水果冰茶广告海报（3）](cases/cms-e48e243c/README.zh-CN.md) | 海报与文字排版 | [@Maercihh](https://x.com/Maercihh) | [原帖](https://x.com/Maercihh/status/2128117483643252890) · [R2](https://awesome.raphael.app/materials/4d9504fa-33d9-4635-98d3-ca3b467d9ff5.jpg) |
-| 24 | 2026-12-04 | [魏晋风交领衫裙旅拍（3）](cases/cms-c0f04b95/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127585252004806717) · [R2](https://awesome.raphael.app/materials/bdb40195-807e-432d-afb4-9ddf8f7742a4.jpg) |
-| 25 | 2026-12-04 | [蕾丝头纱新娘写真（3）](cases/cms-a4711646/README.zh-CN.md) | 角色与一致性 | [@sereinworld](https://x.com/sereinworld) | [原帖](https://x.com/sereinworld/status/2126705700353331674) · [R2](https://awesome.raphael.app/materials/9f6f7b97-71ea-468a-9cd9-1fcb49e9b7c0.jpg) |
-| 26 | 2026-12-04 | [棱镜色散角色肖像（3）](cases/cms-554312ff/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126253744048554148) · [R2](https://awesome.raphael.app/materials/32d91f7f-4b95-46e4-b6ac-d99d0dea0f0e.jpg) |
-| 27 | 2026-12-04 | [魏晋风交领衫裙旅拍（2）](cases/cms-1a9a4988/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127585252004806717) · [R2](https://awesome.raphael.app/materials/ec7792b1-5675-40e1-8c1b-74e0b0429c8c.jpg) |
-| 28 | 2026-12-04 | [水果冰茶广告海报（2）](cases/cms-fc83f92e/README.zh-CN.md) | 海报与文字排版 | [@Maercihh](https://x.com/Maercihh) | [原帖](https://x.com/Maercihh/status/2128117483643252890) · [R2](https://awesome.raphael.app/materials/e0f03da1-2393-4839-a65f-8b9616766e38.jpg) |
-| 29 | 2026-12-04 | [蕾丝头纱新娘写真（2）](cases/cms-6aa8391e/README.zh-CN.md) | 角色与一致性 | [@sereinworld](https://x.com/sereinworld) | [原帖](https://x.com/sereinworld/status/2126705700353331674) · [R2](https://awesome.raphael.app/materials/619b5a03-79fe-486f-bdb3-4daccea5a07e.jpg) |
-| 30 | 2026-12-04 | [棱镜色散角色肖像（2）](cases/cms-58cdfe41/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126253744048554148) · [R2](https://awesome.raphael.app/materials/cef5e490-a061-4041-a83e-61a9dab3c6b7.jpg) |
-| 31 | 2026-12-04 | [水果冰茶广告海报（1）](cases/cms-75eb83ba/README.zh-CN.md) | 海报与文字排版 | [@Maercihh](https://x.com/Maercihh) | [原帖](https://x.com/Maercihh/status/2128117483643252890) · [R2](https://awesome.raphael.app/materials/a0df0c9a-f08b-4b7e-971d-310458275802.jpg) |
-| 32 | 2026-12-04 | [魏晋风交领衫裙旅拍（1）](cases/cms-78e546f3/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127585252004806717) · [R2](https://awesome.raphael.app/materials/88ed3092-45a0-4be7-b597-cf0ffcee8ddf.jpg) |
-| 33 | 2026-12-04 | [蕾丝头纱新娘写真（1）](cases/cms-b827306c/README.zh-CN.md) | 角色与一致性 | [@sereinworld](https://x.com/sereinworld) | [原帖](https://x.com/sereinworld/status/2126705700353331674) · [R2](https://awesome.raphael.app/materials/995ddf48-ff15-467c-aa03-32172af61230.jpg) |
-| 34 | 2026-12-04 | [棱镜色散角色肖像（1）](cases/cms-3e8e2f11/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126253744048554148) · [R2](https://awesome.raphael.app/materials/e5d36453-ab69-4aaa-9dfc-5b2d27f6628b.jpg) |
-| 35 | 2026-12-04 | [同一角色的多套服装参考板](cases/cms-0a2cbad5/README.zh-CN.md) | 角色与一致性 | [@1banana2546](https://x.com/1banana2546) | [原帖](https://x.com/1banana2546/status/2119627454767829342) · [R2](https://awesome.raphael.app/materials/d8e2f3d6-2c4e-4a98-99e8-20812873abf6.jpg) |
-| 36 | 2026-12-03 | [草地上的黑白牛仔人像](cases/cms-9baea225/README.zh-CN.md) | 品牌与商品 | [@divahere_ngl](https://x.com/divahere_ngl) | [原帖](https://x.com/divahere_ngl/status/2127445499171205200) · [R2](https://awesome.raphael.app/materials/d617ed52-eef7-49f8-b44b-3f91c1b5813f.jpg) |
-| 37 | 2026-12-03 | [吉他手的复古瓷砖海报](cases/cms-115f05d4/README.zh-CN.md) | 海报与文字排版 | [@Maercihh](https://x.com/Maercihh) | [原帖](https://x.com/Maercihh/status/2122671563837436361) · [R2](https://awesome.raphael.app/materials/ba7797ca-f080-4980-9f06-dac5308682ae.jpg) |
-| 38 | 2026-12-03 | [女子与金毛犬的复古瓷砖海报](cases/cms-b85ad6b7/README.zh-CN.md) | 海报与文字排版 | [@Maercihh](https://x.com/Maercihh) | [原帖](https://x.com/Maercihh/status/2122671563837436361) · [R2](https://awesome.raphael.app/materials/dbefd189-ad00-4543-b5ea-a0f02075e8e8.jpg) |
-| 39 | 2026-12-03 | [金色亮片回眸时尚人像](cases/cms-33233be6/README.zh-CN.md) | 品牌与商品 | [@mehvishs25](https://x.com/mehvishs25) | [原帖](https://x.com/mehvishs25/status/2127771926378742095) · [R2](https://awesome.raphael.app/materials/5001a8a5-7298-4bfc-a4b8-c0bae585fddd.jpg) |
-| 40 | 2026-12-03 | [老街黑衣青年涂鸦对照海报](cases/cms-0d15968f/README.zh-CN.md) | 海报与文字排版 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2127654112305218038) · [R2](https://awesome.raphael.app/materials/60b1e92d-b501-4261-a68a-7e2b73d70fa5.jpg) |
-| 41 | 2026-12-03 | [草地野餐涂鸦对照海报](cases/cms-6b088d56/README.zh-CN.md) | 海报与文字排版 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2127654112305218038) · [R2](https://awesome.raphael.app/materials/45b688eb-d08b-4bf8-95f1-6889f3783590.jpg) |
-| 42 | 2026-12-03 | [双人踏板车涂鸦对照海报](cases/cms-aa0ecab8/README.zh-CN.md) | 海报与文字排版 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2127654112305218038) · [R2](https://awesome.raphael.app/materials/66da727a-0feb-4a3f-a25d-4867710f8e40.jpg) |
-| 43 | 2026-12-03 | [街头亲吻的情侣涂鸦对照海报](cases/cms-0a9dc904/README.zh-CN.md) | 海报与文字排版 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2127654112305218038) · [R2](https://awesome.raphael.app/materials/cbaff2ea-d17c-4224-abdb-656ff17b107f.jpg) |
-| 44 | 2026-12-03 | [瓶插郁金香积木海报](cases/cms-4bb576f1/README.zh-CN.md) | 海报与文字排版 | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [原帖](https://x.com/sipteaandcoffee/status/2127748910110404659) · [R2](https://awesome.raphael.app/materials/a486e787-e0ff-4e1d-8859-7ff47787f5ec.jpg) |
-| 45 | 2026-12-03 | [山村樱花积木海报](cases/cms-bd3cec3c/README.zh-CN.md) | 海报与文字排版 | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [原帖](https://x.com/sipteaandcoffee/status/2127748910110404659) · [R2](https://awesome.raphael.app/materials/f8c21341-57f5-4709-ae22-b11996849663.jpg) |
-| 46 | 2026-12-03 | [暖阳橘猫积木海报](cases/cms-dcc8a6fe/README.zh-CN.md) | 海报与文字排版 | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [原帖](https://x.com/sipteaandcoffee/status/2127748910110404659) · [R2](https://awesome.raphael.app/materials/69ba6a25-2b8e-4cac-ae2c-9031e83d27e8.jpg) |
-| 47 | 2026-12-03 | [粉蓝阶梯人像积木海报](cases/cms-8840cd82/README.zh-CN.md) | 海报与文字排版 | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [原帖](https://x.com/sipteaandcoffee/status/2127748910110404659) · [R2](https://awesome.raphael.app/materials/7f4d7536-3806-4ec7-9655-1ef0dc670eef.jpg) |
-| 48 | 2026-12-03 | [三笠·阿克曼字形肖像](cases/cms-7936a1df/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126130876665012704) · [R2](https://awesome.raphael.app/materials/f4026d9d-557b-44e7-bf06-4cc7afd02932.jpg) |
-| 49 | 2026-12-03 | [《爱丽丝梦游仙境》艾莉丝字形肖像](cases/cms-3a78492e/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126130876665012704) · [R2](https://awesome.raphael.app/materials/0400aaf2-79ea-4c3c-8f21-cd2625127891.jpg) |
-| 50 | 2026-12-03 | [约尔·福杰字形肖像](cases/cms-0bd6513b/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126130876665012704) · [R2](https://awesome.raphael.app/materials/043a9126-4a5b-4027-badb-9e191144f1da.jpg) |
-| 51 | 2026-12-03 | [惣流·明日香·兰格雷字形肖像](cases/cms-94fc479a/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126130876665012704) · [R2](https://awesome.raphael.app/materials/a37b9df6-4e49-4ccc-8c64-c8e01dbd42de.jpg) |
-| 52 | 2026-12-03 | [《生化危机》艾莉丝字形肖像](cases/cms-7ff5072c/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126130876665012704) · [R2](https://awesome.raphael.app/materials/7d5ee539-7e24-4059-b2c3-5c2e7167b482.jpg) |
-| 53 | 2026-12-03 | [柠檬女孩微缩积木海报](cases/cms-126d476d/README.zh-CN.md) | 海报与文字排版 | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [原帖](https://x.com/sipteaandcoffee/status/2124732867549053196) · [R2](https://awesome.raphael.app/materials/b5bc1846-54c8-4ce8-b138-570bdc4f5aa1.jpg) |
-| 54 | 2026-12-03 | [蜜蜂女孩微缩积木海报](cases/cms-96237981/README.zh-CN.md) | 海报与文字排版 | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [原帖](https://x.com/sipteaandcoffee/status/2124732867549053196) · [R2](https://awesome.raphael.app/materials/e25aee0a-f52d-4ec5-b66a-506e1e8c3bc7.jpg) |
-| 55 | 2026-12-03 | [金发花饰女孩微缩积木海报](cases/cms-38bc51bd/README.zh-CN.md) | 海报与文字排版 | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [原帖](https://x.com/sipteaandcoffee/status/2124732867549053196) · [R2](https://awesome.raphael.app/materials/7d9fa028-68b4-4868-84cf-f092bbb55e06.jpg) |
-| 56 | 2026-12-03 | [青柠切片微缩积木海报](cases/cms-6a003022/README.zh-CN.md) | 海报与文字排版 | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [原帖](https://x.com/sipteaandcoffee/status/2124732867549053196) · [R2](https://awesome.raphael.app/materials/d20ec91a-3442-4cc3-8866-88f322394bbe.jpg) |
-| 57 | 2026-12-03 | [帝王蝶双联海报｜从图案到原理](cases/cms-29a25978/README.zh-CN.md) | 海报与文字排版 | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [原帖](https://x.com/sipteaandcoffee/status/2127108231008850187) · [R2](https://awesome.raphael.app/materials/8a8da372-68ce-4dc0-890f-3a284d351d0a.jpg) |
-| 58 | 2026-12-03 | [鹦鹉螺双联海报｜自然的几何](cases/cms-15ea3edc/README.zh-CN.md) | 海报与文字排版 | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [原帖](https://x.com/sipteaandcoffee/status/2127108231008850187) · [R2](https://awesome.raphael.app/materials/aa2d7104-3a62-427c-9b2a-2161271813ab.jpg) |
-| 59 | 2026-12-03 | [花丛人像双联海报｜观看的科学](cases/cms-aca32cb8/README.zh-CN.md) | 海报与文字排版 | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [原帖](https://x.com/sipteaandcoffee/status/2127108231008850187) · [R2](https://awesome.raphael.app/materials/c8eedc24-dcca-4fb3-a351-784f9e99a79e.jpg) |
-| 60 | 2026-12-02 | [金发女孩搪胶挂件海报](cases/cms-92435745/README.zh-CN.md) | 海报与文字排版 | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [原帖](https://x.com/sipteaandcoffee/status/2125916156494262704) · [R2](https://awesome.raphael.app/materials/2b01b4a4-9863-4518-9ac9-3e41fa21d5ec.jpg) |
+| 1 | 2026-12-04 | [四种灭绝级事件的几何图解](cases/cms-475bc38d/README.zh-CN.md) | 信息图 | [@Gdgtify](https://x.com/Gdgtify) | [原帖](https://x.com/Gdgtify/status/2128860124328628695) · [R2](https://awesome.raphael.app/materials/e716503f-1883-431f-8433-b7fe8760f064.jpg) |
+| 2 | 2026-12-04 | [复古拍立得旅行拼贴（三）](cases/cms-4f6073db/README.zh-CN.md) | SVG 与设计素材 | [@Naiknelofar788](https://x.com/Naiknelofar788) | [原帖](https://x.com/Naiknelofar788/status/2128720834676359525) · [R2](https://awesome.raphael.app/materials/677746f6-163c-43db-a5b4-de42add68f4c.jpg) |
+| 3 | 2026-12-04 | [复古欧洲城市旅行海报（二）](cases/cms-03844ac6/README.zh-CN.md) | 海报与文字排版 | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [原帖](https://x.com/Goodmanprotocol/status/2128870427217039678) · [R2](https://awesome.raphael.app/materials/404789b7-ce0f-4048-acb6-3239f45a47e3.jpg) |
+| 4 | 2026-12-04 | [复古拍立得旅行拼贴（二）](cases/cms-44d1468e/README.zh-CN.md) | SVG 与设计素材 | [@Naiknelofar788](https://x.com/Naiknelofar788) | [原帖](https://x.com/Naiknelofar788/status/2128720834676359525) · [R2](https://awesome.raphael.app/materials/3cfb5122-46b6-4f6f-b2d9-014674837b39.jpg) |
+| 5 | 2026-12-04 | [复古欧洲城市旅行海报（一）](cases/cms-71e8f221/README.zh-CN.md) | 海报与文字排版 | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [原帖](https://x.com/Goodmanprotocol/status/2128870427217039678) · [R2](https://awesome.raphael.app/materials/0243491a-2a3f-4ddd-a72f-16121a33ef0d.jpg) |
+| 6 | 2026-12-04 | [复古拍立得旅行拼贴（一）](cases/cms-c12313f6/README.zh-CN.md) | SVG 与设计素材 | [@Naiknelofar788](https://x.com/Naiknelofar788) | [原帖](https://x.com/Naiknelofar788/status/2128720834676359525) · [R2](https://awesome.raphael.app/materials/70f69b16-5f59-4270-bd4b-b5a8b698bcfe.jpg) |
+| 7 | 2026-12-04 | [浅景深电影感人像](cases/cms-94ab1507/README.zh-CN.md) | 品牌与商品 | [@Naiknelofar788](https://x.com/Naiknelofar788) | [原帖](https://x.com/Naiknelofar788/status/2128350572583813383) · [R2](https://awesome.raphael.app/materials/5deea061-1358-43c8-8c09-ff1f383f56ed.jpg) |
+| 8 | 2026-12-04 | [童话雪城插画（二）](cases/cms-a81c4e1d/README.zh-CN.md) | SVG 与设计素材 | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [原帖](https://x.com/Goodmanprotocol/status/2128802440434852109) · [R2](https://awesome.raphael.app/materials/decc42f1-d3a4-4fda-97db-77863674b409.jpg) |
+| 9 | 2026-12-04 | [童话雪城插画（一）](cases/cms-58f48154/README.zh-CN.md) | SVG 与设计素材 | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [原帖](https://x.com/Goodmanprotocol/status/2128802440434852109) · [R2](https://awesome.raphael.app/materials/3fa65165-b28f-401f-a475-f3796f6dd8f6.jpg) |
+| 10 | 2026-12-04 | [照片与动漫插画剪贴簿（二）](cases/cms-8af5ccb1/README.zh-CN.md) | 品牌与商品 | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [原帖](https://x.com/Goodmanprotocol/status/2128733725215392128) · [R2](https://awesome.raphael.app/materials/c9eb19c9-abf2-48bd-b871-de8b93a27585.jpg) |
+| 11 | 2026-12-04 | [金色流体环绕的面部精华广告](cases/cms-2bcb8ee1/README.zh-CN.md) | 海报与文字排版 | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [原帖](https://x.com/Goodmanprotocol/status/2128373584649478603) · [R2](https://awesome.raphael.app/materials/42df5ffd-54ee-4469-8e85-bb8566dc5c85.jpg) |
+| 12 | 2026-12-04 | [照片与动漫插画剪贴簿（一）](cases/cms-313dff49/README.zh-CN.md) | 品牌与商品 | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [原帖](https://x.com/Goodmanprotocol/status/2128733725215392128) · [R2](https://awesome.raphael.app/materials/bc423981-9ad8-41d7-87d7-1dab790504a4.jpg) |
+| 13 | 2026-12-04 | [斑马纹裹身裙时装肖像](cases/cms-388fc551/README.zh-CN.md) | 角色与一致性 | [@mehvishs25](https://x.com/mehvishs25) | [原帖](https://x.com/mehvishs25/status/2128141772257931590) · [R2](https://awesome.raphael.app/materials/e85003f6-452f-4d96-886b-c78e9996c258.jpg) |
+| 14 | 2026-12-04 | [千禧年闪光自拍三联照](cases/cms-9ffa0396/README.zh-CN.md) | 品牌与商品 | [@mehvishs25](https://x.com/mehvishs25) | [原帖](https://x.com/mehvishs25/status/2128496854652654044) · [R2](https://awesome.raphael.app/materials/189acb9a-4d08-42d3-9acd-f2635fe2ed1c.jpg) |
+| 15 | 2026-12-04 | [蕾丝头纱新娘写真（10）](cases/cms-73f0b761/README.zh-CN.md) | 角色与一致性 | [@sereinworld](https://x.com/sereinworld) | [原帖](https://x.com/sereinworld/status/2126705700353331674) · [R2](https://awesome.raphael.app/materials/5789c035-a638-47d0-a78b-e05cdd9fccdc.jpg) |
+| 16 | 2026-12-04 | [蕾丝头纱新娘写真（9）](cases/cms-fc8be584/README.zh-CN.md) | 角色与一致性 | [@sereinworld](https://x.com/sereinworld) | [原帖](https://x.com/sereinworld/status/2126705700353331674) · [R2](https://awesome.raphael.app/materials/4489d915-f765-4aed-b948-723b8b726560.jpg) |
+| 17 | 2026-12-04 | [魏晋风交领衫裙旅拍（8）](cases/cms-282d8d88/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127585252004806717) · [R2](https://awesome.raphael.app/materials/e61ae5aa-99bb-48e6-b5f9-cf0b625d8c10.jpg) |
+| 18 | 2026-12-04 | [蕾丝头纱新娘写真（8）](cases/cms-a8f97499/README.zh-CN.md) | 角色与一致性 | [@sereinworld](https://x.com/sereinworld) | [原帖](https://x.com/sereinworld/status/2126705700353331674) · [R2](https://awesome.raphael.app/materials/ad8a92c4-29c8-478d-b076-efb73bfabbbf.jpg) |
+| 19 | 2026-12-04 | [魏晋风交领衫裙旅拍（7）](cases/cms-a5c58adf/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127585252004806717) · [R2](https://awesome.raphael.app/materials/3a009708-9532-4d57-8247-4bb2834a41cc.jpg) |
+| 20 | 2026-12-04 | [蕾丝头纱新娘写真（7）](cases/cms-baad0ea1/README.zh-CN.md) | 角色与一致性 | [@sereinworld](https://x.com/sereinworld) | [原帖](https://x.com/sereinworld/status/2126705700353331674) · [R2](https://awesome.raphael.app/materials/515359e0-0d45-4c81-95bf-a489f0cf7f52.jpg) |
+| 21 | 2026-12-04 | [魏晋风交领衫裙旅拍（6）](cases/cms-4bf06c42/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127585252004806717) · [R2](https://awesome.raphael.app/materials/32fc0e0f-a002-4fc6-88ef-a5f428c60763.jpg) |
+| 22 | 2026-12-04 | [蕾丝头纱新娘写真（6）](cases/cms-4300e6c2/README.zh-CN.md) | 角色与一致性 | [@sereinworld](https://x.com/sereinworld) | [原帖](https://x.com/sereinworld/status/2126705700353331674) · [R2](https://awesome.raphael.app/materials/dd5a929c-5277-4567-8b7f-044f15be0fd4.jpg) |
+| 23 | 2026-12-04 | [棱镜色散角色肖像（6）](cases/cms-860c3fc8/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126253744048554148) · [R2](https://awesome.raphael.app/materials/0157ee38-799c-48ba-9036-337239faacb7.jpg) |
+| 24 | 2026-12-04 | [魏晋风交领衫裙旅拍（5）](cases/cms-3ad56f6b/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127585252004806717) · [R2](https://awesome.raphael.app/materials/3e284439-374d-4172-a61f-a7854c5778ea.jpg) |
+| 25 | 2026-12-04 | [蕾丝头纱新娘写真（5）](cases/cms-33702434/README.zh-CN.md) | 角色与一致性 | [@sereinworld](https://x.com/sereinworld) | [原帖](https://x.com/sereinworld/status/2126705700353331674) · [R2](https://awesome.raphael.app/materials/89053f75-413f-4da1-9a93-506c73bad221.jpg) |
+| 26 | 2026-12-04 | [棱镜色散角色肖像（5）](cases/cms-a595a4dc/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126253744048554148) · [R2](https://awesome.raphael.app/materials/bf7ee307-c97a-4c09-bbf8-70043845604a.jpg) |
+| 27 | 2026-12-04 | [魏晋风交领衫裙旅拍（4）](cases/cms-20ad4d82/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127585252004806717) · [R2](https://awesome.raphael.app/materials/9be01091-e195-434a-9d2e-4864ab9ed780.jpg) |
+| 28 | 2026-12-04 | [蕾丝头纱新娘写真（4）](cases/cms-3417e552/README.zh-CN.md) | 角色与一致性 | [@sereinworld](https://x.com/sereinworld) | [原帖](https://x.com/sereinworld/status/2126705700353331674) · [R2](https://awesome.raphael.app/materials/a15139fc-5e8b-4067-be7d-a232bbaa37da.jpg) |
+| 29 | 2026-12-04 | [棱镜色散角色肖像（4）](cases/cms-49d959a4/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126253744048554148) · [R2](https://awesome.raphael.app/materials/30e620db-53dc-4e1f-b724-f50876ce747c.jpg) |
+| 30 | 2026-12-04 | [水果冰茶广告海报（3）](cases/cms-e48e243c/README.zh-CN.md) | 海报与文字排版 | [@Maercihh](https://x.com/Maercihh) | [原帖](https://x.com/Maercihh/status/2128117483643252890) · [R2](https://awesome.raphael.app/materials/4d9504fa-33d9-4635-98d3-ca3b467d9ff5.jpg) |
+| 31 | 2026-12-04 | [魏晋风交领衫裙旅拍（3）](cases/cms-c0f04b95/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127585252004806717) · [R2](https://awesome.raphael.app/materials/bdb40195-807e-432d-afb4-9ddf8f7742a4.jpg) |
+| 32 | 2026-12-04 | [蕾丝头纱新娘写真（3）](cases/cms-a4711646/README.zh-CN.md) | 角色与一致性 | [@sereinworld](https://x.com/sereinworld) | [原帖](https://x.com/sereinworld/status/2126705700353331674) · [R2](https://awesome.raphael.app/materials/9f6f7b97-71ea-468a-9cd9-1fcb49e9b7c0.jpg) |
+| 33 | 2026-12-04 | [棱镜色散角色肖像（3）](cases/cms-554312ff/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126253744048554148) · [R2](https://awesome.raphael.app/materials/32d91f7f-4b95-46e4-b6ac-d99d0dea0f0e.jpg) |
+| 34 | 2026-12-04 | [魏晋风交领衫裙旅拍（2）](cases/cms-1a9a4988/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127585252004806717) · [R2](https://awesome.raphael.app/materials/ec7792b1-5675-40e1-8c1b-74e0b0429c8c.jpg) |
+| 35 | 2026-12-04 | [水果冰茶广告海报（2）](cases/cms-fc83f92e/README.zh-CN.md) | 海报与文字排版 | [@Maercihh](https://x.com/Maercihh) | [原帖](https://x.com/Maercihh/status/2128117483643252890) · [R2](https://awesome.raphael.app/materials/e0f03da1-2393-4839-a65f-8b9616766e38.jpg) |
+| 36 | 2026-12-04 | [蕾丝头纱新娘写真（2）](cases/cms-6aa8391e/README.zh-CN.md) | 角色与一致性 | [@sereinworld](https://x.com/sereinworld) | [原帖](https://x.com/sereinworld/status/2126705700353331674) · [R2](https://awesome.raphael.app/materials/619b5a03-79fe-486f-bdb3-4daccea5a07e.jpg) |
+| 37 | 2026-12-04 | [棱镜色散角色肖像（2）](cases/cms-58cdfe41/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126253744048554148) · [R2](https://awesome.raphael.app/materials/cef5e490-a061-4041-a83e-61a9dab3c6b7.jpg) |
+| 38 | 2026-12-04 | [水果冰茶广告海报（1）](cases/cms-75eb83ba/README.zh-CN.md) | 海报与文字排版 | [@Maercihh](https://x.com/Maercihh) | [原帖](https://x.com/Maercihh/status/2128117483643252890) · [R2](https://awesome.raphael.app/materials/a0df0c9a-f08b-4b7e-971d-310458275802.jpg) |
+| 39 | 2026-12-04 | [魏晋风交领衫裙旅拍（1）](cases/cms-78e546f3/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127585252004806717) · [R2](https://awesome.raphael.app/materials/88ed3092-45a0-4be7-b597-cf0ffcee8ddf.jpg) |
+| 40 | 2026-12-04 | [蕾丝头纱新娘写真（1）](cases/cms-b827306c/README.zh-CN.md) | 角色与一致性 | [@sereinworld](https://x.com/sereinworld) | [原帖](https://x.com/sereinworld/status/2126705700353331674) · [R2](https://awesome.raphael.app/materials/995ddf48-ff15-467c-aa03-32172af61230.jpg) |
+| 41 | 2026-12-04 | [棱镜色散角色肖像（1）](cases/cms-3e8e2f11/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126253744048554148) · [R2](https://awesome.raphael.app/materials/e5d36453-ab69-4aaa-9dfc-5b2d27f6628b.jpg) |
+| 42 | 2026-12-04 | [同一角色的多套服装参考板](cases/cms-0a2cbad5/README.zh-CN.md) | 角色与一致性 | [@1banana2546](https://x.com/1banana2546) | [原帖](https://x.com/1banana2546/status/2119627454767829342) · [R2](https://awesome.raphael.app/materials/d8e2f3d6-2c4e-4a98-99e8-20812873abf6.jpg) |
+| 43 | 2026-12-03 | [草地上的黑白牛仔人像](cases/cms-9baea225/README.zh-CN.md) | 品牌与商品 | [@divahere_ngl](https://x.com/divahere_ngl) | [原帖](https://x.com/divahere_ngl/status/2127445499171205200) · [R2](https://awesome.raphael.app/materials/d617ed52-eef7-49f8-b44b-3f91c1b5813f.jpg) |
+| 44 | 2026-12-03 | [吉他手的复古瓷砖海报](cases/cms-115f05d4/README.zh-CN.md) | 海报与文字排版 | [@Maercihh](https://x.com/Maercihh) | [原帖](https://x.com/Maercihh/status/2122671563837436361) · [R2](https://awesome.raphael.app/materials/ba7797ca-f080-4980-9f06-dac5308682ae.jpg) |
+| 45 | 2026-12-03 | [女子与金毛犬的复古瓷砖海报](cases/cms-b85ad6b7/README.zh-CN.md) | 海报与文字排版 | [@Maercihh](https://x.com/Maercihh) | [原帖](https://x.com/Maercihh/status/2122671563837436361) · [R2](https://awesome.raphael.app/materials/dbefd189-ad00-4543-b5ea-a0f02075e8e8.jpg) |
+| 46 | 2026-12-03 | [金色亮片回眸时尚人像](cases/cms-33233be6/README.zh-CN.md) | 品牌与商品 | [@mehvishs25](https://x.com/mehvishs25) | [原帖](https://x.com/mehvishs25/status/2127771926378742095) · [R2](https://awesome.raphael.app/materials/5001a8a5-7298-4bfc-a4b8-c0bae585fddd.jpg) |
+| 47 | 2026-12-03 | [老街黑衣青年涂鸦对照海报](cases/cms-0d15968f/README.zh-CN.md) | 海报与文字排版 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2127654112305218038) · [R2](https://awesome.raphael.app/materials/60b1e92d-b501-4261-a68a-7e2b73d70fa5.jpg) |
+| 48 | 2026-12-03 | [草地野餐涂鸦对照海报](cases/cms-6b088d56/README.zh-CN.md) | 海报与文字排版 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2127654112305218038) · [R2](https://awesome.raphael.app/materials/45b688eb-d08b-4bf8-95f1-6889f3783590.jpg) |
+| 49 | 2026-12-03 | [双人踏板车涂鸦对照海报](cases/cms-aa0ecab8/README.zh-CN.md) | 海报与文字排版 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2127654112305218038) · [R2](https://awesome.raphael.app/materials/66da727a-0feb-4a3f-a25d-4867710f8e40.jpg) |
+| 50 | 2026-12-03 | [街头亲吻的情侣涂鸦对照海报](cases/cms-0a9dc904/README.zh-CN.md) | 海报与文字排版 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2127654112305218038) · [R2](https://awesome.raphael.app/materials/cbaff2ea-d17c-4224-abdb-656ff17b107f.jpg) |
+| 51 | 2026-12-03 | [瓶插郁金香积木海报](cases/cms-4bb576f1/README.zh-CN.md) | 海报与文字排版 | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [原帖](https://x.com/sipteaandcoffee/status/2127748910110404659) · [R2](https://awesome.raphael.app/materials/a486e787-e0ff-4e1d-8859-7ff47787f5ec.jpg) |
+| 52 | 2026-12-03 | [山村樱花积木海报](cases/cms-bd3cec3c/README.zh-CN.md) | 海报与文字排版 | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [原帖](https://x.com/sipteaandcoffee/status/2127748910110404659) · [R2](https://awesome.raphael.app/materials/f8c21341-57f5-4709-ae22-b11996849663.jpg) |
+| 53 | 2026-12-03 | [暖阳橘猫积木海报](cases/cms-dcc8a6fe/README.zh-CN.md) | 海报与文字排版 | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [原帖](https://x.com/sipteaandcoffee/status/2127748910110404659) · [R2](https://awesome.raphael.app/materials/69ba6a25-2b8e-4cac-ae2c-9031e83d27e8.jpg) |
+| 54 | 2026-12-03 | [粉蓝阶梯人像积木海报](cases/cms-8840cd82/README.zh-CN.md) | 海报与文字排版 | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [原帖](https://x.com/sipteaandcoffee/status/2127748910110404659) · [R2](https://awesome.raphael.app/materials/7f4d7536-3806-4ec7-9655-1ef0dc670eef.jpg) |
+| 55 | 2026-12-03 | [三笠·阿克曼字形肖像](cases/cms-7936a1df/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126130876665012704) · [R2](https://awesome.raphael.app/materials/f4026d9d-557b-44e7-bf06-4cc7afd02932.jpg) |
+| 56 | 2026-12-03 | [《爱丽丝梦游仙境》艾莉丝字形肖像](cases/cms-3a78492e/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126130876665012704) · [R2](https://awesome.raphael.app/materials/0400aaf2-79ea-4c3c-8f21-cd2625127891.jpg) |
+| 57 | 2026-12-03 | [约尔·福杰字形肖像](cases/cms-0bd6513b/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126130876665012704) · [R2](https://awesome.raphael.app/materials/043a9126-4a5b-4027-badb-9e191144f1da.jpg) |
+| 58 | 2026-12-03 | [惣流·明日香·兰格雷字形肖像](cases/cms-94fc479a/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126130876665012704) · [R2](https://awesome.raphael.app/materials/a37b9df6-4e49-4ccc-8c64-c8e01dbd42de.jpg) |
+| 59 | 2026-12-03 | [《生化危机》艾莉丝字形肖像](cases/cms-7ff5072c/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126130876665012704) · [R2](https://awesome.raphael.app/materials/7d5ee539-7e24-4059-b2c3-5c2e7167b482.jpg) |
+| 60 | 2026-12-03 | [柠檬女孩微缩积木海报](cases/cms-126d476d/README.zh-CN.md) | 海报与文字排版 | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [原帖](https://x.com/sipteaandcoffee/status/2124732867549053196) · [R2](https://awesome.raphael.app/materials/b5bc1846-54c8-4ce8-b138-570bdc4f5aa1.jpg) |
 
-上方展示最新 60 / 307 条 CMS 同步素材；完整记录请查看 [`content/cms-materials.json`](content/cms-materials.json)。
+上方展示最新 60 / 314 条 CMS 同步素材；完整记录请查看 [`content/cms-materials.json`](content/cms-materials.json)。
 
 <a id="using"></a>
 
