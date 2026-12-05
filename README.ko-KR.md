@@ -58,7 +58,7 @@
 
 ## 🏷️ 카테고리별 탐색
 
-[전체 (451)](README.md#all-cases) · [포스터 및 타이포그래피 (146)](README.md#category-posters-typography) · [GIF 및 애니메이션 (90)](README.md#category-gif-animation) · [캐릭터 및 일관성 (75)](README.md#category-characters-consistency) · [브랜드 및 제품 비주얼 (50)](README.md#category-brand-products) · [SVG 및 디자인 에셋 (43)](README.md#category-svg-design-assets) · [인포그래픽 (22)](README.md#category-infographics) · [마크업 및 특정 영역 편집 (16)](README.md#category-markup-edits) · [인테리어 및 건축 (9)](README.md#category-interiors-architecture)
+[전체 (460)](README.md#all-cases) · [포스터 및 타이포그래피 (154)](README.md#category-posters-typography) · [GIF 및 애니메이션 (90)](README.md#category-gif-animation) · [캐릭터 및 일관성 (75)](README.md#category-characters-consistency) · [브랜드 및 제품 비주얼 (51)](README.md#category-brand-products) · [SVG 및 디자인 에셋 (43)](README.md#category-svg-design-assets) · [인포그래픽 (22)](README.md#category-infographics) · [마크업 및 특정 영역 편집 (16)](README.md#category-markup-edits) · [인테리어 및 건축 (9)](README.md#category-interiors-architecture)
 
 <a id="contents"></a>
 
@@ -156,10 +156,10 @@ curl https://api.openai.com/v1/images/generations \
 | --- | --- |
 | 📝 전체 프롬프트 | **156** |
 | ⭐ 추천 | **12** |
-| 🗂️ CMS 자료 수 | **322** |
-| 🔄 마지막 업데이트 | **2026-12-05 UTC 07:46:04** |
+| 🗂️ CMS 자료 수 | **331** |
+| 🔄 마지막 업데이트 | **2026-12-05 UTC 17:13:26** |
 
-<!-- cms-stats 322 2026-12-05T07:46:04Z -->
+<!-- cms-stats 331 2026-12-05T17:13:26Z -->
 
 <a id="featured"></a>
 
@@ -537,28 +537,28 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 
 ## 📋 모든 사례
 
-이 언어 버전에는 번역된 개요, API 빠른 시작, 실시간 통계 및 모든 엄선 사례가 포함되어 있습니다. 번역되지 않은 영어 프롬프트 중복을 줄이기 위해 전체 451개 사례는 아래 카테고리 링크 또는 한국어 웹 갤러리에서 확인하세요.
+이 언어 버전에는 번역된 개요, API 빠른 시작, 실시간 통계 및 모든 엄선 사례가 포함되어 있습니다. 번역되지 않은 영어 프롬프트 중복을 줄이기 위해 전체 460개 사례는 아래 카테고리 링크 또는 한국어 웹 갤러리에서 확인하세요.
 
 | 카테고리 | 사례 수 | 사례 보기 |
 | --- | ---: | --- |
-| 포스터 및 타이포그래피 | **146** | [영어로 읽기](README.md#category-posters-typography) |
+| 포스터 및 타이포그래피 | **154** | [영어로 읽기](README.md#category-posters-typography) |
 | GIF 및 애니메이션 | **90** | [영어로 읽기](README.md#category-gif-animation) |
 | 캐릭터 및 일관성 | **75** | [영어로 읽기](README.md#category-characters-consistency) |
-| 브랜드 및 제품 비주얼 | **50** | [영어로 읽기](README.md#category-brand-products) |
+| 브랜드 및 제품 비주얼 | **51** | [영어로 읽기](README.md#category-brand-products) |
 | SVG 및 디자인 에셋 | **43** | [영어로 읽기](README.md#category-svg-design-assets) |
 | 인포그래픽 | **22** | [영어로 읽기](README.md#category-infographics) |
 | 마크업 및 특정 영역 편집 | **16** | [영어로 읽기](README.md#category-markup-edits) |
 | 인테리어 및 건축 | **9** | [영어로 읽기](README.md#category-interiors-architecture) |
 
-**[👉 영어 메인 페이지에서 전체 451개 사례 보기 →](README.md#all-cases)**
+**[👉 영어 메인 페이지에서 전체 460개 사례 보기 →](README.md#all-cases)**
 
 [Raphael 한국어 웹 갤러리 열기 ↗](https://raphael.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=repository&utm_campaign=gpt_image_2_6_launch&utm_content=localized_all_cases&utm_term=ko-KR)
 
 <a id="cms-latest"></a>
 
-## 🆕 최근 추가 (322)
+## 🆕 최근 추가 (331)
 
-[최근 추가 (322) →](README.md#cms-latest)
+[최근 추가 (331) →](README.md#cms-latest)
 
 <a id="using"></a>
 
