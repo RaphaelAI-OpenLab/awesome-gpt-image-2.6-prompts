@@ -58,7 +58,7 @@ La generación gratuita usa el modo básico. Los requisitos de créditos y plane
 
 ## 🏷️ Explorar por categoría
 
-[Todos (472)](README.md#all-cases) · [Pósteres y tipografía (162)](README.md#category-posters-typography) · [GIF y animación (90)](README.md#category-gif-animation) · [Personajes y coherencia (75)](README.md#category-characters-consistency) · [Imágenes de marca y producto (51)](README.md#category-brand-products) · [SVG y recursos de diseño (47)](README.md#category-svg-design-assets) · [Infografías (22)](README.md#category-infographics) · [Anotaciones y ediciones específicas (16)](README.md#category-markup-edits) · [Interiores y arquitectura (9)](README.md#category-interiors-architecture)
+[Todos (488)](README.md#all-cases) · [Pósteres y tipografía (175)](README.md#category-posters-typography) · [GIF y animación (90)](README.md#category-gif-animation) · [Personajes y coherencia (77)](README.md#category-characters-consistency) · [Imágenes de marca y producto (51)](README.md#category-brand-products) · [SVG y recursos de diseño (47)](README.md#category-svg-design-assets) · [Infografías (22)](README.md#category-infographics) · [Anotaciones y ediciones específicas (16)](README.md#category-markup-edits) · [Interiores y arquitectura (10)](README.md#category-interiors-architecture)
 
 <a id="contents"></a>
 
@@ -156,10 +156,10 @@ curl https://api.openai.com/v1/images/generations \
 | --- | --- |
 | 📝 Total de prompts | **156** |
 | ⭐ Destacados | **12** |
-| 🗂️ Recursos en el CMS | **343** |
-| 🔄 Última actualización | **2026-12-06 UTC 01:41:34** |
+| 🗂️ Recursos en el CMS | **359** |
+| 🔄 Última actualización | **2026-12-06 UTC 13:30:09** |
 
-<!-- cms-stats 343 2026-12-06T01:41:34Z -->
+<!-- cms-stats 359 2026-12-06T13:30:09Z -->
 
 <a id="featured"></a>
 
@@ -537,28 +537,28 @@ Las vistas previas de video son el primer cuadro; abre el archivo enlazado para 
 
 ## 📋 Todos los casos
 
-Esta edición localizada incluye la introducción traducida, el inicio rápido de la API, estadísticas en vivo y todos los casos destacados. Para evitar duplicar prompts en inglés sin traducir en 14 archivos, navega por el índice completo de 472 casos por categoría abajo o abre la galería web localizada.
+Esta edición localizada incluye la introducción traducida, el inicio rápido de la API, estadísticas en vivo y todos los casos destacados. Para evitar duplicar prompts en inglés sin traducir en 14 archivos, navega por el índice completo de 488 casos por categoría abajo o abre la galería web localizada.
 
 | Categoría | Casos | Ver ejemplos |
 | --- | ---: | --- |
-| Pósteres y tipografía | **162** | [Leer en inglés](README.md#category-posters-typography) |
+| Pósteres y tipografía | **175** | [Leer en inglés](README.md#category-posters-typography) |
 | GIF y animación | **90** | [Leer en inglés](README.md#category-gif-animation) |
-| Personajes y coherencia | **75** | [Leer en inglés](README.md#category-characters-consistency) |
+| Personajes y coherencia | **77** | [Leer en inglés](README.md#category-characters-consistency) |
 | Imágenes de marca y producto | **51** | [Leer en inglés](README.md#category-brand-products) |
 | SVG y recursos de diseño | **47** | [Leer en inglés](README.md#category-svg-design-assets) |
 | Infografías | **22** | [Leer en inglés](README.md#category-infographics) |
 | Anotaciones y ediciones específicas | **16** | [Leer en inglés](README.md#category-markup-edits) |
-| Interiores y arquitectura | **9** | [Leer en inglés](README.md#category-interiors-architecture) |
+| Interiores y arquitectura | **10** | [Leer en inglés](README.md#category-interiors-architecture) |
 
-**[👉 Ver la colección completa en inglés (los 472 casos) →](README.md#all-cases)**
+**[👉 Ver la colección completa en inglés (los 488 casos) →](README.md#all-cases)**
 
 [Abrir la galería web de Raphael en español ↗](https://raphael.app/es/gpt-image-2-6-prompts?utm_source=github&utm_medium=repository&utm_campaign=gpt_image_2_6_launch&utm_content=localized_all_cases&utm_term=es-419)
 
 <a id="cms-latest"></a>
 
-## 🆕 Agregado recientemente (343)
+## 🆕 Agregado recientemente (359)
 
-[Agregado recientemente (343) →](README.md#cms-latest)
+[Agregado recientemente (359) →](README.md#cms-latest)
 
 <a id="using"></a>
 
