@@ -58,7 +58,7 @@ Tạo ảnh miễn phí sử dụng chế độ cơ bản. Yêu cầu về tín 
 
 ## 🏷️ Duyệt theo danh mục
 
-[Tất cả (505)](README.md#all-cases) · [Áp phích và nghệ thuật chữ (179)](README.md#category-posters-typography) · [GIF và hoạt ảnh (90)](README.md#category-gif-animation) · [Nhân vật và tính nhất quán (86)](README.md#category-characters-consistency) · [Hình ảnh thương hiệu và sản phẩm (55)](README.md#category-brand-products) · [SVG và tài nguyên thiết kế (47)](README.md#category-svg-design-assets) · [Đồ họa thông tin (22)](README.md#category-infographics) · [Đánh dấu và chỉnh sửa có mục tiêu (16)](README.md#category-markup-edits) · [Nội thất và kiến trúc (10)](README.md#category-interiors-architecture)
+[Tất cả (515)](README.md#all-cases) · [Áp phích và nghệ thuật chữ (186)](README.md#category-posters-typography) · [GIF và hoạt ảnh (90)](README.md#category-gif-animation) · [Nhân vật và tính nhất quán (87)](README.md#category-characters-consistency) · [Hình ảnh thương hiệu và sản phẩm (57)](README.md#category-brand-products) · [SVG và tài nguyên thiết kế (47)](README.md#category-svg-design-assets) · [Đồ họa thông tin (22)](README.md#category-infographics) · [Đánh dấu và chỉnh sửa có mục tiêu (16)](README.md#category-markup-edits) · [Nội thất và kiến trúc (10)](README.md#category-interiors-architecture)
 
 <a id="contents"></a>
 
@@ -156,10 +156,10 @@ curl https://api.openai.com/v1/images/generations \
 | --- | --- |
 | 📝 Tổng số prompt | **156** |
 | ⭐ Nổi bật | **12** |
-| 🗂️ Tổng số tư liệu trong CMS | **376** |
-| 🔄 Cập nhật lần cuối | **2026-12-06 UTC 22:47:26** |
+| 🗂️ Tổng số tư liệu trong CMS | **386** |
+| 🔄 Cập nhật lần cuối | **2026-12-07 UTC 08:10:32** |
 
-<!-- cms-stats 376 2026-12-06T22:47:26Z -->
+<!-- cms-stats 386 2026-12-07T08:10:32Z -->
 
 <a id="featured"></a>
 
@@ -537,28 +537,28 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 
 ## 📋 Tất cả trường hợp
 
-Phiên bản ngôn ngữ này gồm phần giới thiệu đã dịch, hướng dẫn API nhanh, thống kê trực tiếp và toàn bộ ví dụ nổi bật. Để tránh lặp lại prompt tiếng Anh chưa dịch ở 14 tệp, hãy duyệt danh mục đầy đủ 505 ví dụ bên dưới hoặc mở thư viện web bản địa hóa.
+Phiên bản ngôn ngữ này gồm phần giới thiệu đã dịch, hướng dẫn API nhanh, thống kê trực tiếp và toàn bộ ví dụ nổi bật. Để tránh lặp lại prompt tiếng Anh chưa dịch ở 14 tệp, hãy duyệt danh mục đầy đủ 515 ví dụ bên dưới hoặc mở thư viện web bản địa hóa.
 
 | Danh mục | Số ví dụ | Xem ví dụ |
 | --- | ---: | --- |
-| Áp phích và nghệ thuật chữ | **179** | [Đọc bằng tiếng Anh](README.md#category-posters-typography) |
+| Áp phích và nghệ thuật chữ | **186** | [Đọc bằng tiếng Anh](README.md#category-posters-typography) |
 | GIF và hoạt ảnh | **90** | [Đọc bằng tiếng Anh](README.md#category-gif-animation) |
-| Nhân vật và tính nhất quán | **86** | [Đọc bằng tiếng Anh](README.md#category-characters-consistency) |
-| Hình ảnh thương hiệu và sản phẩm | **55** | [Đọc bằng tiếng Anh](README.md#category-brand-products) |
+| Nhân vật và tính nhất quán | **87** | [Đọc bằng tiếng Anh](README.md#category-characters-consistency) |
+| Hình ảnh thương hiệu và sản phẩm | **57** | [Đọc bằng tiếng Anh](README.md#category-brand-products) |
 | SVG và tài nguyên thiết kế | **47** | [Đọc bằng tiếng Anh](README.md#category-svg-design-assets) |
 | Đồ họa thông tin | **22** | [Đọc bằng tiếng Anh](README.md#category-infographics) |
 | Đánh dấu và chỉnh sửa có mục tiêu | **16** | [Đọc bằng tiếng Anh](README.md#category-markup-edits) |
 | Nội thất và kiến trúc | **10** | [Đọc bằng tiếng Anh](README.md#category-interiors-architecture) |
 
-**[👉 Xem toàn bộ bộ sưu tập bằng tiếng Anh (đủ 505 ví dụ) →](README.md#all-cases)**
+**[👉 Xem toàn bộ bộ sưu tập bằng tiếng Anh (đủ 515 ví dụ) →](README.md#all-cases)**
 
 [Mở thư viện web Raphael tiếng Việt ↗](https://raphael.app/vi/gpt-image-2-6-prompts?utm_source=github&utm_medium=repository&utm_campaign=gpt_image_2_6_launch&utm_content=localized_all_cases&utm_term=vi-VN)
 
 <a id="cms-latest"></a>
 
-## 🆕 Mới thêm gần đây (376)
+## 🆕 Mới thêm gần đây (386)
 
-[Mới thêm gần đây (376) →](README.md#cms-latest)
+[Mới thêm gần đây (386) →](README.md#cms-latest)
 
 <a id="using"></a>
 
