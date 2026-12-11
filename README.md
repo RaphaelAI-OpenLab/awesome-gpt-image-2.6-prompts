@@ -25,7 +25,7 @@
 
 | Unique cases | CMS synced rows | Last sync (UTC) | Last sync (UTC+8) | Full archive |
 | ---: | ---: | --- | --- | --- |
-| **633** | **504** | `2026-12-10 19:42:33` | `2026-12-11 03:42:33` | [Browse all 633 cases →](docs/ALL_CASES.md) |
+| **640** | **511** | `2026-12-11 06:21:41` | `2026-12-11 14:21:41` | [Browse all 640 cases →](docs/ALL_CASES.md) |
 
 ---
 
@@ -58,7 +58,7 @@ Free generation uses the basic mode. Other models have their own credit and plan
 
 ## 🏷️ Browse by category
 
-[All (633)](#all-cases) · [Posters & typography (237)](#category-posters-typography) · [Characters & consistency (129)](#category-characters-consistency) · [GIF & animation (93)](#category-gif-animation) · [Brand & product visuals (65)](#category-brand-products) · [SVG & design assets (57)](#category-svg-design-assets) · [Infographics (22)](#category-infographics) · [Markup & targeted edits (17)](#category-markup-edits) · [Interiors & architecture (13)](#category-interiors-architecture)
+[All (640)](#all-cases) · [Posters & typography (237)](#category-posters-typography) · [Characters & consistency (129)](#category-characters-consistency) · [GIF & animation (93)](#category-gif-animation) · [Brand & product visuals (67)](#category-brand-products) · [SVG & design assets (62)](#category-svg-design-assets) · [Infographics (22)](#category-infographics) · [Markup & targeted edits (17)](#category-markup-edits) · [Interiors & architecture (13)](#category-interiors-architecture)
 
 <a id="contents"></a>
 
@@ -154,14 +154,14 @@ curl https://api.openai.com/v1/images/generations \
 
 | **Metric** | **Count** |
 | --- | --- |
-| 📝 Total prompts | **631** |
+| 📝 Total prompts | **638** |
 | ⭐ Featured | **12** |
-| 🗂️ CMS materials | **504** |
-| 🔄 Last updated | **2026-12-10 UTC 19:42:33** |
-| 📚 Total unique cases | **633** (158 curated + 475 new CMS; 29 matched curated) |
-| 📂 Complete archive | [All 633 cases (paginated, &lt;=96 KB)](docs/ALL_CASES.md) · [By category](#all-cases) |
+| 🗂️ CMS materials | **511** |
+| 🔄 Last updated | **2026-12-11 UTC 06:21:41** |
+| 📚 Total unique cases | **640** (158 curated + 482 new CMS; 29 matched curated) |
+| 📂 Complete archive | [All 640 cases (paginated, &lt;=96 KB)](docs/ALL_CASES.md) · [By category](#all-cases) |
 
-<!-- cms-stats 504 2026-12-10T19:42:33Z -->
+<!-- cms-stats 511 2026-12-11T06:21:41Z -->
 
 <a id="featured"></a>
 
@@ -543,16 +543,16 @@ To keep GitHub server-side rendering (SSR) fast and prevent GitHub’s 512 KiB R
 
 | Category | Curated | New CMS | Total | Catalog |
 | --- | ---: | ---: | ---: | --- |
-| <a id="category-brand-products"></a>Brand & product visuals | 8 | 57 | **65** | [Open catalog →](categories/brand-products.md) |
+| <a id="category-brand-products"></a>Brand & product visuals | 8 | 59 | **67** | [Open catalog →](categories/brand-products.md) |
 | <a id="category-posters-typography"></a>Posters & typography | 9 | 228 | **237** | [Open catalog →](categories/posters-typography.md) |
 | <a id="category-infographics"></a>Infographics | 8 | 14 | **22** | [Open catalog →](categories/infographics.md) |
 | <a id="category-interiors-architecture"></a>Interiors & architecture | 3 | 10 | **13** | [Open catalog →](categories/interiors-architecture.md) |
 | <a id="category-characters-consistency"></a>Characters & consistency | 26 | 103 | **129** | [Open catalog →](categories/characters-consistency.md) |
 | <a id="category-markup-edits"></a>Markup & targeted edits | 11 | 6 | **17** | [Open catalog →](categories/markup-edits.md) |
-| <a id="category-svg-design-assets"></a>SVG & design assets | 4 | 53 | **57** | [Open catalog →](categories/svg-design-assets.md) |
+| <a id="category-svg-design-assets"></a>SVG & design assets | 4 | 58 | **62** | [Open catalog →](categories/svg-design-assets.md) |
 | <a id="category-gif-animation"></a>GIF & animation | 89 | 4 | **93** | [Open catalog →](categories/gif-animation.md) |
 
-**[👉 Browse all 633 unique cases (paginated archive) →](docs/ALL_CASES.md)**
+**[👉 Browse all 640 unique cases (paginated archive) →](docs/ALL_CASES.md)**
 
 <a id="collection"></a>
 
@@ -562,49 +562,49 @@ All **15** curated copy-paste prompt recipes are indexed in [docs/FULL_PROMPTS.m
 
 <a id="cms-latest"></a>
 
-## 🆕 Recently added (504)
+## 🆕 Recently added (511)
 
 Automatically synced from Directus CMS (`content/cms-materials.json`). Images load directly from first-party R2 links without bloating Git; every entry has a standalone detail page under `cases/cms-*/`.
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-793eb29c/README.md"><img src="https://awesome.raphael.app/materials/f78238a1-fb76-4322-894d-8301d69c207b.jpg" alt="水中古殿的淡彩千手法相" width="360" /></a><br /><strong><a href="cases/cms-793eb29c/README.md">水中古殿的淡彩千手法相</a></strong><br /><sub>SVG &amp; design assets · 2026-12-10 · @DeepBlueX0</sub><br /><sub>真人化動漫遊戲女角色 × Thousand-Armed Iconography 千手法相 × Sculptural Choreography 雕塑式編舞 × Astral Manifestation 靈體顯化 × 超現實寫實攝影。  每張獨立隨機抽取一位不同作品的成年動漫遊…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-052e12de/README.md"><img src="https://awesome.raphael.app/materials/a6d9e607-0c20-4047-ab75-29302cf6999c.jpg" alt="剧场里的紫电千手法相" width="360" /></a><br /><strong><a href="cases/cms-052e12de/README.md">剧场里的紫电千手法相</a></strong><br /><sub>SVG &amp; design assets · 2026-12-10 · @DeepBlueX0</sub><br /><sub>真人化動漫遊戲女角色 × Thousand-Armed Iconography 千手法相 × Sculptural Choreography 雕塑式編舞 × Astral Manifestation 靈體顯化 × 超現實寫實攝影。  每張獨立隨機抽取一位不同作品的成年動漫遊…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-322846dd/README.md"><img src="https://awesome.raphael.app/materials/d701c6fd-bd48-4c8a-9563-b992a1099f6e.jpg" alt="山麓古建的复古旅行插画" width="360" /></a><br /><strong><a href="cases/cms-322846dd/README.md">山麓古建的复古旅行插画</a></strong><br /><sub>SVG &amp; design assets · 2026-12-11 · @Ziha_ai</sub><br /><sub>Transform the uploaded photograph into a beautiful retro flat vector travel poster illustration, inspired by modern Japanese and East Asi…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-1d535275/README.md"><img src="https://awesome.raphael.app/materials/40067a1b-03b8-4482-9148-34579fb752fc.jpg" alt="上海东方明珠的复古旅行插画" width="360" /></a><br /><strong><a href="cases/cms-1d535275/README.md">上海东方明珠的复古旅行插画</a></strong><br /><sub>SVG &amp; design assets · 2026-12-11 · @Ziha_ai</sub><br /><sub>Transform the uploaded photograph into a beautiful retro flat vector travel poster illustration, inspired by modern Japanese and East Asi…</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-e50eb713/README.md"><img src="https://awesome.raphael.app/materials/df26aa87-3c9b-4b32-bf5d-44e4cbb0cc31.jpg" alt="夜城高架上的金色千手法相" width="360" /></a><br /><strong><a href="cases/cms-e50eb713/README.md">夜城高架上的金色千手法相</a></strong><br /><sub>SVG &amp; design assets · 2026-12-10 · @DeepBlueX0</sub><br /><sub>真人化動漫遊戲女角色 × Thousand-Armed Iconography 千手法相 × Sculptural Choreography 雕塑式編舞 × Astral Manifestation 靈體顯化 × 超現實寫實攝影。  每張獨立隨機抽取一位不同作品的成年動漫遊…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-93e73c25/README.md"><img src="https://awesome.raphael.app/materials/85ff39ab-3291-4596-8030-6f5400c889c0.jpg" alt="山谷里的彩虹补色站" width="360" /></a><br /><strong><a href="cases/cms-93e73c25/README.md">山谷里的彩虹补色站</a></strong><br /><sub>Characters &amp; consistency · 2026-12-10 · @DeepBlueX0</sub><br /><sub>自然現象 × Surreal Documentary Photography 超現實紀實攝影 × 公共工程 × 自然現象實體化。  每張獨立抽取一種具有廣泛辨識度的自然事物、自然現象、地理景觀或天文現象。  假設大自然由某個神秘的工程維護體系負責日常運作，所有自然現象都可能…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-ebcb1954/README.md"><img src="https://awesome.raphael.app/materials/b9d90366-7296-4e65-b3bb-93cdc2a6a029.jpg" alt="山间白墙村落的复古旅行插画" width="360" /></a><br /><strong><a href="cases/cms-ebcb1954/README.md">山间白墙村落的复古旅行插画</a></strong><br /><sub>SVG &amp; design assets · 2026-12-11 · @Ziha_ai</sub><br /><sub>Transform the uploaded photograph into a beautiful retro flat vector travel poster illustration, inspired by modern Japanese and East Asi…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-049db726/README.md"><img src="https://awesome.raphael.app/materials/193ea993-d43f-4319-8521-033e3790d4b5.jpg" alt="飞檐楼阁的复古旅行插画" width="360" /></a><br /><strong><a href="cases/cms-049db726/README.md">飞檐楼阁的复古旅行插画</a></strong><br /><sub>SVG &amp; design assets · 2026-12-11 · @Ziha_ai</sub><br /><sub>Transform the uploaded photograph into a beautiful retro flat vector travel poster illustration, inspired by modern Japanese and East Asi…</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-05cb58b7/README.md"><img src="https://awesome.raphael.app/materials/da095d35-f070-46b8-89b8-76a36c928f71.jpg" alt="冰川裂缝维修工地" width="360" /></a><br /><strong><a href="cases/cms-05cb58b7/README.md">冰川裂缝维修工地</a></strong><br /><sub>Characters &amp; consistency · 2026-12-10 · @DeepBlueX0</sub><br /><sub>自然現象 × Surreal Documentary Photography 超現實紀實攝影 × 公共工程 × 自然現象實體化。  每張獨立抽取一種具有廣泛辨識度的自然事物、自然現象、地理景觀或天文現象。  假設大自然由某個神秘的工程維護體系負責日常運作，所有自然現象都可能…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-f7bc7eeb/README.md"><img src="https://awesome.raphael.app/materials/9aa5212e-cdfc-435d-8b0e-7b05d65a3fa2.jpg" alt="火山口的岩浆导流工程" width="360" /></a><br /><strong><a href="cases/cms-f7bc7eeb/README.md">火山口的岩浆导流工程</a></strong><br /><sub>Characters &amp; consistency · 2026-12-10 · @DeepBlueX0</sub><br /><sub>自然現象 × Surreal Documentary Photography 超現實紀實攝影 × 公共工程 × 自然現象實體化。  每張獨立抽取一種具有廣泛辨識度的自然事物、自然現象、地理景觀或天文現象。  假設大自然由某個神秘的工程維護體系負責日常運作，所有自然現象都可能…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-00890c89/README.md"><img src="https://awesome.raphael.app/materials/45dc8006-fcba-4765-9a59-0b4a397d0d99.jpg" alt="深夜厨房的钨丝灯人像" width="360" /></a><br /><strong><a href="cases/cms-00890c89/README.md">深夜厨房的钨丝灯人像</a></strong><br /><sub>Brand &amp; product visuals · 2026-12-11 · @ozansihay</sub><br /><sub>Use the uploaded photo as the only identity reference: keep his exact face, bone structure, nose, eye shape, eyebrows, hairline, beard pa…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-3420186d/README.md"><img src="https://awesome.raphael.app/materials/1f380485-5e3f-444f-9c96-862ee58cbca3.jpg" alt="爱彼皇家橡树镂空腕表微距" width="360" /></a><br /><strong><a href="cases/cms-3420186d/README.md">爱彼皇家橡树镂空腕表微距</a></strong><br /><sub>SVG &amp; design assets · 2026-12-11 · @maxxmalist</sub><br /><sub>{   &quot;prompt_type&quot;: &quot;photorealistic_luxury_watch_macro&quot;,   &quot;subject&quot;: {     &quot;primary_object&quot;: &quot;Audemars Piguet Royal Oak Openworked (Skele…</sub></td>
 </tr>
 </table>
 
 | # | Added | Example | Category | Author | Original source |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-10 | [水中古殿的淡彩千手法相](cases/cms-793eb29c/README.md) | SVG & design assets | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129721800850374918) · [R2](https://awesome.raphael.app/materials/f78238a1-fb76-4322-894d-8301d69c207b.jpg) |
-| 2 | 2026-12-10 | [剧场里的紫电千手法相](cases/cms-052e12de/README.md) | SVG & design assets | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129721800850374918) · [R2](https://awesome.raphael.app/materials/a6d9e607-0c20-4047-ab75-29302cf6999c.jpg) |
-| 3 | 2026-12-10 | [夜城高架上的金色千手法相](cases/cms-e50eb713/README.md) | SVG & design assets | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129721800850374918) · [R2](https://awesome.raphael.app/materials/df26aa87-3c9b-4b32-bf5d-44e4cbb0cc31.jpg) |
-| 4 | 2026-12-10 | [山谷里的彩虹补色站](cases/cms-93e73c25/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130899754175639916) · [R2](https://awesome.raphael.app/materials/85ff39ab-3291-4596-8030-6f5400c889c0.jpg) |
-| 5 | 2026-12-10 | [冰川裂缝维修工地](cases/cms-05cb58b7/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130899754175639916) · [R2](https://awesome.raphael.app/materials/da095d35-f070-46b8-89b8-76a36c928f71.jpg) |
-| 6 | 2026-12-10 | [火山口的岩浆导流工程](cases/cms-f7bc7eeb/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130899754175639916) · [R2](https://awesome.raphael.app/materials/9aa5212e-cdfc-435d-8b0e-7b05d65a3fa2.jpg) |
-| 7 | 2026-12-10 | [山巅施工队修补月球](cases/cms-d5aa4c72/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130899754175639916) · [R2](https://awesome.raphael.app/materials/5053738d-3553-41bc-96b0-31334e607f8e.jpg) |
-| 8 | 2026-12-10 | [山谷上空的彩虹检修吊篮](cases/cms-ed89a7fd/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130899754175639916) · [R2](https://awesome.raphael.app/materials/2a643e6b-7126-4d8b-95e1-4c117837d67d.jpg) |
-| 9 | 2026-12-10 | [轨道视角下的未完工地球（双模型对比）](cases/cms-8288dc3a/README.md) | Characters & consistency | [@ZondarkAI](https://x.com/ZondarkAI) | [Post](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/26a75823-a1c7-40ad-8201-9c6d81cd4761.jpg) |
-| 10 | 2026-12-10 | [纳米布沙漠的玻璃闪电（双模型对比）](cases/cms-73de0d85/README.md) | Characters & consistency | [@ZondarkAI](https://x.com/ZondarkAI) | [Post](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/99f2529f-fdd8-4abe-a605-6be67246b5c5.jpg) |
-| 11 | 2026-12-10 | [雨后高架上的环形巨行星（双模型对比）](cases/cms-6d5b4a36/README.md) | Brand & product visuals | [@ZondarkAI](https://x.com/ZondarkAI) | [Post](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/d8b3da20-3d09-47b2-81d4-cbb6d5dc1644.jpg) |
-| 12 | 2026-12-10 | [琥珀墨镜与紫衣螺钿肖像](cases/cms-b3d9b743/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2125198496110432657) · [R2](https://awesome.raphael.app/materials/858c7427-c583-465a-aafb-081ced9707c5.jpg) |
-| 13 | 2026-12-10 | [金玫瑰与长剑螺钿肖像](cases/cms-419950d7/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2125198496110432657) · [R2](https://awesome.raphael.app/materials/7e522941-84d2-47a0-8c9e-3ea840046608.jpg) |
-| 14 | 2026-12-10 | [蓝发花饰螺钿肖像](cases/cms-d722783e/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2125198496110432657) · [R2](https://awesome.raphael.app/materials/65ea0f83-b196-42bc-920a-f081807ac2cf.jpg) |
-| 15 | 2026-12-10 | [霜晶缝隙中的红色节肢生物](cases/cms-d2f32fd6/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130546988450230523) · [R2](https://awesome.raphael.app/materials/47cfe00a-3c9e-4ab9-836d-e5b851945450.jpg) |
-| 16 | 2026-12-10 | [沙暴中的拱背生物](cases/cms-3b24b341/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130546988450230523) · [R2](https://awesome.raphael.app/materials/8c581840-316b-43d3-8bd6-44c75a706a4e.jpg) |
-| 17 | 2026-12-10 | [熔岩流边的黑甲生物](cases/cms-cef610d3/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130546988450230523) · [R2](https://awesome.raphael.app/materials/4f88aa21-1595-4ede-9995-1b9aa0a4d953.jpg) |
-| 18 | 2026-12-10 | [气态巨行星云带中的碧绿生物](cases/cms-b27d8869/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130546988450230523) · [R2](https://awesome.raphael.app/materials/f9107995-297a-4934-9ba5-1d2ed922262a.jpg) |
-| 19 | 2026-12-10 | [一粒一世界白米饭海报](cases/cms-b48fda2e/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130295686243713476) · [R2](https://awesome.raphael.app/materials/b13c589b-e1e4-4f3f-aa83-ab7c1b967e74.jpg) |
-| 20 | 2026-12-10 | [粉发女子与樱花纸雕](cases/cms-b78ff0dc/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130633603172434104) · [R2](https://awesome.raphael.app/materials/f4033cc1-cda3-4c1e-9a3c-4331f50fb448.jpg) |
+| 1 | 2026-12-11 | [山麓古建的复古旅行插画](cases/cms-322846dd/README.md) | SVG & design assets | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2130169918880674250) · [R2](https://awesome.raphael.app/materials/d701c6fd-bd48-4c8a-9563-b992a1099f6e.jpg) |
+| 2 | 2026-12-11 | [上海东方明珠的复古旅行插画](cases/cms-1d535275/README.md) | SVG & design assets | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2130169918880674250) · [R2](https://awesome.raphael.app/materials/40067a1b-03b8-4482-9148-34579fb752fc.jpg) |
+| 3 | 2026-12-11 | [山间白墙村落的复古旅行插画](cases/cms-ebcb1954/README.md) | SVG & design assets | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2130169918880674250) · [R2](https://awesome.raphael.app/materials/b9d90366-7296-4e65-b3bb-93cdc2a6a029.jpg) |
+| 4 | 2026-12-11 | [飞檐楼阁的复古旅行插画](cases/cms-049db726/README.md) | SVG & design assets | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2130169918880674250) · [R2](https://awesome.raphael.app/materials/193ea993-d43f-4319-8521-033e3790d4b5.jpg) |
+| 5 | 2026-12-11 | [深夜厨房的钨丝灯人像](cases/cms-00890c89/README.md) | Brand & product visuals | [@ozansihay](https://x.com/ozansihay) | [Post](https://x.com/ozansihay/status/2130337478460469424) · [R2](https://awesome.raphael.app/materials/45dc8006-fcba-4765-9a59-0b4a397d0d99.jpg) |
+| 6 | 2026-12-11 | [爱彼皇家橡树镂空腕表微距](cases/cms-3420186d/README.md) | SVG & design assets | [@maxxmalist](https://x.com/maxxmalist) | [Post](https://x.com/maxxmalist/status/2130378622100009461) · [R2](https://awesome.raphael.app/materials/1f380485-5e3f-444f-9c96-862ee58cbca3.jpg) |
+| 7 | 2026-12-10 | [土耳其老茶馆的斟茶瞬间](cases/cms-d90d6d6e/README.md) | Brand & product visuals | [@ozansihay](https://x.com/ozansihay) | [Post](https://x.com/ozansihay/status/2130335900798222386) · [R2](https://awesome.raphael.app/materials/3cc573e4-4e7e-4837-aedc-804eac1f3174.jpg) |
+| 8 | 2026-12-10 | [水中古殿的淡彩千手法相](cases/cms-793eb29c/README.md) | SVG & design assets | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129721800850374918) · [R2](https://awesome.raphael.app/materials/f78238a1-fb76-4322-894d-8301d69c207b.jpg) |
+| 9 | 2026-12-10 | [剧场里的紫电千手法相](cases/cms-052e12de/README.md) | SVG & design assets | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129721800850374918) · [R2](https://awesome.raphael.app/materials/a6d9e607-0c20-4047-ab75-29302cf6999c.jpg) |
+| 10 | 2026-12-10 | [夜城高架上的金色千手法相](cases/cms-e50eb713/README.md) | SVG & design assets | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129721800850374918) · [R2](https://awesome.raphael.app/materials/df26aa87-3c9b-4b32-bf5d-44e4cbb0cc31.jpg) |
+| 11 | 2026-12-10 | [山谷里的彩虹补色站](cases/cms-93e73c25/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130899754175639916) · [R2](https://awesome.raphael.app/materials/85ff39ab-3291-4596-8030-6f5400c889c0.jpg) |
+| 12 | 2026-12-10 | [冰川裂缝维修工地](cases/cms-05cb58b7/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130899754175639916) · [R2](https://awesome.raphael.app/materials/da095d35-f070-46b8-89b8-76a36c928f71.jpg) |
+| 13 | 2026-12-10 | [火山口的岩浆导流工程](cases/cms-f7bc7eeb/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130899754175639916) · [R2](https://awesome.raphael.app/materials/9aa5212e-cdfc-435d-8b0e-7b05d65a3fa2.jpg) |
+| 14 | 2026-12-10 | [山巅施工队修补月球](cases/cms-d5aa4c72/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130899754175639916) · [R2](https://awesome.raphael.app/materials/5053738d-3553-41bc-96b0-31334e607f8e.jpg) |
+| 15 | 2026-12-10 | [山谷上空的彩虹检修吊篮](cases/cms-ed89a7fd/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130899754175639916) · [R2](https://awesome.raphael.app/materials/2a643e6b-7126-4d8b-95e1-4c117837d67d.jpg) |
+| 16 | 2026-12-10 | [轨道视角下的未完工地球（双模型对比）](cases/cms-8288dc3a/README.md) | Characters & consistency | [@ZondarkAI](https://x.com/ZondarkAI) | [Post](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/26a75823-a1c7-40ad-8201-9c6d81cd4761.jpg) |
+| 17 | 2026-12-10 | [纳米布沙漠的玻璃闪电（双模型对比）](cases/cms-73de0d85/README.md) | Characters & consistency | [@ZondarkAI](https://x.com/ZondarkAI) | [Post](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/99f2529f-fdd8-4abe-a605-6be67246b5c5.jpg) |
+| 18 | 2026-12-10 | [雨后高架上的环形巨行星（双模型对比）](cases/cms-6d5b4a36/README.md) | Brand & product visuals | [@ZondarkAI](https://x.com/ZondarkAI) | [Post](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/d8b3da20-3d09-47b2-81d4-cbb6d5dc1644.jpg) |
+| 19 | 2026-12-10 | [琥珀墨镜与紫衣螺钿肖像](cases/cms-b3d9b743/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2125198496110432657) · [R2](https://awesome.raphael.app/materials/858c7427-c583-465a-aafb-081ced9707c5.jpg) |
+| 20 | 2026-12-10 | [金玫瑰与长剑螺钿肖像](cases/cms-419950d7/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2125198496110432657) · [R2](https://awesome.raphael.app/materials/7e522941-84d2-47a0-8c9e-3ea840046608.jpg) |
 
-Showing the latest 20 of 504 synced CMS items. Browse the [complete paginated archive](docs/ALL_CASES.md) or raw JSON in [`content/cms-materials.json`](content/cms-materials.json).
+Showing the latest 20 of 511 synced CMS items. Browse the [complete paginated archive](docs/ALL_CASES.md) or raw JSON in [`content/cms-materials.json`](content/cms-materials.json).
 
 <a id="using"></a>
 

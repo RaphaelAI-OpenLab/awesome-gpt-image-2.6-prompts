@@ -58,7 +58,7 @@ Neden web sitesinde oluşturmalısınız?
 
 ## 🏷️ Kategoriye göre göz atın
 
-[Tümü (633)](README.md#all-cases) · [Afişler ve tipografi (237)](README.md#category-posters-typography) · [Karakterler ve tutarlılık (129)](README.md#category-characters-consistency) · [GIF ve animasyon (93)](README.md#category-gif-animation) · [Marka ve ürün görselleri (65)](README.md#category-brand-products) · [SVG ve tasarım varlıkları (57)](README.md#category-svg-design-assets) · [İnfografikler (22)](README.md#category-infographics) · [İşaretleme ve hedefli düzenlemeler (17)](README.md#category-markup-edits) · [İç mekân ve mimari (13)](README.md#category-interiors-architecture)
+[Tümü (640)](README.md#all-cases) · [Afişler ve tipografi (237)](README.md#category-posters-typography) · [Karakterler ve tutarlılık (129)](README.md#category-characters-consistency) · [GIF ve animasyon (93)](README.md#category-gif-animation) · [Marka ve ürün görselleri (67)](README.md#category-brand-products) · [SVG ve tasarım varlıkları (62)](README.md#category-svg-design-assets) · [İnfografikler (22)](README.md#category-infographics) · [İşaretleme ve hedefli düzenlemeler (17)](README.md#category-markup-edits) · [İç mekân ve mimari (13)](README.md#category-interiors-architecture)
 
 <a id="contents"></a>
 
@@ -154,12 +154,12 @@ curl https://api.openai.com/v1/images/generations \
 
 | **Ölçüt** | **Sayı** |
 | --- | --- |
-| 📝 Toplam istem | **631** |
+| 📝 Toplam istem | **638** |
 | ⭐ Öne çıkanlar | **12** |
-| 🗂️ CMS materyal sayısı | **504** |
-| 🔄 Son güncelleme | **2026-12-10 UTC 19:42:33** |
+| 🗂️ CMS materyal sayısı | **511** |
+| 🔄 Son güncelleme | **2026-12-11 UTC 06:21:41** |
 
-<!-- cms-stats 504 2026-12-10T19:42:33Z -->
+<!-- cms-stats 511 2026-12-11T06:21:41Z -->
 
 <a id="featured"></a>
 
@@ -537,28 +537,28 @@ Video önizlemeleri ilk sabit karedir; hareketi görmek için bağlantılı dosy
 
 ## 📋 Tüm örnekler
 
-Bu yerelleştirilmiş sürüm çevrilmiş genel bakışı, API hızlı başlangıcını, canlı istatistikleri ve öne çıkan tüm örnekleri içerir. Çevrilmemiş İngilizce istemlerin 14 dosyada tekrarlanmasını önlemek için aşağıdaki kategorilerden tüm 633 örneğe geçin veya yerelleştirilmiş web galerisini açın.
+Bu yerelleştirilmiş sürüm çevrilmiş genel bakışı, API hızlı başlangıcını, canlı istatistikleri ve öne çıkan tüm örnekleri içerir. Çevrilmemiş İngilizce istemlerin 14 dosyada tekrarlanmasını önlemek için aşağıdaki kategorilerden tüm 640 örneğe geçin veya yerelleştirilmiş web galerisini açın.
 
 | Kategori | Örnek sayısı | Örnekleri incele |
 | --- | ---: | --- |
 | Afişler ve tipografi | **237** | [İngilizce okuyun](README.md#category-posters-typography) |
 | Karakterler ve tutarlılık | **129** | [İngilizce okuyun](README.md#category-characters-consistency) |
 | GIF ve animasyon | **93** | [İngilizce okuyun](README.md#category-gif-animation) |
-| Marka ve ürün görselleri | **65** | [İngilizce okuyun](README.md#category-brand-products) |
-| SVG ve tasarım varlıkları | **57** | [İngilizce okuyun](README.md#category-svg-design-assets) |
+| Marka ve ürün görselleri | **67** | [İngilizce okuyun](README.md#category-brand-products) |
+| SVG ve tasarım varlıkları | **62** | [İngilizce okuyun](README.md#category-svg-design-assets) |
 | İnfografikler | **22** | [İngilizce okuyun](README.md#category-infographics) |
 | İşaretleme ve hedefli düzenlemeler | **17** | [İngilizce okuyun](README.md#category-markup-edits) |
 | İç mekân ve mimari | **13** | [İngilizce okuyun](README.md#category-interiors-architecture) |
 
-**[👉 İngilizce tam koleksiyonu görüntüle (tüm 633 örnek) →](README.md#all-cases)**
+**[👉 İngilizce tam koleksiyonu görüntüle (tüm 640 örnek) →](README.md#all-cases)**
 
 [Raphael Türkçe web galerisini aç ↗](https://raphael.app/tr/gpt-image-2-6-prompts?utm_source=github&utm_medium=repository&utm_campaign=gpt_image_2_6_launch&utm_content=localized_all_cases&utm_term=tr-TR)
 
 <a id="cms-latest"></a>
 
-## 🆕 Son eklenenler (504)
+## 🆕 Son eklenenler (511)
 
-[Son eklenenler (504) →](README.md#cms-latest)
+[Son eklenenler (511) →](README.md#cms-latest)
 
 <a id="using"></a>
 
