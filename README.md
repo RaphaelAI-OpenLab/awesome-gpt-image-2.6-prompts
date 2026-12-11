@@ -25,7 +25,7 @@
 
 | Unique cases | CMS synced rows | Last sync (UTC) | Last sync (UTC+8) | Full archive |
 | ---: | ---: | --- | --- | --- |
-| **652** | **523** | `2026-12-11 16:01:37` | `2026-12-12 00:01:37` | [Browse all 652 cases →](docs/ALL_CASES.md) |
+| **657** | **528** | `2026-12-11 20:01:45` | `2026-12-12 04:01:45` | [Browse all 657 cases →](docs/ALL_CASES.md) |
 
 ---
 
@@ -58,7 +58,7 @@ Free generation uses the basic mode. Other models have their own credit and plan
 
 ## 🏷️ Browse by category
 
-[All (652)](#all-cases) · [Posters & typography (243)](#category-posters-typography) · [Characters & consistency (130)](#category-characters-consistency) · [GIF & animation (93)](#category-gif-animation) · [Brand & product visuals (71)](#category-brand-products) · [SVG & design assets (62)](#category-svg-design-assets) · [Infographics (23)](#category-infographics) · [Markup & targeted edits (17)](#category-markup-edits) · [Interiors & architecture (13)](#category-interiors-architecture)
+[All (657)](#all-cases) · [Posters & typography (243)](#category-posters-typography) · [Characters & consistency (134)](#category-characters-consistency) · [GIF & animation (93)](#category-gif-animation) · [Brand & product visuals (72)](#category-brand-products) · [SVG & design assets (62)](#category-svg-design-assets) · [Infographics (23)](#category-infographics) · [Markup & targeted edits (17)](#category-markup-edits) · [Interiors & architecture (13)](#category-interiors-architecture)
 
 <a id="contents"></a>
 
@@ -154,14 +154,14 @@ curl https://api.openai.com/v1/images/generations \
 
 | **Metric** | **Count** |
 | --- | --- |
-| 📝 Total prompts | **650** |
+| 📝 Total prompts | **655** |
 | ⭐ Featured | **12** |
-| 🗂️ CMS materials | **523** |
-| 🔄 Last updated | **2026-12-11 UTC 16:01:37** |
-| 📚 Total unique cases | **652** (158 curated + 494 new CMS; 29 matched curated) |
-| 📂 Complete archive | [All 652 cases (paginated, &lt;=96 KB)](docs/ALL_CASES.md) · [By category](#all-cases) |
+| 🗂️ CMS materials | **528** |
+| 🔄 Last updated | **2026-12-11 UTC 20:01:45** |
+| 📚 Total unique cases | **657** (158 curated + 499 new CMS; 29 matched curated) |
+| 📂 Complete archive | [All 657 cases (paginated, &lt;=96 KB)](docs/ALL_CASES.md) · [By category](#all-cases) |
 
-<!-- cms-stats 523 2026-12-11T16:01:37Z -->
+<!-- cms-stats 528 2026-12-11T20:01:45Z -->
 
 <a id="featured"></a>
 
@@ -543,16 +543,16 @@ To keep GitHub server-side rendering (SSR) fast and prevent GitHub’s 512 KiB R
 
 | Category | Curated | New CMS | Total | Catalog |
 | --- | ---: | ---: | ---: | --- |
-| <a id="category-brand-products"></a>Brand & product visuals | 8 | 63 | **71** | [Open catalog →](categories/brand-products.md) |
+| <a id="category-brand-products"></a>Brand & product visuals | 8 | 64 | **72** | [Open catalog →](categories/brand-products.md) |
 | <a id="category-posters-typography"></a>Posters & typography | 9 | 234 | **243** | [Open catalog →](categories/posters-typography.md) |
 | <a id="category-infographics"></a>Infographics | 8 | 15 | **23** | [Open catalog →](categories/infographics.md) |
 | <a id="category-interiors-architecture"></a>Interiors & architecture | 3 | 10 | **13** | [Open catalog →](categories/interiors-architecture.md) |
-| <a id="category-characters-consistency"></a>Characters & consistency | 26 | 104 | **130** | [Open catalog →](categories/characters-consistency.md) |
+| <a id="category-characters-consistency"></a>Characters & consistency | 26 | 108 | **134** | [Open catalog →](categories/characters-consistency.md) |
 | <a id="category-markup-edits"></a>Markup & targeted edits | 11 | 6 | **17** | [Open catalog →](categories/markup-edits.md) |
 | <a id="category-svg-design-assets"></a>SVG & design assets | 4 | 58 | **62** | [Open catalog →](categories/svg-design-assets.md) |
 | <a id="category-gif-animation"></a>GIF & animation | 89 | 4 | **93** | [Open catalog →](categories/gif-animation.md) |
 
-**[👉 Browse all 652 unique cases (paginated archive) →](docs/ALL_CASES.md)**
+**[👉 Browse all 657 unique cases (paginated archive) →](docs/ALL_CASES.md)**
 
 <a id="collection"></a>
 
@@ -562,49 +562,49 @@ All **15** curated copy-paste prompt recipes are indexed in [docs/FULL_PROMPTS.m
 
 <a id="cms-latest"></a>
 
-## 🆕 Recently added (523)
+## 🆕 Recently added (528)
 
 Automatically synced from Directus CMS (`content/cms-materials.json`). Images load directly from first-party R2 links without bloating Git; every entry has a standalone detail page under `cases/cms-*/`.
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="cases/cms-692d5aa1/README.md"><img src="https://awesome.raphael.app/materials/2e97b7a8-0143-478b-bd73-c406f92866d5.jpg" alt="戴透明护目镜的土豆吉祥物（双模型对比）" width="360" /></a><br /><strong><a href="cases/cms-692d5aa1/README.md">戴透明护目镜的土豆吉祥物（双模型对比）</a></strong><br /><sub>Characters &amp; consistency · 2026-12-11 · @argofowl</sub><br /><sub>a 3d potato mascot on a truly transparent background, in clear glass safety goggles, a tiny blue patio chair under one arm, holding a gla…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-9e95808c/README.md"><img src="https://awesome.raphael.app/materials/f5d2f991-59e1-430e-b202-47b51c57acce.jpg" alt="镜面房间里的破碎蓝椅（双模型对比）" width="360" /></a><br /><strong><a href="cases/cms-9e95808c/README.md">镜面房间里的破碎蓝椅（双模型对比）</a></strong><br /><sub>Brand &amp; product visuals · 2026-12-11 · @argofowl</sub><br /><sub>A bright room where every wall, floor, and ceiling is made of mirrors, with a pile of smashed blue plastic patio chairs on the floor.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="cases/cms-7c1a970c/README.md"><img src="https://awesome.raphael.app/materials/5a11b569-a26e-478b-881e-edf1e944cc2f.jpg" alt="凌晨闪光灯下的眼镜土豆（双模型对比）" width="360" /></a><br /><strong><a href="cases/cms-7c1a970c/README.md">凌晨闪光灯下的眼镜土豆（双模型对比）</a></strong><br /><sub>Characters &amp; consistency · 2026-12-11 · @argofowl</sub><br /><sub>a raw 2 am phone flash snapshot of a messy desk, a potato with real glasses taped on, a red buzzer labeled REVOKE in sharpie, a crushed e…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-f35117ba/README.md"><img src="https://awesome.raphael.app/materials/53eda949-51d4-40d2-856d-ff13f705d979.jpg" alt="橡木桌上的黄铜镜与土豆（双模型对比）" width="360" /></a><br /><strong><a href="cases/cms-f35117ba/README.md">橡木桌上的黄铜镜与土豆（双模型对比）</a></strong><br /><sub>Characters &amp; consistency · 2026-12-11 · @argofowl</sub><br /><sub>an oak desk lit only from the left, a brass mirror, a POTATO ARMY sticky note, a hand holding a potato in front of the mirror, a watch se…</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="cases/cms-4877cdf6/README.md"><img src="https://awesome.raphael.app/materials/dfe6b42a-1aeb-47b9-a30b-66e58f82611a.jpg" alt="烧杯里的半颗土豆（双模型对比）" width="360" /></a><br /><strong><a href="cases/cms-4877cdf6/README.md">烧杯里的半颗土豆（双模型对比）</a></strong><br /><sub>Characters &amp; consistency · 2026-12-11 · @argofowl</sub><br /><sub>half a potato in a glass beaker of water on pitch black, harsh left light, an upside-down blue chair at the bottom</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-b52235fc/README.md"><img src="https://awesome.raphael.app/materials/894168d5-c70d-4f89-a854-38db22c0d7c8.jpg" alt="比萨斜塔手绘建筑信息图" width="360" /></a><br /><strong><a href="cases/cms-b52235fc/README.md">比萨斜塔手绘建筑信息图</a></strong><br /><sub>Infographics · 2026-12-11 · @AIwithJessica</sub><br /><sub>Create a vertical 3:4 educational infographic of the Leaning Tower of Pisa on warm ivory archival paper with subtle fibers and softly dec…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-db482c3d/README.md"><img src="https://awesome.raphael.app/materials/8b7f2504-cb41-4724-b217-21ba3c97ee0b.jpg" alt="雪山湖畔孤树的复古摄影海报" width="360" /></a><br /><strong><a href="cases/cms-db482c3d/README.md">雪山湖畔孤树的复古摄影海报</a></strong><br /><sub>Posters &amp; typography · 2026-12-11 · @Taaruk_</sub><br /><sub>Transform the uploaded reference photograph into a sophisticated vintage editorial photography poster, following the exact visual aesthet…</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="cases/cms-f9ba3f9a/README.md"><img src="https://awesome.raphael.app/materials/6610d1a7-989c-4d3c-ab88-8b95ac6ca9f8.jpg" alt="海上朱红鸟居的复古摄影海报" width="360" /></a><br /><strong><a href="cases/cms-f9ba3f9a/README.md">海上朱红鸟居的复古摄影海报</a></strong><br /><sub>Posters &amp; typography · 2026-12-11 · @Taaruk_</sub><br /><sub>Transform the uploaded reference photograph into a sophisticated vintage editorial photography poster, following the exact visual aesthet…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-8817aab0/README.md"><img src="https://awesome.raphael.app/materials/a1e84833-ad3d-462b-81b4-77016cff433b.jpg" alt="北方小城早餐摊（双模型对比）" width="360" /></a><br /><strong><a href="cases/cms-8817aab0/README.md">北方小城早餐摊（双模型对比）</a></strong><br /><sub>Characters &amp; consistency · 2026-12-11 · @xxuln1</sub><br /><sub>清晨六点半，中国北方小城街边的早餐摊，手机随手拍的真实照片。摊主阿姨正掀开蒸笼，白色热气往上冒。摊位前挂着一块手写粉笔小黑板，上面从上到下清楚写着： 今日早点 肉包 2元 豆腐脑 4元 油条 1.5元 茶叶蛋 2元 小米粥 3元 扫码支付，概不赊账 背景是停着的电动车和穿校…</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="cases/cms-2b0eecb2/README.md"><img src="https://awesome.raphael.app/materials/5c010d5f-aef0-44f9-b1e3-bfe183cf62a8.jpg" alt="红裙女孩与柯基徽记海报" width="360" /></a><br /><strong><a href="cases/cms-2b0eecb2/README.md">红裙女孩与柯基徽记海报</a></strong><br /><sub>Posters &amp; typography · 2026-12-11 · @Ziha_ai</sub><br /><sub>Transform the uploaded photo into a standalone 3:4 vertical poster. Divide the canvas horizontally through the exact center, allocating 5…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-5e627f80/README.md"><img src="https://awesome.raphael.app/materials/8ffc3a63-5dae-4bae-84b4-09afa3540462.jpg" alt="向日葵与旋涡徽记海报" width="360" /></a><br /><strong><a href="cases/cms-5e627f80/README.md">向日葵与旋涡徽记海报</a></strong><br /><sub>Posters &amp; typography · 2026-12-11 · @Ziha_ai</sub><br /><sub>Transform the uploaded photo into a standalone 3:4 vertical poster. Divide the canvas horizontally through the exact center, allocating 5…</sub></td>
 </tr>
 </table>
 
 | # | Added | Example | Category | Author | Original source |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-11 | [比萨斜塔手绘建筑信息图](cases/cms-b52235fc/README.md) | Infographics | [@AIwithJessica](https://x.com/AIwithJessica) | [Post](https://x.com/AIwithJessica/status/2125507957970678015) · [R2](https://awesome.raphael.app/materials/894168d5-c70d-4f89-a854-38db22c0d7c8.jpg) |
-| 2 | 2026-12-11 | [雪山湖畔孤树的复古摄影海报](cases/cms-db482c3d/README.md) | Posters & typography | [@Taaruk_](https://x.com/Taaruk_) | [Post](https://x.com/Taaruk_/status/2124358326486269975) · [R2](https://awesome.raphael.app/materials/8b7f2504-cb41-4724-b217-21ba3c97ee0b.jpg) |
-| 3 | 2026-12-11 | [海上朱红鸟居的复古摄影海报](cases/cms-f9ba3f9a/README.md) | Posters & typography | [@Taaruk_](https://x.com/Taaruk_) | [Post](https://x.com/Taaruk_/status/2124358326486269975) · [R2](https://awesome.raphael.app/materials/6610d1a7-989c-4d3c-ab88-8b95ac6ca9f8.jpg) |
-| 4 | 2026-12-11 | [北方小城早餐摊（双模型对比）](cases/cms-8817aab0/README.md) | Characters & consistency | [@xxuln1](https://x.com/xxuln1) | [Post](https://x.com/xxuln1/status/2130486265703465150) · [R2](https://awesome.raphael.app/materials/a1e84833-ad3d-462b-81b4-77016cff433b.jpg) |
-| 5 | 2026-12-11 | [红裙女孩与柯基徽记海报](cases/cms-2b0eecb2/README.md) | Posters & typography | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2129816542179443076) · [R2](https://awesome.raphael.app/materials/5c010d5f-aef0-44f9-b1e3-bfe183cf62a8.jpg) |
-| 6 | 2026-12-11 | [向日葵与旋涡徽记海报](cases/cms-5e627f80/README.md) | Posters & typography | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2129816542179443076) · [R2](https://awesome.raphael.app/materials/8ffc3a63-5dae-4bae-84b4-09afa3540462.jpg) |
-| 7 | 2026-12-11 | [运河街景与街屋徽记海报](cases/cms-c6be7982/README.md) | Posters & typography | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2129816542179443076) · [R2](https://awesome.raphael.app/materials/e2ccae75-11fa-4a07-8733-e84d44340af8.jpg) |
-| 8 | 2026-12-11 | [金色海天与海船徽记海报](cases/cms-9cbcc77d/README.md) | Posters & typography | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2129816542179443076) · [R2](https://awesome.raphael.app/materials/b038d42f-2583-404f-ab15-00fe14fe57ef.jpg) |
-| 9 | 2026-12-11 | [东京鸢尾花田与木栈道](cases/cms-12db9df6/README.md) | Brand & product visuals | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2129466819824202110) · [R2](https://awesome.raphael.app/materials/2f1ee93e-9fc6-4305-9d2a-a7f33dc560a8.jpg) |
-| 10 | 2026-12-11 | [东京玫瑰拱廊](cases/cms-24af6e25/README.md) | Brand & product visuals | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2129466819824202110) · [R2](https://awesome.raphael.app/materials/59a2769d-70cc-408c-a4fd-04252e23dba2.jpg) |
-| 11 | 2026-12-11 | [东京紫藤花架与红拱桥](cases/cms-29a2aded/README.md) | Brand & product visuals | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2129466819824202110) · [R2](https://awesome.raphael.app/materials/f1403eef-cf2d-456c-a700-0bcf1aa5490a.jpg) |
-| 12 | 2026-12-11 | [东京杜鹃花与朱红鸟居](cases/cms-2b9f2f30/README.md) | Brand & product visuals | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2129466819824202110) · [R2](https://awesome.raphael.app/materials/a2dfab0a-8cdf-4088-8126-4fa82c8290ed.jpg) |
-| 13 | 2026-12-11 | [山麓古建的复古旅行插画](cases/cms-322846dd/README.md) | SVG & design assets | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2130169918880674250) · [R2](https://awesome.raphael.app/materials/d701c6fd-bd48-4c8a-9563-b992a1099f6e.jpg) |
-| 14 | 2026-12-11 | [上海东方明珠的复古旅行插画](cases/cms-1d535275/README.md) | SVG & design assets | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2130169918880674250) · [R2](https://awesome.raphael.app/materials/40067a1b-03b8-4482-9148-34579fb752fc.jpg) |
-| 15 | 2026-12-11 | [山间白墙村落的复古旅行插画](cases/cms-ebcb1954/README.md) | SVG & design assets | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2130169918880674250) · [R2](https://awesome.raphael.app/materials/b9d90366-7296-4e65-b3bb-93cdc2a6a029.jpg) |
-| 16 | 2026-12-11 | [飞檐楼阁的复古旅行插画](cases/cms-049db726/README.md) | SVG & design assets | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2130169918880674250) · [R2](https://awesome.raphael.app/materials/193ea993-d43f-4319-8521-033e3790d4b5.jpg) |
-| 17 | 2026-12-11 | [深夜厨房的钨丝灯人像](cases/cms-00890c89/README.md) | Brand & product visuals | [@ozansihay](https://x.com/ozansihay) | [Post](https://x.com/ozansihay/status/2130337478460469424) · [R2](https://awesome.raphael.app/materials/45dc8006-fcba-4765-9a59-0b4a397d0d99.jpg) |
-| 18 | 2026-12-11 | [爱彼皇家橡树镂空腕表微距](cases/cms-3420186d/README.md) | SVG & design assets | [@maxxmalist](https://x.com/maxxmalist) | [Post](https://x.com/maxxmalist/status/2130378622100009461) · [R2](https://awesome.raphael.app/materials/1f380485-5e3f-444f-9c96-862ee58cbca3.jpg) |
-| 19 | 2026-12-10 | [土耳其老茶馆的斟茶瞬间](cases/cms-d90d6d6e/README.md) | Brand & product visuals | [@ozansihay](https://x.com/ozansihay) | [Post](https://x.com/ozansihay/status/2130335900798222386) · [R2](https://awesome.raphael.app/materials/3cc573e4-4e7e-4837-aedc-804eac1f3174.jpg) |
-| 20 | 2026-12-10 | [水中古殿的淡彩千手法相](cases/cms-793eb29c/README.md) | SVG & design assets | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129721800850374918) · [R2](https://awesome.raphael.app/materials/f78238a1-fb76-4322-894d-8301d69c207b.jpg) |
+| 1 | 2026-12-11 | [戴透明护目镜的土豆吉祥物（双模型对比）](cases/cms-692d5aa1/README.md) | Characters & consistency | [@argofowl](https://x.com/argofowl) | [Post](https://x.com/argofowl/status/2130490563577434391) · [R2](https://awesome.raphael.app/materials/2e97b7a8-0143-478b-bd73-c406f92866d5.jpg) |
+| 2 | 2026-12-11 | [镜面房间里的破碎蓝椅（双模型对比）](cases/cms-9e95808c/README.md) | Brand & product visuals | [@argofowl](https://x.com/argofowl) | [Post](https://x.com/argofowl/status/2130490559324442892) · [R2](https://awesome.raphael.app/materials/f5d2f991-59e1-430e-b202-47b51c57acce.jpg) |
+| 3 | 2026-12-11 | [凌晨闪光灯下的眼镜土豆（双模型对比）](cases/cms-7c1a970c/README.md) | Characters & consistency | [@argofowl](https://x.com/argofowl) | [Post](https://x.com/argofowl/status/2130490555352432713) · [R2](https://awesome.raphael.app/materials/5a11b569-a26e-478b-881e-edf1e944cc2f.jpg) |
+| 4 | 2026-12-11 | [橡木桌上的黄铜镜与土豆（双模型对比）](cases/cms-f35117ba/README.md) | Characters & consistency | [@argofowl](https://x.com/argofowl) | [Post](https://x.com/argofowl/status/2130490547102212158) · [R2](https://awesome.raphael.app/materials/53eda949-51d4-40d2-856d-ff13f705d979.jpg) |
+| 5 | 2026-12-11 | [烧杯里的半颗土豆（双模型对比）](cases/cms-4877cdf6/README.md) | Characters & consistency | [@argofowl](https://x.com/argofowl) | [Post](https://x.com/argofowl/status/2130490543255998889) · [R2](https://awesome.raphael.app/materials/dfe6b42a-1aeb-47b9-a30b-66e58f82611a.jpg) |
+| 6 | 2026-12-11 | [比萨斜塔手绘建筑信息图](cases/cms-b52235fc/README.md) | Infographics | [@AIwithJessica](https://x.com/AIwithJessica) | [Post](https://x.com/AIwithJessica/status/2125507957970678015) · [R2](https://awesome.raphael.app/materials/894168d5-c70d-4f89-a854-38db22c0d7c8.jpg) |
+| 7 | 2026-12-11 | [雪山湖畔孤树的复古摄影海报](cases/cms-db482c3d/README.md) | Posters & typography | [@Taaruk_](https://x.com/Taaruk_) | [Post](https://x.com/Taaruk_/status/2124358326486269975) · [R2](https://awesome.raphael.app/materials/8b7f2504-cb41-4724-b217-21ba3c97ee0b.jpg) |
+| 8 | 2026-12-11 | [海上朱红鸟居的复古摄影海报](cases/cms-f9ba3f9a/README.md) | Posters & typography | [@Taaruk_](https://x.com/Taaruk_) | [Post](https://x.com/Taaruk_/status/2124358326486269975) · [R2](https://awesome.raphael.app/materials/6610d1a7-989c-4d3c-ab88-8b95ac6ca9f8.jpg) |
+| 9 | 2026-12-11 | [北方小城早餐摊（双模型对比）](cases/cms-8817aab0/README.md) | Characters & consistency | [@xxuln1](https://x.com/xxuln1) | [Post](https://x.com/xxuln1/status/2130486265703465150) · [R2](https://awesome.raphael.app/materials/a1e84833-ad3d-462b-81b4-77016cff433b.jpg) |
+| 10 | 2026-12-11 | [红裙女孩与柯基徽记海报](cases/cms-2b0eecb2/README.md) | Posters & typography | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2129816542179443076) · [R2](https://awesome.raphael.app/materials/5c010d5f-aef0-44f9-b1e3-bfe183cf62a8.jpg) |
+| 11 | 2026-12-11 | [向日葵与旋涡徽记海报](cases/cms-5e627f80/README.md) | Posters & typography | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2129816542179443076) · [R2](https://awesome.raphael.app/materials/8ffc3a63-5dae-4bae-84b4-09afa3540462.jpg) |
+| 12 | 2026-12-11 | [运河街景与街屋徽记海报](cases/cms-c6be7982/README.md) | Posters & typography | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2129816542179443076) · [R2](https://awesome.raphael.app/materials/e2ccae75-11fa-4a07-8733-e84d44340af8.jpg) |
+| 13 | 2026-12-11 | [金色海天与海船徽记海报](cases/cms-9cbcc77d/README.md) | Posters & typography | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2129816542179443076) · [R2](https://awesome.raphael.app/materials/b038d42f-2583-404f-ab15-00fe14fe57ef.jpg) |
+| 14 | 2026-12-11 | [东京鸢尾花田与木栈道](cases/cms-12db9df6/README.md) | Brand & product visuals | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2129466819824202110) · [R2](https://awesome.raphael.app/materials/2f1ee93e-9fc6-4305-9d2a-a7f33dc560a8.jpg) |
+| 15 | 2026-12-11 | [东京玫瑰拱廊](cases/cms-24af6e25/README.md) | Brand & product visuals | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2129466819824202110) · [R2](https://awesome.raphael.app/materials/59a2769d-70cc-408c-a4fd-04252e23dba2.jpg) |
+| 16 | 2026-12-11 | [东京紫藤花架与红拱桥](cases/cms-29a2aded/README.md) | Brand & product visuals | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2129466819824202110) · [R2](https://awesome.raphael.app/materials/f1403eef-cf2d-456c-a700-0bcf1aa5490a.jpg) |
+| 17 | 2026-12-11 | [东京杜鹃花与朱红鸟居](cases/cms-2b9f2f30/README.md) | Brand & product visuals | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2129466819824202110) · [R2](https://awesome.raphael.app/materials/a2dfab0a-8cdf-4088-8126-4fa82c8290ed.jpg) |
+| 18 | 2026-12-11 | [山麓古建的复古旅行插画](cases/cms-322846dd/README.md) | SVG & design assets | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2130169918880674250) · [R2](https://awesome.raphael.app/materials/d701c6fd-bd48-4c8a-9563-b992a1099f6e.jpg) |
+| 19 | 2026-12-11 | [上海东方明珠的复古旅行插画](cases/cms-1d535275/README.md) | SVG & design assets | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2130169918880674250) · [R2](https://awesome.raphael.app/materials/40067a1b-03b8-4482-9148-34579fb752fc.jpg) |
+| 20 | 2026-12-11 | [山间白墙村落的复古旅行插画](cases/cms-ebcb1954/README.md) | SVG & design assets | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2130169918880674250) · [R2](https://awesome.raphael.app/materials/b9d90366-7296-4e65-b3bb-93cdc2a6a029.jpg) |
 
-Showing the latest 20 of 523 synced CMS items. Browse the [complete paginated archive](docs/ALL_CASES.md) or raw JSON in [`content/cms-materials.json`](content/cms-materials.json).
+Showing the latest 20 of 528 synced CMS items. Browse the [complete paginated archive](docs/ALL_CASES.md) or raw JSON in [`content/cms-materials.json`](content/cms-materials.json).
 
 <a id="using"></a>
 
