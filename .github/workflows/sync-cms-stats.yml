@@ -49,7 +49,7 @@ jobs:
           python3 -m unittest discover -s tests -v
       - name: Commit synced materials and READMEs
         run: |
-          git add -- content/cms-materials.json README.md README.*.md cases/
+          git add -- content/cms-materials.json README.md README.*.md cases/ categories/ docs/
           if git diff --cached --quiet; then
             echo "No CMS material changes to commit."
             exit 0

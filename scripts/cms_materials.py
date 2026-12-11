@@ -16,7 +16,275 @@ from presentation import language_nav
 CMS_MATERIALS_PATH = "content/cms-materials.json"
 DEFAULT_MEDIA_BASE_URL = "https://awesome.raphael.app/materials/"
 HOME_CARD_LIMIT = 6
-HOME_TABLE_LIMIT = 60
+HOME_TABLE_LIMIT = 20
+MAX_SSR_BYTES = 96_000
+ARCHIVE_PAGE_SIZE = 80
+UTC_PLUS_8 = dt.timezone(dt.timedelta(hours=8))
+
+
+def utf8_bytes(text: str) -> int:
+    """Return UTF-8 byte size for GitHub SSR and truncation checks."""
+    return len(text.encode("utf-8"))
+
+
+def all_cases_doc_path(language: str, page: int = 1) -> str:
+    suffix = ".zh-CN.md" if detail_language(language) == "zh-CN" else ".md"
+    stem = "ALL_CASES" if page == 1 else f"ALL_CASES-page-{page}"
+    return f"docs/{stem}{suffix}"
+
+
+def category_doc_path(category_id: str, language: str, page: int = 1) -> str:
+    suffix = ".zh-CN.md" if detail_language(language) == "zh-CN" else ".md"
+    stem = category_id if page == 1 else f"{category_id}-page-{page}"
+    return f"categories/{stem}{suffix}"
+
+
+def full_prompts_doc_path(language: str, page: int = 1) -> str:
+    suffix = ".zh-CN.md" if detail_language(language) == "zh-CN" else ".md"
+    stem = "FULL_PROMPTS" if page == 1 else f"FULL_PROMPTS-page-{page}"
+    return f"docs/{stem}{suffix}"
+
+
+def _render_pager(page: int, total_pages: int, path_fn, language: str) -> str:
+    if total_pages <= 1:
+        return ""
+    zh = detail_language(language) == "zh-CN"
+    bits: list[str] = []
+    if page > 1:
+        bits.append(md_link("← 上一页" if zh else "← Previous", path_fn(page - 1).rsplit("/", 1)[-1]))
+    bits.append(f"第 {page} / {total_pages} 页" if zh else f"Page {page} of {total_pages}")
+    if page < total_pages:
+        bits.append(md_link("下一页 →" if zh else "Next →", path_fn(page + 1).rsplit("/", 1)[-1]))
+    return " · ".join(bits)
+
+
+def _paginate_by_bytes(items: list, max_per_page: int, render_fn, limit_bytes: int = MAX_SSR_BYTES) -> list[str]:
+    if not items:
+        rendered = render_fn([], 1, 1, 1)
+        if utf8_bytes(rendered) > limit_bytes:
+            raise RuntimeError(f"Empty catalog page exceeded {limit_bytes} UTF-8 bytes.")
+        return [rendered]
+    chunks: list[list] = []
+    idx = 0
+    total = len(items)
+    while idx < total:
+        size = min(max_per_page, total - idx)
+        while size >= 1:
+            candidate = render_fn(items[idx:idx + size], len(chunks) + 1, max(len(chunks) + 2, 99), idx + 1)
+            if utf8_bytes(candidate) <= limit_bytes:
+                break
+            size -= 1
+        if size < 1:
+            raise RuntimeError(f"Single catalog row at index {idx} exceeded {limit_bytes} UTF-8 bytes.")
+        chunks.append(items[idx:idx + size])
+        idx += size
+    total_pages = len(chunks)
+    pages: list[str] = []
+    cursor = 1
+    for pno, chunk in enumerate(chunks, 1):
+        rendered = render_fn(chunk, pno, total_pages, cursor)
+        if utf8_bytes(rendered) > limit_bytes:
+            raise RuntimeError(f"Paginated catalog page {pno} exceeded {limit_bytes} UTF-8 bytes.")
+        pages.append(rendered)
+        cursor += len(chunk)
+    return pages
+
+
+def _prompt_status_cell(item: dict, language: str) -> str:
+    zh = language == "zh-CN"
+    prompt_info = item.get("prompt") or {}
+    status = prompt_info.get("status")
+    if status == "source-only" and prompt_info.get("url"):
+        return md_link("原帖提示词" if zh else "Source prompt", prompt_info["url"])
+    if status == "original":
+        return "原创提示词" if zh else "Original"
+    if status == "unverified":
+        return "提示词公开状态待核验" if zh else "Prompt availability unverified"
+    return "未公开" if zh else "Not public"
+
+
+def render_paginated_catalogs(
+    config: dict,
+    cases: list[dict],
+    cms_items: list[dict],
+    full_prompts: list[dict],
+    language: str,
+    cms_stats,
+) -> dict:
+    """Generate paginated docs/ALL_CASES*.md, docs/FULL_PROMPTS*.md, and categories/*.md under MAX_SSR_BYTES."""
+    from source_cases import page_path
+    zh = language == "zh-CN"
+    choose = lambda en, cn: cn if zh else en
+    alt_lang = "en" if zh else "zh-CN"
+    alt_label = "English" if alt_lang == "en" else "简体中文"
+    home_file = filename(language)
+    cms_unique = uncurated_cms_materials(cases, cms_items)
+    matched_count = len(cms_items) - len(cms_unique)
+    total_unique = len(cases) + len(cms_unique)
+    featured_rank = {cid: i for i, cid in enumerate(config["presentation"].get("featured_case_ids") or [])}
+    cat_labels = {cat["id"]: localized(cat["label"], language) for cat in config["categories"]}
+    fallback_dt = dt.datetime.fromisoformat(config["presentation"]["updated_at"])
+    effective_dt = (cms_stats.synced_at if cms_stats else fallback_dt).astimezone(dt.timezone.utc)
+    updated_str = f"`{effective_dt:%Y-%m-%d %H:%M:%S} UTC` / `{effective_dt.astimezone(UTC_PLUS_8):%Y-%m-%d %H:%M:%S} UTC+8`"
+    cms_total = cms_stats.count if cms_stats else len(cms_items)
+    summary_line = choose(
+        f"Unique cases: **{total_unique}** ({len(cases)} curated + {len(cms_unique)} new CMS) · CMS synced: **{cms_total}**"
+        + (f" ({matched_count} matched curated)" if matched_count else "")
+        + f" · Last sync: {updated_str}",
+        f"去重案例总数：**{total_unique}**（{len(cases)} 精选 + {len(cms_unique)} CMS 新增） · CMS 同步记录：**{cms_total}**"
+        + (f"（{matched_count} 条与精选同源合并）" if matched_count else "")
+        + f" · 最后同步：{updated_str}",
+    )
+
+    result = {}
+
+    def _curated_row(entry: dict, idx: int, include_cat: bool) -> str:
+        title = localized(entry["title"], language)
+        anchor = f'<a id="source-case-{entry["id"]}"></a>'
+        title_link = anchor + md_link(title, "../" + page_path(entry, language))
+        src = entry.get("source") or {}
+        author = md_text(src.get("author") or "—")
+        if src.get("author_url") and src.get("author"):
+            author = md_link(src["author"], src["author_url"])
+        source_link = md_link(choose("Post", "原帖"), src["url"]) if src.get("url") and str(src["url"]).startswith("https://") else md_link(choose("Detail", "详情"), "../" + page_path(entry, language))
+        prompt_cell = _prompt_status_cell(entry, language)
+        if include_cat:
+            return f"| {idx} | {choose('Curated', '精选')} | {title_link} | {md_text(cat_labels.get(entry['category'], entry['category']))} | {author} | {source_link} |"
+        return f"| {idx} | {choose('Curated', '精选')} | {title_link} | {author} | {prompt_cell} | {source_link} |"
+
+    def _cms_row(entry: dict, idx: int, include_cat: bool) -> str:
+        title_link = md_link(entry["title"], "../" + cms_page_path(entry, language))
+        author = md_link(entry["author"], entry["author_url"]) if entry.get("author") and entry.get("author_url") else md_text(entry.get("author") or "—")
+        links = []
+        if entry.get("source_url"):
+            links.append(md_link(choose("Post", "原帖"), entry["source_url"]))
+        if entry.get("image_url"):
+            links.append(md_link("R2", entry["image_url"]))
+        source_cell = " · ".join(links) if links else "—"
+        if include_cat:
+            return f"| {idx} | {entry['added_at']} | {title_link} | {md_text(cat_labels.get(entry['category'], entry['category']))} | {author} | {source_cell} |"
+        prompt_cell = md_link(choose("Detail", "详情页"), "../" + cms_page_path(entry, language))
+        return f"| {idx} | {entry['added_at']} | {title_link} | {author} | {prompt_cell} | {source_cell} |"
+
+    all_entries = [("cms", item) for item in cms_unique] + [("curated", item) for item in cases]
+
+    def _render_all(chunk: list, page: int, total_pages: int, start_idx: int) -> str:
+        pager = _render_pager(page, total_pages, lambda p: all_cases_doc_path(language, p), language)
+        lines = [
+            GENERATED_MARKER,
+            "",
+            f"# 🚀 {choose('All GPT Image 2.6 Cases', 'GPT Image 2.6 全部案例索引')} ({total_unique})",
+            "",
+            md_link(choose("← Back to README", "← 返回首页 README"), f"../{home_file}")
+            + " · "
+            + md_link(alt_label, all_cases_doc_path(alt_lang, 1).rsplit("/", 1)[-1]),
+            "",
+            summary_line,
+            "",
+        ]
+        if pager:
+            lines.extend([pager, ""])
+        if chunk:
+            lines.extend([
+                f"| # | {choose('Added / Type', '日期 / 类型')} | {choose('Example', '案例')} | {choose('Category', '分类')} | {choose('Author', '作者')} | {choose('Original source', '原始来源')} |",
+                "| ---: | --- | --- | --- | --- | --- |",
+            ])
+            for offset, (kind, entry) in enumerate(chunk):
+                idx = start_idx + offset
+                lines.append(_cms_row(entry, idx, True) if kind == "cms" else _curated_row(entry, idx, True))
+        else:
+            lines.append(choose("No cases published yet.", "暂未发布案例。"))
+        if pager:
+            lines.extend(["", pager])
+        lines.append("")
+        return "\n".join(lines)
+
+    for pno, content in enumerate(_paginate_by_bytes(all_entries, ARCHIVE_PAGE_SIZE, _render_all), 1):
+        result[ROOT / all_cases_doc_path(language, pno)] = content
+
+    for cat in config["categories"]:
+        cid = cat["id"]
+        label = localized(cat["label"], language)
+        curated_group = sorted(
+            [item for item in cases if item["category"] == cid],
+            key=lambda item: (0 if item["id"] in featured_rank else 1, featured_rank.get(item["id"], 0)),
+        )
+        cms_group = [item for item in cms_unique if item["category"] == cid]
+        cat_entries = [("curated", item) for item in curated_group] + [("cms", item) for item in cms_group]
+
+        def _render_cat(chunk: list, page: int, total_pages: int, start_idx: int, _cid: str = cid, _label: str = label, _cur: int = len(curated_group), _cms: int = len(cms_group)) -> str:
+            pager = _render_pager(page, total_pages, lambda p: category_doc_path(_cid, language, p), language)
+            lines = [
+                GENERATED_MARKER,
+                "",
+                f"# {md_text(_label)} ({_cur + _cms})",
+                "",
+                " · ".join([
+                    md_link(choose("← Back to README", "← 返回首页 README"), f"../{home_file}"),
+                    md_link(choose("All cases", "全部案例索引"), "../" + all_cases_doc_path(language, 1)),
+                    md_link(alt_label, category_doc_path(_cid, alt_lang, 1).rsplit("/", 1)[-1]),
+                ]),
+                "",
+                choose(
+                    f"Total: **{_cur + _cms}** ({_cur} curated + {_cms} new CMS) · Last sync: {updated_str}",
+                    f"本分类合计：**{_cur + _cms}**（{_cur} 精选 + {_cms} CMS 新增） · 最后同步：{updated_str}",
+                ),
+                "",
+            ]
+            if pager:
+                lines.extend([pager, ""])
+            if chunk:
+                lines.extend([
+                    f"| # | {choose('Added / Type', '日期 / 类型')} | {choose('Example', '案例')} | {choose('Author', '作者')} | {choose('Prompt', '提示词')} | {choose('Original source', '原始来源')} |",
+                    "| ---: | --- | --- | --- | --- | --- |",
+                ])
+                for offset, (kind, entry) in enumerate(chunk):
+                    idx = start_idx + offset
+                    lines.append(_cms_row(entry, idx, False) if kind == "cms" else _curated_row(entry, idx, False))
+            else:
+                lines.append(choose("No source-linked cases in this category yet.", "此分类尚无来源案例。"))
+            if pager:
+                lines.extend(["", pager])
+            lines.append("")
+            return "\n".join(lines)
+
+        for pno, content in enumerate(_paginate_by_bytes(cat_entries, ARCHIVE_PAGE_SIZE, _render_cat), 1):
+            result[ROOT / category_doc_path(cid, language, pno)] = content
+
+    if full_prompts:
+        def _render_prompts(chunk: list, page: int, total_pages: int, start_idx: int) -> str:
+            pager = _render_pager(page, total_pages, lambda p: full_prompts_doc_path(language, p), language)
+            lines = [
+                GENERATED_MARKER,
+                "",
+                f"# 📝 {choose('Full Curated Prompts', '精选完整提示词索引')} ({len(full_prompts)})",
+                "",
+                " · ".join([
+                    md_link(choose("← Back to README", "← 返回首页 README"), f"../{home_file}"),
+                    md_link(choose("All cases", "全部案例索引"), "../" + all_cases_doc_path(language, 1)),
+                    md_link(alt_label, full_prompts_doc_path(alt_lang, 1).rsplit("/", 1)[-1]),
+                ]),
+                "",
+                f"| # | {choose('Prompt', '提示词')} | {choose('Category', '分类')} | {choose('Variant', '版本')} | {choose('Author', '作者')} |",
+                "| ---: | --- | --- | --- | --- |",
+            ]
+            for offset, item in enumerate(chunk):
+                idx = start_idx + offset
+                title = localized(item["title"], language)
+                route = f"../cases/{item['id']}/{home_file}"
+                cat_label = md_text(cat_labels.get(item["category"], item["category"]))
+                variant = md_text((item.get("model") or {}).get("variant") or "—")
+                author = md_text((item.get("source") or {}).get("author") or "—")
+                lines.append(f'| {idx} | <a id="case-{item["id"]}"></a>{md_link(title, route)} | {cat_label} | `{variant}` | {author} |')
+            if pager:
+                lines.extend(["", pager])
+            lines.append("")
+            return "\n".join(lines)
+
+        for pno, content in enumerate(_paginate_by_bytes(full_prompts, ARCHIVE_PAGE_SIZE, _render_prompts), 1):
+            result[ROOT / full_prompts_doc_path(language, pno)] = content
+
+    return result
 
 
 def media_base_url(config: dict) -> str:
@@ -333,11 +601,12 @@ def render_cms_home_section(config: dict, items: list[dict], language: str) -> l
         lines.append(f"| {idx} | {item['added_at']} | {title_link} | {cat_label} | {author_cell} | {source_cell} |")
 
     if len(items) > HOME_TABLE_LIMIT:
+        all_doc = all_cases_doc_path(language, 1)
         lines += [
             "",
             choose(
-                f"Showing the latest {HOME_TABLE_LIMIT} of {len(items)} synced CMS items. Browse the complete JSON archive in [`content/cms-materials.json`](content/cms-materials.json).",
-                f"上方展示最新 {HOME_TABLE_LIMIT} / {len(items)} 条 CMS 同步素材；完整记录请查看 [`content/cms-materials.json`](content/cms-materials.json)。",
+                f"Showing the latest {HOME_TABLE_LIMIT} of {len(items)} synced CMS items. Browse the [complete paginated archive]({all_doc}) or raw JSON in [`content/cms-materials.json`](content/cms-materials.json).",
+                f"上方展示最新 {HOME_TABLE_LIMIT} / {len(items)} 条 CMS 同步素材；完整记录请查看[分页总索引]({all_doc})或 [`content/cms-materials.json`](content/cms-materials.json)。",
             ),
         ]
     lines.append("")

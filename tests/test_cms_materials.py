@@ -61,16 +61,24 @@ class CmsMaterialsTests(unittest.TestCase):
         self.assertIn("README.md#cms-latest", "\n".join(render_cms_home_section(self.config, items, "ja-JP")))
 
     def test_cms_items_increment_readme_category_counts_and_render_in_category(self):
-        from build_readme import render_readme
+        from build_readme import outputs, render_readme
+        from cms_materials import category_doc_path
+        from common import ROOT
         items, _ = normalize_records(self.sample_raw(), self.config, {})
-        with patch("homepage.read_cases", return_value=[]), patch("homepage.read_cms_materials", return_value=items):
+        with (
+            patch("homepage.read_cases", return_value=[]),
+            patch("homepage.read_cms_materials", return_value=items),
+            patch("source_cases.read_cases", return_value=[]),
+            patch("cms_materials.read_cms_materials", return_value=items),
+        ):
             en_text = render_readme(self.config, [], "en")
+            generated = outputs(self.config, [])
         nav = en_text.split('<a id="categories"></a>', 1)[1].split('<a id="contents"></a>', 1)[0]
         self.assertIn("[All (1)](#all-cases)", nav)
         self.assertIn(f"(#category-{items[0]['category']})", nav)
         self.assertIn(" (1)](", nav)
-        cat_section = en_text.split(f'<a id="category-{items[0]["category"]}"></a>', 1)[1]
-        self.assertIn("cases/cms-c6ce066a/README.md", cat_section)
+        cat_file = ROOT / category_doc_path(items[0]["category"], "en", 1)
+        self.assertIn("cases/cms-c6ce066a/README.md", generated[cat_file])
 
     def test_sync_skips_timestamp_churn_when_unchanged(self):
         with tempfile.TemporaryDirectory() as tmp:

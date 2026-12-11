@@ -56,14 +56,31 @@ class CollectionTests(unittest.TestCase):
                 self.assertEqual(set(stale_case_pages(expected)), stale)
 
     def test_every_visible_case_has_bilingual_internal_routes(self):
+        from cms_materials import MAX_SSR_BYTES
         generated = outputs(self.config, self.prompts)
         for lang in ('en', 'zh-CN'):
-            readme = render_readme(self.config, self.prompts, lang)
+            suffix = '.zh-CN.md' if lang == 'zh-CN' else '.md'
+            catalog_text = '\n'.join(
+                text for path, text in generated.items()
+                if path.parent == ROOT / 'categories'
+                and (lang == 'zh-CN') == path.name.endswith('.zh-CN.md')
+                and path.name.endswith(suffix)
+            )
+            archive_text = '\n'.join(
+                text for path, text in generated.items()
+                if path.parent == ROOT / 'docs'
+                and path.name.startswith('ALL_CASES')
+                and (lang == 'zh-CN') == path.name.endswith('.zh-CN.md')
+            )
             for case in visible(self.cases):
                 route = page_path(case, lang)
-                self.assertIn(route, readme)
+                self.assertIn(route, catalog_text)
+                self.assertIn(route, archive_text)
                 self.assertIn(ROOT / route, generated)
                 self.assertIn(case['source']['url'], generated[ROOT / route])
+        for path, text in generated.items():
+            if path.parent == ROOT / 'categories' or (path.parent == ROOT / 'docs' and path.name.startswith(('ALL_CASES', 'FULL_PROMPTS'))):
+                self.assertLessEqual(len(text.encode('utf-8')), MAX_SSR_BYTES, str(path))
 
     def test_displayed_images_are_local_except_approved_identity_badges(self):
         from cms_materials import is_approved_cms_media_url
@@ -150,26 +167,28 @@ class CollectionTests(unittest.TestCase):
                 self.assertIn('](' + item['source']['url'] + ')', text)
 
     def test_only_public_prompts_have_a_source_link_in_the_prompt_section(self):
+        from cms_materials import category_doc_path
         cases = [copy.deepcopy(self.cases[0]) for _ in range(3)]
         for item, status in zip(cases, ('source-only', 'not-public', 'unverified')):
             item['id'] = 'prompt-status-' + status
             item['prompt'] = {'status': status, 'url': item['source']['url'] if status == 'source-only' else None}
-        with patch('homepage.read_cases', return_value=cases):
-            for lang, prompt_label, author_label, status_label in (
-                ('en', 'Original prompt', 'Author', 'Prompt availability unverified'),
-                ('zh-CN', '原始提示词', '作者', '提示词公开状态待核验'),
+        with patch('homepage.read_cases', return_value=cases), patch('source_cases.read_cases', return_value=cases), patch('cms_materials.read_cms_materials', return_value=[]):
+            generated = outputs(self.config, self.prompts)
+            for lang, status_label in (
+                ('en', 'Prompt availability unverified'),
+                ('zh-CN', '提示词公开状态待核验'),
             ):
                 with self.subTest(lang=lang):
-                    text = render_readme(self.config, self.prompts, lang)
-                    self.assertIn(status_label, text)
-                    self.assertIn(page_path(cases[2], lang), text)
+                    cat_text = generated[ROOT / category_doc_path(cases[0]['category'], lang, 1)]
+                    self.assertIn(status_label, cat_text)
+                    self.assertIn(page_path(cases[2], lang), cat_text)
                     for item in cases:
-                        card = text.split(f'<a id="source-case-{item["id"]}"></a>', 1)[1]
-                        section = card.split('**' + prompt_label + '**', 1)[1].split('**' + author_label + '**', 1)[0]
+                        row = next(line for line in cat_text.splitlines() if f'<a id="source-case-{item["id"]}"></a>' in line)
+                        prompt_cell = row.split('|')[5]
                         if item['prompt']['status'] == 'source-only':
-                            self.assertIn('](' + item['source']['url'] + ')', section)
+                            self.assertIn('](' + item['source']['url'] + ')', prompt_cell)
                         else:
-                            self.assertNotRegex(section, r'\[[^]]*\]\(')
+                            self.assertNotRegex(prompt_cell, r'\[[^]]*\]\(')
 
     def test_drafts_are_not_rendered(self):
         cases = copy.deepcopy(self.cases)

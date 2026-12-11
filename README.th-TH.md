@@ -154,7 +154,7 @@ curl https://api.openai.com/v1/images/generations \
 
 | **ตัวชี้วัด** | **จำนวน** |
 | --- | --- |
-| 📝 พรอมป์ต์ทั้งหมด | **156** |
+| 📝 พรอมป์ต์ทั้งหมด | **631** |
 | ⭐ คัดสรร | **12** |
 | 🗂️ จำนวนสื่อใน CMS | **504** |
 | 🔄 อัปเดตล่าสุด | **2026-12-10 UTC 19:42:33** |
@@ -167,7 +167,7 @@ curl https://api.openai.com/v1/images/generations \
 
 <a id="featured-case-launch-higgsfield"></a>
 
-### 38. [Knight scene and clothing edit sequence](README.md#source-case-launch-higgsfield)
+### 38. [Knight scene and clothing edit sequence](categories/characters-consistency.md#source-case-launch-higgsfield)
 
 <div align="center">
 <a href="assets/examples/launch-higgsfield/source-01.webp"><img src="assets/examples/launch-higgsfield/source-01.webp" alt="Source image 1" width="700" /></a><br /><sub>Source image 1</sub>
@@ -221,7 +221,7 @@ Use the edits in order, passing the previous output into the next edit. The offi
 
 <a id="featured-case-raphael-observatory-weather-cycle"></a>
 
-### 95. [Observatory through four skies](README.md#source-case-raphael-observatory-weather-cycle)
+### 95. [Observatory through four skies](categories/gif-animation.md#source-case-raphael-observatory-weather-cycle)
 
 <div align="center">
 <a href="assets/examples/raphael-observatory-weather-cycle/observatory-weather-cycle.gif"><img src="assets/examples/raphael-observatory-weather-cycle/observatory-weather-cycle.gif" alt="Observatory through four skies" width="700" /></a><br /><sub>Observatory through four skies</sub>
@@ -246,7 +246,7 @@ A small red-domed observatory on a rocky bluff against a locked circular composi
 
 <a id="featured-case-docs-bakery-svg"></a>
 
-### 66. [Bakery SVG logo](README.md#source-case-docs-bakery-svg)
+### 66. [Bakery SVG logo](categories/svg-design-assets.md#source-case-docs-bakery-svg)
 
 <div align="center">
 <a href="assets/examples/docs-bakery-svg/field-and-flour-gpt-image-2-6-flare.svg"><img src="assets/examples/docs-bakery-svg/field-and-flour-gpt-image-2-6-flare.svg" alt="Flare SVG logo" width="700" /></a><br /><sub>Flare SVG logo</sub>
@@ -277,7 +277,7 @@ Fully transparent background. Deliver a single centered logo with generous paddi
 
 <a id="featured-case-raphael-greenhouse-day-to-night"></a>
 
-### 97. [Greenhouse from dawn through night](README.md#source-case-raphael-greenhouse-day-to-night)
+### 97. [Greenhouse from dawn through night](categories/gif-animation.md#source-case-raphael-greenhouse-day-to-night)
 
 <div align="center">
 <a href="assets/examples/raphael-greenhouse-day-to-night/greenhouse-day-to-night.gif"><img src="assets/examples/raphael-greenhouse-day-to-night/greenhouse-day-to-night.gif" alt="Greenhouse from dawn through night" width="700" /></a><br /><sub>Greenhouse from dawn through night</sub>
@@ -302,7 +302,7 @@ Seen from outside, a tiny steel-framed desert greenhouse holds several tall cact
 
 <a id="featured-case-social-cyan-poetry-wet-portrait"></a>
 
-### 46. [Glowing cyan poetry and equations on wet skin](README.md#source-case-social-cyan-poetry-wet-portrait)
+### 46. [Glowing cyan poetry and equations on wet skin](categories/characters-consistency.md#source-case-social-cyan-poetry-wet-portrait)
 
 <div align="center">
 <a href="assets/examples/social-cyan-poetry-wet-portrait/source-01.jpg"><img src="assets/examples/social-cyan-poetry-wet-portrait/source-01.jpg" alt="Glowing cyan poetry and equations on wet skin" width="700" /></a><br /><sub>Glowing cyan poetry and equations on wet skin</sub>
@@ -328,7 +328,7 @@ A cinematic, ultra-realistic close-up portrait of a young woman with wet, tousle
 
 <a id="featured-case-raphael-moon-jelly-aquarium"></a>
 
-### 100. [Moon jelly aquarium](README.md#source-case-raphael-moon-jelly-aquarium)
+### 100. [Moon jelly aquarium](categories/gif-animation.md#source-case-raphael-moon-jelly-aquarium)
 
 <div align="center">
 <a href="assets/examples/raphael-moon-jelly-aquarium/moon-jelly-aquarium.gif"><img src="assets/examples/raphael-moon-jelly-aquarium/moon-jelly-aquarium.gif" alt="Moon jelly aquarium" width="700" /></a><br /><sub>Moon jelly aquarium</sub>
@@ -353,7 +353,7 @@ A pair of tiny moon jellies drift in a tall cylindrical aquarium, backlit in pal
 
 <a id="featured-case-docs-pixel-style"></a>
 
-### 57. [Transfer a pixel-art style](README.md#source-case-docs-pixel-style)
+### 57. [Transfer a pixel-art style](categories/markup-edits.md#source-case-docs-pixel-style)
 
 <div align="center">
 <a href="assets/examples/docs-pixel-style/motorcycle-gpt-image-2-6-flare.webp"><img src="assets/examples/docs-pixel-style/motorcycle-gpt-image-2-6-flare.webp" alt="Pixel-art motorcycle rider using the reference style — GPT Image 2.6 Flare (official model output)" width="700" /></a><br /><sub>Pixel-art motorcycle rider using the reference style — GPT Image 2.6 Flare (official model output)</sub>
@@ -390,7 +390,7 @@ Use the same style from the input image and generate a man riding a motorcycle o
 
 <a id="featured-case-raphael-sketchbook-bicycle"></a>
 
-### 108. [Sketchbook bicycle comes alive](README.md#source-case-raphael-sketchbook-bicycle)
+### 108. [Sketchbook bicycle comes alive](categories/gif-animation.md#source-case-raphael-sketchbook-bicycle)
 
 <div align="center">
 <a href="assets/examples/raphael-sketchbook-bicycle/sketchbook-bicycle.gif"><img src="assets/examples/raphael-sketchbook-bicycle/sketchbook-bicycle.gif" alt="Sketchbook bicycle comes alive" width="700" /></a><br /><sub>Sketchbook bicycle comes alive</sub>
@@ -415,7 +415,7 @@ A sketchbook close-up with a simple cobalt pen doodle of a tiny bicycle. The whe
 
 <a id="featured-case-docs-market-ui"></a>
 
-### 67. [Farmers market mobile interface](README.md#source-case-docs-market-ui)
+### 67. [Farmers market mobile interface](categories/svg-design-assets.md#source-case-docs-market-ui)
 
 <div align="center">
 <a href="assets/examples/docs-market-ui/ui-farmers-market-gpt-image-2-6-flare.webp"><img src="assets/examples/docs-market-ui/ui-farmers-market-gpt-image-2-6-flare.webp" alt="Farmers market mobile app mockup — GPT Image 2.6 Flare (official model output)" width="700" /></a><br /><sub>Farmers market mobile app mockup — GPT Image 2.6 Flare (official model output)</sub>
@@ -447,7 +447,7 @@ Place the UI mockup in an iPhone frame.
 
 <a id="featured-case-raphael-pixel-greenhouse-sprinkler"></a>
 
-### 109. [Pixel greenhouse sprinkler](README.md#source-case-raphael-pixel-greenhouse-sprinkler)
+### 109. [Pixel greenhouse sprinkler](categories/gif-animation.md#source-case-raphael-pixel-greenhouse-sprinkler)
 
 <div align="center">
 <a href="assets/examples/raphael-pixel-greenhouse-sprinkler/pixel-greenhouse-sprinkler.gif"><img src="assets/examples/raphael-pixel-greenhouse-sprinkler/pixel-greenhouse-sprinkler.gif" alt="Pixel greenhouse sprinkler" width="700" /></a><br /><sub>Pixel greenhouse sprinkler</sub>
@@ -472,7 +472,7 @@ A cozy pixel-art greenhouse at dusk: mint roof panes, terra-cotta pots and a tin
 
 <a id="featured-case-docs-vase-markup"></a>
 
-### 55. [Recolor a marked vase](README.md#source-case-docs-vase-markup)
+### 55. [Recolor a marked vase](categories/markup-edits.md#source-case-docs-vase-markup)
 
 <div align="center">
 <a href="assets/examples/docs-vase-markup/markup-vase-gpt-image-2-6-flare.webp"><img src="assets/examples/docs-vase-markup/markup-vase-gpt-image-2-6-flare.webp" alt="GPT Image 2.6 Flare output: Flare edit of the kitchen with a blue vase and dried stems on the table" width="700" /></a><br /><sub>GPT Image 2.6 Flare output: Flare edit of the kitchen with a blue vase and dried stems on the table</sub>
@@ -509,7 +509,7 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 
 <a id="featured-case-community-struggle-sailor-dance"></a>
 
-### 121. [Moonlit magical-girl dance](README.md#source-case-community-struggle-sailor-dance)
+### 121. [Moonlit magical-girl dance](categories/gif-animation.md#source-case-community-struggle-sailor-dance)
 
 <div align="center">
 <a href="assets/examples/community-struggle-sailor-dance/9ff4f428146eff32d28f14d3db8d46d1.gif"><img src="assets/examples/community-struggle-sailor-dance/9ff4f428146eff32d28f14d3db8d46d1.gif" alt="Magical girl dancing at night" width="700" /></a><br /><sub>Magical girl dancing at night</sub>

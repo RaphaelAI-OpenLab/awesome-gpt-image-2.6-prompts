@@ -438,6 +438,7 @@ def markdown_link_errors() -> list[str]:
     errors = []
     anchors = {}
     paths = (list(ROOT.glob("*.md")) + list((ROOT / "docs").glob("*.md"))
+             + list((ROOT / "categories").glob("*.md"))
              + list((ROOT / "cases").glob("*/README*.md")))
     for path in paths:
         text = path.read_text(encoding="utf-8")
@@ -530,8 +531,18 @@ def validate(*, release: bool = False, check_links: bool = True) -> tuple[list[s
         if not is_supported_source(item):
             errors.append(f"{item['id']}: 本仓库仅收录原创生成、官方、社媒与论坛、内容发布社区及 GitHub 来源")
     validate_prompts(config, prompts, errors, warnings, release=release)
-    from cms_materials import validate_cms_materials
+    from cms_materials import MAX_SSR_BYTES, validate_cms_materials
     validate_cms_materials(config, cases, prompts, errors)
+    if check_links:
+        for md_path in (
+            list(ROOT.glob("README*.md"))
+            + list((ROOT / "docs").glob("ALL_CASES*.md"))
+            + list((ROOT / "docs").glob("FULL_PROMPTS*.md"))
+            + list((ROOT / "categories").glob("*.md"))
+        ):
+            size = md_path.stat().st_size
+            if size > MAX_SSR_BYTES:
+                errors.append(f"{md_path.relative_to(ROOT)}: exceeds {MAX_SSR_BYTES} UTF-8 byte SSR cap ({size} bytes)")
     for asset in ("assets/hero/raphael-gpt-image-2-6-hero-v1.png", "assets/gallery-placeholder.svg", "assets/media-placeholder-en.svg", "assets/media-placeholder-zh-CN.svg"):
         check_asset(asset, asset, errors, allow_remote=False)
     if release:

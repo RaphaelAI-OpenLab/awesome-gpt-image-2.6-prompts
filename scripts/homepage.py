@@ -1,12 +1,16 @@
 """README layout inspired by YouMind; all copy and rendering are project-specific."""
 import datetime as dt
 
-from i18n import DETAIL_LANGUAGES, ui
+from i18n import DETAIL_LANGUAGES, detail_language, ui
 from presentation import language_nav, repo_badges
 from common import GENERATED_MARKER, localized, md_link, md_text, published, repo_url, tracked_url
 from source_cases import read_cases, render_inline_case, visible
 from browse import category_case_counts, gallery_url_for_language, render_browse
-from cms_materials import read_cms_materials, render_cms_category_table, render_cms_home_section, uncurated_cms_materials
+from cms_materials import (
+    MAX_SSR_BYTES, UTC_PLUS_8, all_cases_doc_path, category_doc_path,
+    full_prompts_doc_path, read_cms_materials, render_cms_home_section,
+    uncurated_cms_materials, utf8_bytes,
+)
 from sync_cms_stats import cms_rows, stats_marker
 
 FULL_README_LANGUAGES = DETAIL_LANGUAGES
@@ -65,9 +69,17 @@ def render_home(config, prompts, language, render_prompt, cms_stats):
     full = published(prompts)
     cms_items = read_cms_materials()
     cms_unique = uncurated_cms_materials(cases, cms_items)
+    matched_cms = len(cms_items) - len(cms_unique)
     combined_cases = cases + cms_unique
     full_edition = language in FULL_README_LANGUAGES
+    zh = language == 'zh-CN'
+    choose = lambda en, cn: cn if zh else en
     case_prefix = '' if full_edition else 'README.md'
+    all_doc = all_cases_doc_path(language, 1)
+    updated = dt.datetime.fromisoformat(config['presentation']['updated_at'])
+    effective_updated = (cms_stats.synced_at if cms_stats else updated).astimezone(dt.timezone.utc)
+    updated_bj = effective_updated.astimezone(UTC_PLUS_8)
+    cms_total_cell = f'**{cms_stats.count}**' if cms_stats is not None else (f'**{len(cms_items)}**' if cms_items else '—')
     brand = config['brand']
     gallery_url = brand.get('gallery_url') or brand['home_url']
     localized_gallery_url = gallery_url_for_language(gallery_url, language)
@@ -92,7 +104,18 @@ def render_home(config, prompts, language, render_prompt, cms_stats):
         + md_link(c('open an issue', '提交 issue'), repository + '/issues/new?template=report-problem.yml')
         + c(', and we will remove it immediately.', '，我们将立即移除。'),
         '', '---', '',
-        language_nav(language), '', '---', '',
+        language_nav(language), '',
+        *(
+            [
+                f"| {choose('Unique cases', '去重案例总数')} | {choose('CMS synced rows', 'CMS 同步记录')} | {choose('Last sync (UTC)', '最后同步（UTC）')} | {choose('Last sync (UTC+8)', '最后同步（北京时间）')} | {choose('Full archive', '完整索引')} |",
+                '| ---: | ---: | --- | --- | --- |',
+                f"| **{len(combined_cases)}** | {cms_total_cell} | `{effective_updated:%Y-%m-%d %H:%M:%S}` | `{updated_bj:%Y-%m-%d %H:%M:%S}` | {md_link(choose(f'Browse all {len(combined_cases)} cases →', f'浏览全部 {len(combined_cases)} 个案例 →'), all_doc)} |",
+                '',
+            ]
+            if full_edition
+            else []
+        ),
+        '---', '',
     ]
     if language not in DETAIL_LANGUAGES:
         lines += [
@@ -201,21 +224,39 @@ def render_home(config, prompts, language, render_prompt, cms_stats):
     selected = selected[:config['presentation']['featured_limit']]
     case_numbers = {item['id']: number for number, item in enumerate(
         (item for category in config['categories'] for item in cases if item['category'] == category['id']), 1)}
-    updated = dt.datetime.fromisoformat(config['presentation']['updated_at'])
-    prompt_count = len(full) + sum(len(item['prompt'].get('entries', [])) for item in cases)
+    prompt_count = len(full) + sum(len(item['prompt'].get('entries', [])) for item in cases) + len(cms_unique)
+    extra_stat_rows = []
+    if full_edition:
+        matched_note = (
+            choose(f'; {matched_cms} matched curated', f'；{matched_cms} 条与精选同源合并')
+            if matched_cms
+            else ''
+        )
+        extra_stat_rows = [
+            f"| 📚 {choose('Total unique cases', '去重案例总数')} | **{len(combined_cases)}**"
+            + choose(f' ({len(cases)} curated + {len(cms_unique)} new CMS{matched_note})', f'（{len(cases)} 精选 + {len(cms_unique)} CMS 新增{matched_note}）')
+            + ' |',
+            f"| 📂 {choose('Complete archive', '完整分页目录')} | "
+            + md_link(choose(f'All {len(combined_cases)} cases (paginated, <=96 KB)', f'全部 {len(combined_cases)} 个案例（分页直出，<=96 KB）'), all_doc)
+            + ' · '
+            + md_link(choose('By category', '按分类目录'), '#all-cases')
+            + ' |',
+        ]
     lines += heading('statistics', '📊 Statistics', '📊 统计数据')
     lines += [
         '| **' + c('Metric', '指标') + '** | **' + c('Count', '数量') + '** |',
         '| --- | --- |',
         '| 📝 ' + c('Total prompts', '提示词总数') + f' | **{prompt_count}** |',
         '| ⭐ ' + c('Featured', '精选') + f' | **{len(selected)}** |',
-        *cms_rows(language, cms_stats, updated), '', stats_marker(cms_stats), '',
+        *cms_rows(language, cms_stats, updated),
+        *extra_stat_rows, '', stats_marker(cms_stats), '',
     ]
 
     lines += heading('featured', '🔥 Featured cases', '🔥 精选案例')
     if selected:
         for item in selected:
-            lines += [render_inline_case(item, language, case_numbers[item['id']], config, featured=True, case_anchor_prefix=case_prefix).rstrip(), '', '---', '']
+            feat_prefix = category_doc_path(item['category'], detail_language(language), 1)
+            lines += [render_inline_case(item, language, case_numbers[item['id']], config, featured=True, case_anchor_prefix=feat_prefix).rstrip(), '', '---', '']
     else:
         lines += [c('No source-linked cases published yet.', '尚未发布来源案例。'), '']
     lines += [
@@ -227,23 +268,39 @@ def render_home(config, prompts, language, render_prompt, cms_stats):
     if not full:
         lines += ['<a id="collection"></a>', '']
     if full_edition:
-        number = 0
+        lines += [
+            choose(
+                'To keep GitHub server-side rendering (SSR) fast and prevent GitHub’s 512 KiB README truncation limit, full category indexes live in paginated Markdown catalogs (`<= 96 KB` per page) and standalone bilingual pages under `cases/<id>/`.',
+                '为保证 GitHub 首页完整直出并避免超 512 KiB 被静默截断，全量分类目录拆分为分页索引（每页 `<= 96 KB`）和 `cases/<id>/` 中英文独立详情页。',
+            ), '',
+            f"| {choose('Category', '分类')} | {choose('Curated', '精选')} | {choose('New CMS', 'CMS 新增')} | {choose('Total', '合计')} | {choose('Catalog', '分类目录')} |",
+            '| --- | ---: | ---: | ---: | --- |',
+        ]
         for category in config['categories']:
-            lines += [f'<a id="category-{category["id"]}"></a>', '', '### ' + localized(category['label'], language), '']
-            group = [x for x in cases if x['category'] == category['id']]
-            cms_group = [x for x in cms_unique if x['category'] == category['id']]
-            if group:
-                for item in group:
-                    number += 1
-                    lines += [render_inline_case(item, language, number, config).rstrip(), '', '---', '']
-            if cms_group:
-                lines += render_cms_category_table(cms_group, language)
-            if not group and not cms_group:
-                lines += [c('No source-linked cases in this category yet.', '此分类尚无来源案例。'), '']
+            cid = category['id']
+            cat_label = localized(category['label'], language)
+            cur_count = sum(1 for x in cases if x['category'] == cid)
+            cms_count = sum(1 for x in cms_unique if x['category'] == cid)
+            cat_path = category_doc_path(cid, language, 1)
+            lines.append(
+                f'| <a id="category-{cid}"></a>{md_text(cat_label)} | {cur_count} | {cms_count} | **{cur_count + cms_count}** | {md_link(choose("Open catalog →", "查看分类 →"), cat_path)} |'
+            )
+        lines += [
+            '',
+            '**' + md_link(
+                choose(f'👉 Browse all {len(combined_cases)} unique cases (paginated archive) →', f'👉 浏览全部 {len(combined_cases)} 个去重案例（完整分页目录）→'),
+                all_doc,
+            ) + '**', '',
+        ]
         if full:
+            prompts_doc = full_prompts_doc_path(language, 1)
             lines += heading('collection', '📝 Full prompts', '📝 完整提示词')
-            for item in full:
-                lines += [render_prompt(item, config, language).rstrip(), '', '---', '']
+            lines += [
+                choose(
+                    f'All **{len(full)}** curated copy-paste prompt recipes are indexed in [{prompts_doc}]({prompts_doc}), each linking to its standalone bilingual page under `cases/<id>/`.',
+                    f'全部 **{len(full)}** 条精选完整提示词已整理至 [{prompts_doc}]({prompts_doc})，每条均附 `cases/<id>/` 中英文独立详情页。',
+                ), '',
+            ]
     else:
         lines += [
             c(
@@ -315,4 +372,7 @@ def render_home(config, prompts, language, render_prompt, cms_stats):
         c('Generated from structured source data. Edit the datasets and regenerate; do not edit this file directly.',
           '由结构化数据自动生成。请修改数据源并重新生成，不直接编辑本文件。'), '',
     ]
-    return '\n'.join(lines)
+    rendered = '\n'.join(lines)
+    if utf8_bytes(rendered) > MAX_SSR_BYTES:
+        raise RuntimeError(f'Rendered README for {language} exceeded {MAX_SSR_BYTES} UTF-8 bytes ({utf8_bytes(rendered)} bytes).')
+    return rendered

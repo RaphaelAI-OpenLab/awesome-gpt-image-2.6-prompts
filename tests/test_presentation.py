@@ -104,7 +104,7 @@ class PresentationTests(unittest.TestCase):
         key = 'Prompt availability unverified'
         config = copy.deepcopy(self.config)
         config['presentation']['featured_case_ids'] = [item['id']]
-        with patch('homepage.read_cases', return_value=[item]):
+        with patch('homepage.read_cases', return_value=[item]), patch('homepage.read_cms_materials', return_value=[]):
             for lang in LANGUAGES:
                 with self.subTest(lang=lang):
                     translation = messages(lang)[key]
@@ -124,7 +124,7 @@ class PresentationTests(unittest.TestCase):
         with_prompts['prompt']['entries'] = [entry, copy.deepcopy(entry)]
         without_prompts = copy.deepcopy(next(item for item in self.cases if not item['prompt'].get('entries')))
         config['presentation']['featured_case_ids'] = [with_prompts['id']]
-        with patch('homepage.read_cases', return_value=[with_prompts, without_prompts]):
+        with patch('homepage.read_cases', return_value=[with_prompts, without_prompts]), patch('homepage.read_cms_materials', return_value=[]):
             text = render_readme(config, [], 'zh-CN')
         statistics = text.split('<a id="statistics"></a>', 1)[1].split('<a id="featured"></a>', 1)[0]
         self.assertEqual(len(re.findall(r'^\| [📝⭐🔄]', statistics, flags=re.MULTILINE)), 3)
@@ -145,7 +145,9 @@ class PresentationTests(unittest.TestCase):
                 self.assertTrue(any('presentation.updated_at' in error for error in errors))
 
     def test_shared_anchors_and_case_inventory_are_preserved(self):
-        en_text = render_readme(self.config, self.prompts, 'en')
+        from cms_materials import MAX_SSR_BYTES
+        generated = outputs(self.config, self.prompts)
+        en_text = generated[ROOT / 'README.md']
         reference = set(re.findall(r'<a id="([^"]+)"', en_text))
         core_sections = {
             'top', 'gallery', 'categories', 'contents', 'about', 'api-quickstart',
@@ -153,20 +155,17 @@ class PresentationTests(unittest.TestCase):
             'license', 'acknowledgements', 'star-history',
         }
         for lang in LANGUAGES:
-            text = render_readme(self.config, self.prompts, lang)
+            text = generated[ROOT / filename(lang)]
+            self.assertLessEqual(len(text.encode('utf-8')), MAX_SSR_BYTES, lang)
             anchors = re.findall(r'<a id="([^"]+)"', text)
             self.assertEqual(len(anchors), len(set(anchors)))
             self.assertTrue(core_sections.issubset(set(anchors)), lang)
             if lang in DETAIL_LANGUAGES:
                 self.assertEqual(set(anchors), reference)
-                for case in self.cases:
-                    if case['status'] == 'published':
-                        self.assertIn(page_path(case, lang), text)
             else:
                 self.assertIn('README.md#all-cases', text)
                 for category in self.config['categories']:
                     self.assertIn(f'README.md#category-{category["id"]}', text)
-                self.assertLess(len(text), len(en_text) // 4, lang)
 
     def test_seo_keywords_api_quickstart_featured_prompts_and_mit_license(self):
         en_text = render_readme(self.config, self.prompts, 'en')
@@ -242,7 +241,7 @@ class PresentationTests(unittest.TestCase):
         media = item['media'][0]
         config = copy.deepcopy(self.config)
         config['presentation']['featured_case_ids'] = [item['id']]
-        with patch('homepage.read_cases', return_value=[item]):
+        with patch('homepage.read_cases', return_value=[item]), patch('homepage.read_cms_materials', return_value=[]):
             for language in LANGUAGES:
                 text = render_readme(config, self.prompts, language)
                 featured = text.split('<a id="featured"></a>', 1)[1].split('<a id="all-cases"></a>', 1)[0]
@@ -251,7 +250,8 @@ class PresentationTests(unittest.TestCase):
                 image_link = next(link for link in parser.links if 'img' in link['tags'])
                 self.assertEqual(image_link['href'], media['path'])
                 self.assertEqual(image_link['tags'], ['img'])
-                prefix = '' if language in DETAIL_LANGUAGES else 'README.md'
+                from cms_materials import category_doc_path
+                prefix = category_doc_path(item['category'], language, 1)
                 self.assertIn(f'### 1. [{localized(item["title"], language)}]({prefix}#source-case-{item["id"]})', featured)
                 self.assertLess(featured.index('src="' + media['path'] + '"'), featured.index('```'))
                 self.assertLess(featured.rfind('```'), featured.rfind(item['source']['author']))

@@ -51,7 +51,7 @@ def build_dataset(config: dict, cases: list[dict], prompts: list[dict]) -> list[
             "media_kind": media_kind,
             "thumb": thumb,
             "github_url": f"{repo_base}cases/{item['id']}/README.md",
-            "anchor_url": f"https://github.com/{owner}/{slug}#source-case-{item['id']}",
+            "anchor_url": f"https://github.com/{owner}/{slug}/blob/main/categories/{item['category']}.md#source-case-{item['id']}",
         })
     for item in prompts:
         preview = item["preview"].get("path", "")
