@@ -25,7 +25,7 @@
 
 | 去重案例总数 | CMS 同步记录 | 最后同步（UTC） | 最后同步（北京时间） | 完整索引 |
 | ---: | ---: | --- | --- | --- |
-| **648** | **519** | `2026-12-11 10:15:14` | `2026-12-11 18:15:14` | [浏览全部 648 个案例 →](docs/ALL_CASES.zh-CN.md) |
+| **652** | **523** | `2026-12-11 16:01:37` | `2026-12-12 00:01:37` | [浏览全部 652 个案例 →](docs/ALL_CASES.zh-CN.md) |
 
 ---
 
@@ -58,7 +58,7 @@
 
 ## 🏷️ 按分类浏览
 
-[全部 (648)](#all-cases) · [海报与文字排版 (241)](#category-posters-typography) · [角色与一致性 (129)](#category-characters-consistency) · [GIF 与动画 (93)](#category-gif-animation) · [品牌与商品 (71)](#category-brand-products) · [SVG 与设计素材 (62)](#category-svg-design-assets) · [信息图 (22)](#category-infographics) · [标注与局部编辑 (17)](#category-markup-edits) · [室内与建筑 (13)](#category-interiors-architecture)
+[全部 (652)](#all-cases) · [海报与文字排版 (243)](#category-posters-typography) · [角色与一致性 (130)](#category-characters-consistency) · [GIF 与动画 (93)](#category-gif-animation) · [品牌与商品 (71)](#category-brand-products) · [SVG 与设计素材 (62)](#category-svg-design-assets) · [信息图 (23)](#category-infographics) · [标注与局部编辑 (17)](#category-markup-edits) · [室内与建筑 (13)](#category-interiors-architecture)
 
 <a id="contents"></a>
 
@@ -154,14 +154,14 @@ curl https://api.openai.com/v1/images/generations \
 
 | **指标** | **数量** |
 | --- | --- |
-| 📝 提示词总数 | **646** |
+| 📝 提示词总数 | **650** |
 | ⭐ 精选 | **12** |
-| 🗂️ CMS 素材总数 | **519** |
-| 🔄 最后更新 | **2026年12月11日星期五 UTC 10:15:14** |
-| 📚 去重案例总数 | **648**（158 精选 + 490 CMS 新增；29 条与精选同源合并） |
-| 📂 完整分页目录 | [全部 648 个案例（分页直出，&lt;=96 KB）](docs/ALL_CASES.zh-CN.md) · [按分类目录](#all-cases) |
+| 🗂️ CMS 素材总数 | **523** |
+| 🔄 最后更新 | **2026年12月11日星期五 UTC 16:01:37** |
+| 📚 去重案例总数 | **652**（158 精选 + 494 CMS 新增；29 条与精选同源合并） |
+| 📂 完整分页目录 | [全部 652 个案例（分页直出，&lt;=96 KB）](docs/ALL_CASES.zh-CN.md) · [按分类目录](#all-cases) |
 
-<!-- cms-stats 519 2026-12-11T10:15:14Z -->
+<!-- cms-stats 523 2026-12-11T16:01:37Z -->
 
 <a id="featured"></a>
 
@@ -544,15 +544,15 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 | 分类 | 精选 | CMS 新增 | 合计 | 分类目录 |
 | --- | ---: | ---: | ---: | --- |
 | <a id="category-brand-products"></a>品牌与商品 | 8 | 63 | **71** | [查看分类 →](categories/brand-products.zh-CN.md) |
-| <a id="category-posters-typography"></a>海报与文字排版 | 9 | 232 | **241** | [查看分类 →](categories/posters-typography.zh-CN.md) |
-| <a id="category-infographics"></a>信息图 | 8 | 14 | **22** | [查看分类 →](categories/infographics.zh-CN.md) |
+| <a id="category-posters-typography"></a>海报与文字排版 | 9 | 234 | **243** | [查看分类 →](categories/posters-typography.zh-CN.md) |
+| <a id="category-infographics"></a>信息图 | 8 | 15 | **23** | [查看分类 →](categories/infographics.zh-CN.md) |
 | <a id="category-interiors-architecture"></a>室内与建筑 | 3 | 10 | **13** | [查看分类 →](categories/interiors-architecture.zh-CN.md) |
-| <a id="category-characters-consistency"></a>角色与一致性 | 26 | 103 | **129** | [查看分类 →](categories/characters-consistency.zh-CN.md) |
+| <a id="category-characters-consistency"></a>角色与一致性 | 26 | 104 | **130** | [查看分类 →](categories/characters-consistency.zh-CN.md) |
 | <a id="category-markup-edits"></a>标注与局部编辑 | 11 | 6 | **17** | [查看分类 →](categories/markup-edits.zh-CN.md) |
 | <a id="category-svg-design-assets"></a>SVG 与设计素材 | 4 | 58 | **62** | [查看分类 →](categories/svg-design-assets.zh-CN.md) |
 | <a id="category-gif-animation"></a>GIF 与动画 | 89 | 4 | **93** | [查看分类 →](categories/gif-animation.zh-CN.md) |
 
-**[👉 浏览全部 648 个去重案例（完整分页目录）→](docs/ALL_CASES.zh-CN.md)**
+**[👉 浏览全部 652 个去重案例（完整分页目录）→](docs/ALL_CASES.zh-CN.md)**
 
 <a id="collection"></a>
 
@@ -562,49 +562,49 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 
 <a id="cms-latest"></a>
 
-## 🆕 最近收录 (519)
+## 🆕 最近收录 (523)
 
 由 GitHub Actions 从 Directus CMS 自动拉取至 `content/cms-materials.json`。图片均使用第一方 R2 外链加载不撑爆仓库，每条素材都在 `cases/cms-*/` 生成独立详情页。
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="cases/cms-b52235fc/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/894168d5-c70d-4f89-a854-38db22c0d7c8.jpg" alt="比萨斜塔手绘建筑信息图" width="360" /></a><br /><strong><a href="cases/cms-b52235fc/README.zh-CN.md">比萨斜塔手绘建筑信息图</a></strong><br /><sub>信息图 · 2026-12-11 · @AIwithJessica</sub><br /><sub>Create a vertical 3:4 educational infographic of the Leaning Tower of Pisa on warm ivory archival paper with subtle fibers and softly dec…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-db482c3d/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/8b7f2504-cb41-4724-b217-21ba3c97ee0b.jpg" alt="雪山湖畔孤树的复古摄影海报" width="360" /></a><br /><strong><a href="cases/cms-db482c3d/README.zh-CN.md">雪山湖畔孤树的复古摄影海报</a></strong><br /><sub>海报与文字排版 · 2026-12-11 · @Taaruk_</sub><br /><sub>Transform the uploaded reference photograph into a sophisticated vintage editorial photography poster, following the exact visual aesthet…</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="cases/cms-f9ba3f9a/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/6610d1a7-989c-4d3c-ab88-8b95ac6ca9f8.jpg" alt="海上朱红鸟居的复古摄影海报" width="360" /></a><br /><strong><a href="cases/cms-f9ba3f9a/README.zh-CN.md">海上朱红鸟居的复古摄影海报</a></strong><br /><sub>海报与文字排版 · 2026-12-11 · @Taaruk_</sub><br /><sub>Transform the uploaded reference photograph into a sophisticated vintage editorial photography poster, following the exact visual aesthet…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-8817aab0/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/a1e84833-ad3d-462b-81b4-77016cff433b.jpg" alt="北方小城早餐摊（双模型对比）" width="360" /></a><br /><strong><a href="cases/cms-8817aab0/README.zh-CN.md">北方小城早餐摊（双模型对比）</a></strong><br /><sub>角色与一致性 · 2026-12-11 · @xxuln1</sub><br /><sub>清晨六点半，中国北方小城街边的早餐摊，手机随手拍的真实照片。摊主阿姨正掀开蒸笼，白色热气往上冒。摊位前挂着一块手写粉笔小黑板，上面从上到下清楚写着： 今日早点 肉包 2元 豆腐脑 4元 油条 1.5元 茶叶蛋 2元 小米粥 3元 扫码支付，概不赊账 背景是停着的电动车和穿校…</sub></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="cases/cms-2b0eecb2/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/5c010d5f-aef0-44f9-b1e3-bfe183cf62a8.jpg" alt="红裙女孩与柯基徽记海报" width="360" /></a><br /><strong><a href="cases/cms-2b0eecb2/README.zh-CN.md">红裙女孩与柯基徽记海报</a></strong><br /><sub>海报与文字排版 · 2026-12-11 · @Ziha_ai</sub><br /><sub>Transform the uploaded photo into a standalone 3:4 vertical poster. Divide the canvas horizontally through the exact center, allocating 5…</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-5e627f80/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/8ffc3a63-5dae-4bae-84b4-09afa3540462.jpg" alt="向日葵与旋涡徽记海报" width="360" /></a><br /><strong><a href="cases/cms-5e627f80/README.zh-CN.md">向日葵与旋涡徽记海报</a></strong><br /><sub>海报与文字排版 · 2026-12-11 · @Ziha_ai</sub><br /><sub>Transform the uploaded photo into a standalone 3:4 vertical poster. Divide the canvas horizontally through the exact center, allocating 5…</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="cases/cms-c6be7982/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/e2ccae75-11fa-4a07-8733-e84d44340af8.jpg" alt="运河街景与街屋徽记海报" width="360" /></a><br /><strong><a href="cases/cms-c6be7982/README.zh-CN.md">运河街景与街屋徽记海报</a></strong><br /><sub>海报与文字排版 · 2026-12-11 · @Ziha_ai</sub><br /><sub>Transform the uploaded photo into a standalone 3:4 vertical poster. Divide the canvas horizontally through the exact center, allocating 5…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-9cbcc77d/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/b038d42f-2583-404f-ab15-00fe14fe57ef.jpg" alt="金色海天与海船徽记海报" width="360" /></a><br /><strong><a href="cases/cms-9cbcc77d/README.zh-CN.md">金色海天与海船徽记海报</a></strong><br /><sub>海报与文字排版 · 2026-12-11 · @Ziha_ai</sub><br /><sub>Transform the uploaded photo into a standalone 3:4 vertical poster. Divide the canvas horizontally through the exact center, allocating 5…</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="cases/cms-12db9df6/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/2f1ee93e-9fc6-4305-9d2a-a7f33dc560a8.jpg" alt="东京鸢尾花田与木栈道" width="360" /></a><br /><strong><a href="cases/cms-12db9df6/README.zh-CN.md">东京鸢尾花田与木栈道</a></strong><br /><sub>品牌与商品 · 2026-12-11 · @Ziha_ai</sub><br /><sub>Create a refined linear botanical travel illustration of [Place] in [City]. Vertical 4:5 on pure-white paper.  Choose an authentic plante…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-24af6e25/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/59a2769d-70cc-408c-a4fd-04252e23dba2.jpg" alt="东京玫瑰拱廊" width="360" /></a><br /><strong><a href="cases/cms-24af6e25/README.zh-CN.md">东京玫瑰拱廊</a></strong><br /><sub>品牌与商品 · 2026-12-11 · @Ziha_ai</sub><br /><sub>Create a refined linear botanical travel illustration of [Place] in [City]. Vertical 4:5 on pure-white paper.  Choose an authentic plante…</sub></td>
 </tr>
 </table>
 
 | # | 收录日期 | 案例 | 分类 | 作者 | 原始来源 |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-11 | [红裙女孩与柯基徽记海报](cases/cms-2b0eecb2/README.zh-CN.md) | 海报与文字排版 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2129816542179443076) · [R2](https://awesome.raphael.app/materials/5c010d5f-aef0-44f9-b1e3-bfe183cf62a8.jpg) |
-| 2 | 2026-12-11 | [向日葵与旋涡徽记海报](cases/cms-5e627f80/README.zh-CN.md) | 海报与文字排版 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2129816542179443076) · [R2](https://awesome.raphael.app/materials/8ffc3a63-5dae-4bae-84b4-09afa3540462.jpg) |
-| 3 | 2026-12-11 | [运河街景与街屋徽记海报](cases/cms-c6be7982/README.zh-CN.md) | 海报与文字排版 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2129816542179443076) · [R2](https://awesome.raphael.app/materials/e2ccae75-11fa-4a07-8733-e84d44340af8.jpg) |
-| 4 | 2026-12-11 | [金色海天与海船徽记海报](cases/cms-9cbcc77d/README.zh-CN.md) | 海报与文字排版 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2129816542179443076) · [R2](https://awesome.raphael.app/materials/b038d42f-2583-404f-ab15-00fe14fe57ef.jpg) |
-| 5 | 2026-12-11 | [东京鸢尾花田与木栈道](cases/cms-12db9df6/README.zh-CN.md) | 品牌与商品 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2129466819824202110) · [R2](https://awesome.raphael.app/materials/2f1ee93e-9fc6-4305-9d2a-a7f33dc560a8.jpg) |
-| 6 | 2026-12-11 | [东京玫瑰拱廊](cases/cms-24af6e25/README.zh-CN.md) | 品牌与商品 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2129466819824202110) · [R2](https://awesome.raphael.app/materials/59a2769d-70cc-408c-a4fd-04252e23dba2.jpg) |
-| 7 | 2026-12-11 | [东京紫藤花架与红拱桥](cases/cms-29a2aded/README.zh-CN.md) | 品牌与商品 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2129466819824202110) · [R2](https://awesome.raphael.app/materials/f1403eef-cf2d-456c-a700-0bcf1aa5490a.jpg) |
-| 8 | 2026-12-11 | [东京杜鹃花与朱红鸟居](cases/cms-2b9f2f30/README.zh-CN.md) | 品牌与商品 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2129466819824202110) · [R2](https://awesome.raphael.app/materials/a2dfab0a-8cdf-4088-8126-4fa82c8290ed.jpg) |
-| 9 | 2026-12-11 | [山麓古建的复古旅行插画](cases/cms-322846dd/README.zh-CN.md) | SVG 与设计素材 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2130169918880674250) · [R2](https://awesome.raphael.app/materials/d701c6fd-bd48-4c8a-9563-b992a1099f6e.jpg) |
-| 10 | 2026-12-11 | [上海东方明珠的复古旅行插画](cases/cms-1d535275/README.zh-CN.md) | SVG 与设计素材 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2130169918880674250) · [R2](https://awesome.raphael.app/materials/40067a1b-03b8-4482-9148-34579fb752fc.jpg) |
-| 11 | 2026-12-11 | [山间白墙村落的复古旅行插画](cases/cms-ebcb1954/README.zh-CN.md) | SVG 与设计素材 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2130169918880674250) · [R2](https://awesome.raphael.app/materials/b9d90366-7296-4e65-b3bb-93cdc2a6a029.jpg) |
-| 12 | 2026-12-11 | [飞檐楼阁的复古旅行插画](cases/cms-049db726/README.zh-CN.md) | SVG 与设计素材 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2130169918880674250) · [R2](https://awesome.raphael.app/materials/193ea993-d43f-4319-8521-033e3790d4b5.jpg) |
-| 13 | 2026-12-11 | [深夜厨房的钨丝灯人像](cases/cms-00890c89/README.zh-CN.md) | 品牌与商品 | [@ozansihay](https://x.com/ozansihay) | [原帖](https://x.com/ozansihay/status/2130337478460469424) · [R2](https://awesome.raphael.app/materials/45dc8006-fcba-4765-9a59-0b4a397d0d99.jpg) |
-| 14 | 2026-12-11 | [爱彼皇家橡树镂空腕表微距](cases/cms-3420186d/README.zh-CN.md) | SVG 与设计素材 | [@maxxmalist](https://x.com/maxxmalist) | [原帖](https://x.com/maxxmalist/status/2130378622100009461) · [R2](https://awesome.raphael.app/materials/1f380485-5e3f-444f-9c96-862ee58cbca3.jpg) |
-| 15 | 2026-12-10 | [土耳其老茶馆的斟茶瞬间](cases/cms-d90d6d6e/README.zh-CN.md) | 品牌与商品 | [@ozansihay](https://x.com/ozansihay) | [原帖](https://x.com/ozansihay/status/2130335900798222386) · [R2](https://awesome.raphael.app/materials/3cc573e4-4e7e-4837-aedc-804eac1f3174.jpg) |
-| 16 | 2026-12-10 | [水中古殿的淡彩千手法相](cases/cms-793eb29c/README.zh-CN.md) | SVG 与设计素材 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129721800850374918) · [R2](https://awesome.raphael.app/materials/f78238a1-fb76-4322-894d-8301d69c207b.jpg) |
-| 17 | 2026-12-10 | [剧场里的紫电千手法相](cases/cms-052e12de/README.zh-CN.md) | SVG 与设计素材 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129721800850374918) · [R2](https://awesome.raphael.app/materials/a6d9e607-0c20-4047-ab75-29302cf6999c.jpg) |
-| 18 | 2026-12-10 | [夜城高架上的金色千手法相](cases/cms-e50eb713/README.zh-CN.md) | SVG 与设计素材 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129721800850374918) · [R2](https://awesome.raphael.app/materials/df26aa87-3c9b-4b32-bf5d-44e4cbb0cc31.jpg) |
-| 19 | 2026-12-10 | [山谷里的彩虹补色站](cases/cms-93e73c25/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2130899754175639916) · [R2](https://awesome.raphael.app/materials/85ff39ab-3291-4596-8030-6f5400c889c0.jpg) |
-| 20 | 2026-12-10 | [冰川裂缝维修工地](cases/cms-05cb58b7/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2130899754175639916) · [R2](https://awesome.raphael.app/materials/da095d35-f070-46b8-89b8-76a36c928f71.jpg) |
+| 1 | 2026-12-11 | [比萨斜塔手绘建筑信息图](cases/cms-b52235fc/README.zh-CN.md) | 信息图 | [@AIwithJessica](https://x.com/AIwithJessica) | [原帖](https://x.com/AIwithJessica/status/2125507957970678015) · [R2](https://awesome.raphael.app/materials/894168d5-c70d-4f89-a854-38db22c0d7c8.jpg) |
+| 2 | 2026-12-11 | [雪山湖畔孤树的复古摄影海报](cases/cms-db482c3d/README.zh-CN.md) | 海报与文字排版 | [@Taaruk_](https://x.com/Taaruk_) | [原帖](https://x.com/Taaruk_/status/2124358326486269975) · [R2](https://awesome.raphael.app/materials/8b7f2504-cb41-4724-b217-21ba3c97ee0b.jpg) |
+| 3 | 2026-12-11 | [海上朱红鸟居的复古摄影海报](cases/cms-f9ba3f9a/README.zh-CN.md) | 海报与文字排版 | [@Taaruk_](https://x.com/Taaruk_) | [原帖](https://x.com/Taaruk_/status/2124358326486269975) · [R2](https://awesome.raphael.app/materials/6610d1a7-989c-4d3c-ab88-8b95ac6ca9f8.jpg) |
+| 4 | 2026-12-11 | [北方小城早餐摊（双模型对比）](cases/cms-8817aab0/README.zh-CN.md) | 角色与一致性 | [@xxuln1](https://x.com/xxuln1) | [原帖](https://x.com/xxuln1/status/2130486265703465150) · [R2](https://awesome.raphael.app/materials/a1e84833-ad3d-462b-81b4-77016cff433b.jpg) |
+| 5 | 2026-12-11 | [红裙女孩与柯基徽记海报](cases/cms-2b0eecb2/README.zh-CN.md) | 海报与文字排版 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2129816542179443076) · [R2](https://awesome.raphael.app/materials/5c010d5f-aef0-44f9-b1e3-bfe183cf62a8.jpg) |
+| 6 | 2026-12-11 | [向日葵与旋涡徽记海报](cases/cms-5e627f80/README.zh-CN.md) | 海报与文字排版 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2129816542179443076) · [R2](https://awesome.raphael.app/materials/8ffc3a63-5dae-4bae-84b4-09afa3540462.jpg) |
+| 7 | 2026-12-11 | [运河街景与街屋徽记海报](cases/cms-c6be7982/README.zh-CN.md) | 海报与文字排版 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2129816542179443076) · [R2](https://awesome.raphael.app/materials/e2ccae75-11fa-4a07-8733-e84d44340af8.jpg) |
+| 8 | 2026-12-11 | [金色海天与海船徽记海报](cases/cms-9cbcc77d/README.zh-CN.md) | 海报与文字排版 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2129816542179443076) · [R2](https://awesome.raphael.app/materials/b038d42f-2583-404f-ab15-00fe14fe57ef.jpg) |
+| 9 | 2026-12-11 | [东京鸢尾花田与木栈道](cases/cms-12db9df6/README.zh-CN.md) | 品牌与商品 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2129466819824202110) · [R2](https://awesome.raphael.app/materials/2f1ee93e-9fc6-4305-9d2a-a7f33dc560a8.jpg) |
+| 10 | 2026-12-11 | [东京玫瑰拱廊](cases/cms-24af6e25/README.zh-CN.md) | 品牌与商品 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2129466819824202110) · [R2](https://awesome.raphael.app/materials/59a2769d-70cc-408c-a4fd-04252e23dba2.jpg) |
+| 11 | 2026-12-11 | [东京紫藤花架与红拱桥](cases/cms-29a2aded/README.zh-CN.md) | 品牌与商品 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2129466819824202110) · [R2](https://awesome.raphael.app/materials/f1403eef-cf2d-456c-a700-0bcf1aa5490a.jpg) |
+| 12 | 2026-12-11 | [东京杜鹃花与朱红鸟居](cases/cms-2b9f2f30/README.zh-CN.md) | 品牌与商品 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2129466819824202110) · [R2](https://awesome.raphael.app/materials/a2dfab0a-8cdf-4088-8126-4fa82c8290ed.jpg) |
+| 13 | 2026-12-11 | [山麓古建的复古旅行插画](cases/cms-322846dd/README.zh-CN.md) | SVG 与设计素材 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2130169918880674250) · [R2](https://awesome.raphael.app/materials/d701c6fd-bd48-4c8a-9563-b992a1099f6e.jpg) |
+| 14 | 2026-12-11 | [上海东方明珠的复古旅行插画](cases/cms-1d535275/README.zh-CN.md) | SVG 与设计素材 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2130169918880674250) · [R2](https://awesome.raphael.app/materials/40067a1b-03b8-4482-9148-34579fb752fc.jpg) |
+| 15 | 2026-12-11 | [山间白墙村落的复古旅行插画](cases/cms-ebcb1954/README.zh-CN.md) | SVG 与设计素材 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2130169918880674250) · [R2](https://awesome.raphael.app/materials/b9d90366-7296-4e65-b3bb-93cdc2a6a029.jpg) |
+| 16 | 2026-12-11 | [飞檐楼阁的复古旅行插画](cases/cms-049db726/README.zh-CN.md) | SVG 与设计素材 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2130169918880674250) · [R2](https://awesome.raphael.app/materials/193ea993-d43f-4319-8521-033e3790d4b5.jpg) |
+| 17 | 2026-12-11 | [深夜厨房的钨丝灯人像](cases/cms-00890c89/README.zh-CN.md) | 品牌与商品 | [@ozansihay](https://x.com/ozansihay) | [原帖](https://x.com/ozansihay/status/2130337478460469424) · [R2](https://awesome.raphael.app/materials/45dc8006-fcba-4765-9a59-0b4a397d0d99.jpg) |
+| 18 | 2026-12-11 | [爱彼皇家橡树镂空腕表微距](cases/cms-3420186d/README.zh-CN.md) | SVG 与设计素材 | [@maxxmalist](https://x.com/maxxmalist) | [原帖](https://x.com/maxxmalist/status/2130378622100009461) · [R2](https://awesome.raphael.app/materials/1f380485-5e3f-444f-9c96-862ee58cbca3.jpg) |
+| 19 | 2026-12-10 | [土耳其老茶馆的斟茶瞬间](cases/cms-d90d6d6e/README.zh-CN.md) | 品牌与商品 | [@ozansihay](https://x.com/ozansihay) | [原帖](https://x.com/ozansihay/status/2130335900798222386) · [R2](https://awesome.raphael.app/materials/3cc573e4-4e7e-4837-aedc-804eac1f3174.jpg) |
+| 20 | 2026-12-10 | [水中古殿的淡彩千手法相](cases/cms-793eb29c/README.zh-CN.md) | SVG 与设计素材 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129721800850374918) · [R2](https://awesome.raphael.app/materials/f78238a1-fb76-4322-894d-8301d69c207b.jpg) |
 
-上方展示最新 20 / 519 条 CMS 同步素材；完整记录请查看[分页总索引](docs/ALL_CASES.zh-CN.md)或 [`content/cms-materials.json`](content/cms-materials.json)。
+上方展示最新 20 / 523 条 CMS 同步素材；完整记录请查看[分页总索引](docs/ALL_CASES.zh-CN.md)或 [`content/cms-materials.json`](content/cms-materials.json)。
 
 <a id="using"></a>
 

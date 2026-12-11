@@ -4,7 +4,7 @@
 
 [← Back to README](../README.md) · [All cases](../docs/ALL_CASES.md) · [简体中文](brand-products.zh-CN.md)
 
-Total: **71** (8 curated + 63 new CMS) · Last sync: `2026-12-11 10:15:14 UTC` / `2026-12-11 18:15:14 UTC+8`
+Total: **71** (8 curated + 63 new CMS) · Last sync: `2026-12-11 16:01:37 UTC` / `2026-12-12 00:01:37 UTC+8`
 
 | # | Added / Type | Example | Author | Prompt | Original source |
 | ---: | --- | --- | --- | --- | --- |
