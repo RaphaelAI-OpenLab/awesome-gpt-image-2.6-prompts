@@ -58,7 +58,7 @@
 
 ## 🏷️ 依分類瀏覽
 
-[全部 (657)](README.md#all-cases) · [海報與文字排版 (243)](README.md#category-posters-typography) · [角色與一致性 (134)](README.md#category-characters-consistency) · [GIF 與動畫 (93)](README.md#category-gif-animation) · [品牌與產品視覺 (72)](README.md#category-brand-products) · [SVG 與設計素材 (62)](README.md#category-svg-design-assets) · [資訊圖表 (23)](README.md#category-infographics) · [標註與局部編輯 (17)](README.md#category-markup-edits) · [室內設計與建築 (13)](README.md#category-interiors-architecture)
+[全部 (667)](README.md#all-cases) · [海報與文字排版 (248)](README.md#category-posters-typography) · [角色與一致性 (139)](README.md#category-characters-consistency) · [GIF 與動畫 (93)](README.md#category-gif-animation) · [品牌與產品視覺 (72)](README.md#category-brand-products) · [SVG 與設計素材 (62)](README.md#category-svg-design-assets) · [資訊圖表 (23)](README.md#category-infographics) · [標註與局部編輯 (17)](README.md#category-markup-edits) · [室內設計與建築 (13)](README.md#category-interiors-architecture)
 
 <a id="contents"></a>
 
@@ -154,12 +154,12 @@ curl https://api.openai.com/v1/images/generations \
 
 | **指標** | **數量** |
 | --- | --- |
-| 📝 提示詞總數 | **655** |
+| 📝 提示詞總數 | **665** |
 | ⭐ 精選 | **12** |
-| 🗂️ CMS 素材總數 | **528** |
-| 🔄 最後更新 | **2026年12月11日星期五 UTC 20:01:45** |
+| 🗂️ CMS 素材總數 | **538** |
+| 🔄 最後更新 | **2026年12月12日星期六 UTC 00:01:49** |
 
-<!-- cms-stats 528 2026-12-11T20:01:45Z -->
+<!-- cms-stats 538 2026-12-12T00:01:49Z -->
 
 <a id="featured"></a>
 
@@ -537,12 +537,12 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 
 ## 📋 所有案例
 
-本語言版本提供本地化簡介、API 速查、即時統計與全部精選案例。為避免在 14 個檔案中重複堆砌未翻譯的英文提示詞，請在下方依分類前往完整 657 個案例，或開啟本地化網頁圖庫。
+本語言版本提供本地化簡介、API 速查、即時統計與全部精選案例。為避免在 14 個檔案中重複堆砌未翻譯的英文提示詞，請在下方依分類前往完整 667 個案例，或開啟本地化網頁圖庫。
 
 | 分類 | 案例數 | 查看案例 |
 | --- | ---: | --- |
-| 海報與文字排版 | **243** | [閱讀英文版](README.md#category-posters-typography) |
-| 角色與一致性 | **134** | [閱讀英文版](README.md#category-characters-consistency) |
+| 海報與文字排版 | **248** | [閱讀英文版](README.md#category-posters-typography) |
+| 角色與一致性 | **139** | [閱讀英文版](README.md#category-characters-consistency) |
 | GIF 與動畫 | **93** | [閱讀英文版](README.md#category-gif-animation) |
 | 品牌與產品視覺 | **72** | [閱讀英文版](README.md#category-brand-products) |
 | SVG 與設計素材 | **62** | [閱讀英文版](README.md#category-svg-design-assets) |
@@ -550,15 +550,15 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 | 標註與局部編輯 | **17** | [閱讀英文版](README.md#category-markup-edits) |
 | 室內設計與建築 | **13** | [閱讀英文版](README.md#category-interiors-architecture) |
 
-**[👉 在英文主文件查看全部 657 個案例 →](README.md#all-cases)**
+**[👉 在英文主文件查看全部 667 個案例 →](README.md#all-cases)**
 
 [開啟 Raphael 繁體中文網頁圖庫 ↗](https://raphael.app/zh-Hant/gpt-image-2-6-prompts?utm_source=github&utm_medium=repository&utm_campaign=gpt_image_2_6_launch&utm_content=localized_all_cases&utm_term=zh-TW)
 
 <a id="cms-latest"></a>
 
-## 🆕 最近新增 (528)
+## 🆕 最近新增 (538)
 
-[最近新增 (528) →](README.md#cms-latest)
+[最近新增 (538) →](README.md#cms-latest)
 
 <a id="using"></a>
 
