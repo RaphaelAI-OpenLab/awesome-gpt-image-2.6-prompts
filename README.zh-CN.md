@@ -25,7 +25,7 @@
 
 | 去重案例总数 | CMS 同步记录 | 最后同步（UTC） | 最后同步（北京时间） | 完整索引 |
 | ---: | ---: | --- | --- | --- |
-| **673** | **544** | `2026-12-12 04:01:49` | `2026-12-12 12:01:49` | [浏览全部 673 个案例 →](docs/ALL_CASES.zh-CN.md) |
+| **674** | **545** | `2026-12-12 05:53:38` | `2026-12-12 13:53:38` | [浏览全部 674 个案例 →](docs/ALL_CASES.zh-CN.md) |
 
 ---
 
@@ -58,7 +58,7 @@
 
 ## 🏷️ 按分类浏览
 
-[全部 (673)](#all-cases) · [海报与文字排版 (248)](#category-posters-typography) · [角色与一致性 (142)](#category-characters-consistency) · [GIF 与动画 (93)](#category-gif-animation) · [品牌与商品 (74)](#category-brand-products) · [SVG 与设计素材 (63)](#category-svg-design-assets) · [信息图 (23)](#category-infographics) · [标注与局部编辑 (17)](#category-markup-edits) · [室内与建筑 (13)](#category-interiors-architecture)
+[全部 (674)](#all-cases) · [海报与文字排版 (248)](#category-posters-typography) · [角色与一致性 (142)](#category-characters-consistency) · [GIF 与动画 (94)](#category-gif-animation) · [品牌与商品 (74)](#category-brand-products) · [SVG 与设计素材 (63)](#category-svg-design-assets) · [信息图 (23)](#category-infographics) · [标注与局部编辑 (17)](#category-markup-edits) · [室内与建筑 (13)](#category-interiors-architecture)
 
 <a id="contents"></a>
 
@@ -154,14 +154,14 @@ curl https://api.openai.com/v1/images/generations \
 
 | **指标** | **数量** |
 | --- | --- |
-| 📝 提示词总数 | **671** |
+| 📝 提示词总数 | **672** |
 | ⭐ 精选 | **12** |
-| 🗂️ CMS 素材总数 | **544** |
-| 🔄 最后更新 | **2026年12月12日星期六 UTC 04:01:49** |
-| 📚 去重案例总数 | **673**（158 精选 + 515 CMS 新增；29 条与精选同源合并） |
-| 📂 完整分页目录 | [全部 673 个案例（分页直出，&lt;=96 KB）](docs/ALL_CASES.zh-CN.md) · [按分类目录](#all-cases) |
+| 🗂️ CMS 素材总数 | **545** |
+| 🔄 最后更新 | **2026年12月12日星期六 UTC 05:53:38** |
+| 📚 去重案例总数 | **674**（158 精选 + 516 CMS 新增；29 条与精选同源合并） |
+| 📂 完整分页目录 | [全部 674 个案例（分页直出，&lt;=96 KB）](docs/ALL_CASES.zh-CN.md) · [按分类目录](#all-cases) |
 
-<!-- cms-stats 544 2026-12-12T04:01:49Z -->
+<!-- cms-stats 545 2026-12-12T05:53:38Z -->
 
 <a id="featured"></a>
 
@@ -550,9 +550,9 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 | <a id="category-characters-consistency"></a>角色与一致性 | 26 | 116 | **142** | [查看分类 →](categories/characters-consistency.zh-CN.md) |
 | <a id="category-markup-edits"></a>标注与局部编辑 | 11 | 6 | **17** | [查看分类 →](categories/markup-edits.zh-CN.md) |
 | <a id="category-svg-design-assets"></a>SVG 与设计素材 | 4 | 59 | **63** | [查看分类 →](categories/svg-design-assets.zh-CN.md) |
-| <a id="category-gif-animation"></a>GIF 与动画 | 89 | 4 | **93** | [查看分类 →](categories/gif-animation.zh-CN.md) |
+| <a id="category-gif-animation"></a>GIF 与动画 | 89 | 5 | **94** | [查看分类 →](categories/gif-animation.zh-CN.md) |
 
-**[👉 浏览全部 673 个去重案例（完整分页目录）→](docs/ALL_CASES.zh-CN.md)**
+**[👉 浏览全部 674 个去重案例（完整分页目录）→](docs/ALL_CASES.zh-CN.md)**
 
 <a id="collection"></a>
 
@@ -562,49 +562,49 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 
 <a id="cms-latest"></a>
 
-## 🆕 最近收录 (544)
+## 🆕 最近收录 (545)
 
 由 GitHub Actions 从 Directus CMS 自动拉取至 `content/cms-materials.json`。图片均使用第一方 R2 外链加载不撑爆仓库，每条素材都在 `cases/cms-*/` 生成独立详情页。
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="cases/cms-fb98072f/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/718c0504-cf0f-4f1a-9e60-e19be4615f4b.jpg" alt="粉色冬装雪山九宫格人像" width="360" /></a><br /><strong><a href="cases/cms-fb98072f/README.zh-CN.md">粉色冬装雪山九宫格人像</a></strong><br /><sub>GIF 与动画 · 2026-12-12 · @Ziha_ai</sub><br /><sub>Create a highly realistic 3×3 photo collage featuring the same young woman from the reference image, maintaining consistent facial featur…</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-ea7e1035/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/4d979aac-dfaf-4019-a4f8-3370f9e73abe.jpg" alt="金色逆光下伸手的装甲人物" width="360" /></a><br /><strong><a href="cases/cms-ea7e1035/README.zh-CN.md">金色逆光下伸手的装甲人物</a></strong><br /><sub>角色与一致性 · 2026-12-12 · @ZondarkAI</sub><br /><sub>1980s epic cinema still shot on 35mm Kodak film, extreme low-angle upward shot of Elon Musk gazing down with serene godlike intensity, re…</sub></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="cases/cms-699ba53e/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/6f4f40a8-d8ce-41e7-86f1-e89ff4a7bf5e.jpg" alt="液态铬装甲的暗色电影肖像" width="360" /></a><br /><strong><a href="cases/cms-699ba53e/README.zh-CN.md">液态铬装甲的暗色电影肖像</a></strong><br /><sub>品牌与商品 · 2026-12-12 · @ZondarkAI</sub><br /><sub>1980s heavy-metal dark fantasy film still, tight moody portrait of Elon Musk with wind-tousled hair, half-shadowed stoic face turned slig…</sub></td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="cases/cms-00f44e20/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/a73c0a30-f9f9-43f5-954e-5fff5afea3bc.jpg" alt="暗光中的黑曜石装甲肖像" width="360" /></a><br /><strong><a href="cases/cms-00f44e20/README.zh-CN.md">暗光中的黑曜石装甲肖像</a></strong><br /><sub>品牌与商品 · 2026-12-12 · @ZondarkAI</sub><br /><sub>1989 dark fantasy cinema still on 35mm Kodak film, Elon Musk helmet off, head bowed slightly downward, face half-submerged in deep dramat…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-0161c77e/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/b30281b3-751e-4319-b83b-0cd7859c3298.jpg" alt="欧式图书室里的烛光晚宴" width="360" /></a><br /><strong><a href="cases/cms-0161c77e/README.zh-CN.md">欧式图书室里的烛光晚宴</a></strong><br /><sub>SVG 与设计素材 · 2026-12-12 · @ZondarkAI</sub><br /><sub>An iconic, ultra-photorealistic 21:9 wide-angle candid 35mm film photograph in the style of an Annie Leibovitz Vanity Fair foldout, captu…</sub></td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="cases/cms-0161c77e/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/b30281b3-751e-4319-b83b-0cd7859c3298.jpg" alt="欧式图书室里的烛光晚宴" width="360" /></a><br /><strong><a href="cases/cms-0161c77e/README.zh-CN.md">欧式图书室里的烛光晚宴</a></strong><br /><sub>SVG 与设计素材 · 2026-12-12 · @ZondarkAI</sub><br /><sub>An iconic, ultra-photorealistic 21:9 wide-angle candid 35mm film photograph in the style of an Annie Leibovitz Vanity Fair foldout, captu…</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-26709931/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/2add3141-1c2f-4fd7-a0c4-7d3731804850.jpg" alt="夕阳下的火山黑沙滩巨浪" width="360" /></a><br /><strong><a href="cases/cms-26709931/README.zh-CN.md">夕阳下的火山黑沙滩巨浪</a></strong><br /><sub>角色与一致性 · 2026-12-12 · @ZondarkAI</sub><br /><sub>An astonishing, razor-sharp 16:9 high-speed seascape photograph freezing a colossal, towering 15-meter curling ocean wave at the exact mo…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-87434722/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/3ff4d95d-017b-4f81-96c3-8cdd69e22559.jpg" alt="冰岛冰川潟湖上空的黑洞" width="360" /></a><br /><strong><a href="cases/cms-87434722/README.zh-CN.md">冰岛冰川潟湖上空的黑洞</a></strong><br /><sub>角色与一致性 · 2026-12-12 · @ZondarkAI</sub><br /><sub>An awe-inspiring, ultra-sharp 16:9 landscape photograph taken at twilight from the edge of a mirror-calm glacial lagoon in Iceland. Tower…</sub></td>
 </tr>
 </table>
 
 | # | 收录日期 | 案例 | 分类 | 作者 | 原始来源 |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-12 | [金色逆光下伸手的装甲人物](cases/cms-ea7e1035/README.zh-CN.md) | 角色与一致性 | [@ZondarkAI](https://x.com/ZondarkAI) | [原帖](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/4d979aac-dfaf-4019-a4f8-3370f9e73abe.jpg) |
-| 2 | 2026-12-12 | [液态铬装甲的暗色电影肖像](cases/cms-699ba53e/README.zh-CN.md) | 品牌与商品 | [@ZondarkAI](https://x.com/ZondarkAI) | [原帖](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/6f4f40a8-d8ce-41e7-86f1-e89ff4a7bf5e.jpg) |
-| 3 | 2026-12-12 | [暗光中的黑曜石装甲肖像](cases/cms-00f44e20/README.zh-CN.md) | 品牌与商品 | [@ZondarkAI](https://x.com/ZondarkAI) | [原帖](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/a73c0a30-f9f9-43f5-954e-5fff5afea3bc.jpg) |
-| 4 | 2026-12-12 | [欧式图书室里的烛光晚宴](cases/cms-0161c77e/README.zh-CN.md) | SVG 与设计素材 | [@ZondarkAI](https://x.com/ZondarkAI) | [原帖](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/b30281b3-751e-4319-b83b-0cd7859c3298.jpg) |
-| 5 | 2026-12-12 | [夕阳下的火山黑沙滩巨浪](cases/cms-26709931/README.zh-CN.md) | 角色与一致性 | [@ZondarkAI](https://x.com/ZondarkAI) | [原帖](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/2add3141-1c2f-4fd7-a0c4-7d3731804850.jpg) |
-| 6 | 2026-12-12 | [冰岛冰川潟湖上空的黑洞](cases/cms-87434722/README.zh-CN.md) | 角色与一致性 | [@ZondarkAI](https://x.com/ZondarkAI) | [原帖](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/3ff4d95d-017b-4f81-96c3-8cdd69e22559.jpg) |
-| 7 | 2026-12-11 | [红白剑士与朱红鸟居海报](cases/cms-5f95631a/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2131384346611466362) · [R2](https://awesome.raphael.app/materials/c80e9e38-fa29-49ea-8256-11a33702b804.jpg) |
-| 8 | 2026-12-11 | [银发黑衣角色与紫色控制台](cases/cms-be2ffa9e/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2131384346611466362) · [R2](https://awesome.raphael.app/materials/2d5642bc-eaf0-40eb-a077-ea0deef1ca7f.jpg) |
-| 9 | 2026-12-11 | [蓝发法师与月相海报](cases/cms-1abfcdb5/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2131384346611466362) · [R2](https://awesome.raphael.app/materials/0bd9fa16-d318-4f69-b97b-98a27d6f7237.jpg) |
-| 10 | 2026-12-11 | [红发长枪战士海报](cases/cms-d300c23a/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2131384346611466362) · [R2](https://awesome.raphael.app/materials/207dd6aa-10cd-405f-9cfa-d64ef0a16388.jpg) |
-| 11 | 2026-12-11 | [冰晶法杖与雪花海报](cases/cms-17b0bbb7/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2131384346611466362) · [R2](https://awesome.raphael.app/materials/1cd08f06-5677-4896-b895-f18a3813189c.jpg) |
-| 12 | 2026-12-11 | [绿发弓手与叶纹海报](cases/cms-66b33ea9/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2131384346611466362) · [R2](https://awesome.raphael.app/materials/53f12977-b8e3-4753-a185-e2d978fc3bd0.jpg) |
-| 13 | 2026-12-11 | [银发精灵与红宝石法杖](cases/cms-aeb8b470/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2131423244553183599) · [R2](https://awesome.raphael.app/materials/7e929228-5fb4-4502-9451-94e9511d68b0.jpg) |
-| 14 | 2026-12-11 | [紫发女枪手的单线插画](cases/cms-3144e14e/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2131423244553183599) · [R2](https://awesome.raphael.app/materials/b172a910-c26e-4286-8f53-be6ec29c5dd5.jpg) |
-| 15 | 2026-12-11 | [四格赛璐珞角色插画](cases/cms-9b5f3250/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2131423244553183599) · [R2](https://awesome.raphael.app/materials/35397e66-8fff-43a5-b6bc-7f7e48daf308.jpg) |
-| 16 | 2026-12-11 | [蒙眼银发剑士的单线插画](cases/cms-91ee1909/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2131423244553183599) · [R2](https://awesome.raphael.app/materials/1179562a-116c-4857-93a5-26a7340eb570.jpg) |
-| 17 | 2026-12-11 | [戴透明护目镜的土豆吉祥物（双模型对比）](cases/cms-692d5aa1/README.zh-CN.md) | 角色与一致性 | [@argofowl](https://x.com/argofowl) | [原帖](https://x.com/argofowl/status/2130490563577434391) · [R2](https://awesome.raphael.app/materials/2e97b7a8-0143-478b-bd73-c406f92866d5.jpg) |
-| 18 | 2026-12-11 | [镜面房间里的破碎蓝椅（双模型对比）](cases/cms-9e95808c/README.zh-CN.md) | 品牌与商品 | [@argofowl](https://x.com/argofowl) | [原帖](https://x.com/argofowl/status/2130490559324442892) · [R2](https://awesome.raphael.app/materials/f5d2f991-59e1-430e-b202-47b51c57acce.jpg) |
-| 19 | 2026-12-11 | [凌晨闪光灯下的眼镜土豆（双模型对比）](cases/cms-7c1a970c/README.zh-CN.md) | 角色与一致性 | [@argofowl](https://x.com/argofowl) | [原帖](https://x.com/argofowl/status/2130490555352432713) · [R2](https://awesome.raphael.app/materials/5a11b569-a26e-478b-881e-edf1e944cc2f.jpg) |
-| 20 | 2026-12-11 | [橡木桌上的黄铜镜与土豆（双模型对比）](cases/cms-f35117ba/README.zh-CN.md) | 角色与一致性 | [@argofowl](https://x.com/argofowl) | [原帖](https://x.com/argofowl/status/2130490547102212158) · [R2](https://awesome.raphael.app/materials/53eda949-51d4-40d2-856d-ff13f705d979.jpg) |
+| 1 | 2026-12-12 | [粉色冬装雪山九宫格人像](cases/cms-fb98072f/README.zh-CN.md) | GIF 与动画 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2121227240994427316) · [R2](https://awesome.raphael.app/materials/718c0504-cf0f-4f1a-9e60-e19be4615f4b.jpg) |
+| 2 | 2026-12-12 | [金色逆光下伸手的装甲人物](cases/cms-ea7e1035/README.zh-CN.md) | 角色与一致性 | [@ZondarkAI](https://x.com/ZondarkAI) | [原帖](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/4d979aac-dfaf-4019-a4f8-3370f9e73abe.jpg) |
+| 3 | 2026-12-12 | [液态铬装甲的暗色电影肖像](cases/cms-699ba53e/README.zh-CN.md) | 品牌与商品 | [@ZondarkAI](https://x.com/ZondarkAI) | [原帖](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/6f4f40a8-d8ce-41e7-86f1-e89ff4a7bf5e.jpg) |
+| 4 | 2026-12-12 | [暗光中的黑曜石装甲肖像](cases/cms-00f44e20/README.zh-CN.md) | 品牌与商品 | [@ZondarkAI](https://x.com/ZondarkAI) | [原帖](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/a73c0a30-f9f9-43f5-954e-5fff5afea3bc.jpg) |
+| 5 | 2026-12-12 | [欧式图书室里的烛光晚宴](cases/cms-0161c77e/README.zh-CN.md) | SVG 与设计素材 | [@ZondarkAI](https://x.com/ZondarkAI) | [原帖](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/b30281b3-751e-4319-b83b-0cd7859c3298.jpg) |
+| 6 | 2026-12-12 | [夕阳下的火山黑沙滩巨浪](cases/cms-26709931/README.zh-CN.md) | 角色与一致性 | [@ZondarkAI](https://x.com/ZondarkAI) | [原帖](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/2add3141-1c2f-4fd7-a0c4-7d3731804850.jpg) |
+| 7 | 2026-12-12 | [冰岛冰川潟湖上空的黑洞](cases/cms-87434722/README.zh-CN.md) | 角色与一致性 | [@ZondarkAI](https://x.com/ZondarkAI) | [原帖](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/3ff4d95d-017b-4f81-96c3-8cdd69e22559.jpg) |
+| 8 | 2026-12-11 | [红白剑士与朱红鸟居海报](cases/cms-5f95631a/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2131384346611466362) · [R2](https://awesome.raphael.app/materials/c80e9e38-fa29-49ea-8256-11a33702b804.jpg) |
+| 9 | 2026-12-11 | [银发黑衣角色与紫色控制台](cases/cms-be2ffa9e/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2131384346611466362) · [R2](https://awesome.raphael.app/materials/2d5642bc-eaf0-40eb-a077-ea0deef1ca7f.jpg) |
+| 10 | 2026-12-11 | [蓝发法师与月相海报](cases/cms-1abfcdb5/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2131384346611466362) · [R2](https://awesome.raphael.app/materials/0bd9fa16-d318-4f69-b97b-98a27d6f7237.jpg) |
+| 11 | 2026-12-11 | [红发长枪战士海报](cases/cms-d300c23a/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2131384346611466362) · [R2](https://awesome.raphael.app/materials/207dd6aa-10cd-405f-9cfa-d64ef0a16388.jpg) |
+| 12 | 2026-12-11 | [冰晶法杖与雪花海报](cases/cms-17b0bbb7/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2131384346611466362) · [R2](https://awesome.raphael.app/materials/1cd08f06-5677-4896-b895-f18a3813189c.jpg) |
+| 13 | 2026-12-11 | [绿发弓手与叶纹海报](cases/cms-66b33ea9/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2131384346611466362) · [R2](https://awesome.raphael.app/materials/53f12977-b8e3-4753-a185-e2d978fc3bd0.jpg) |
+| 14 | 2026-12-11 | [银发精灵与红宝石法杖](cases/cms-aeb8b470/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2131423244553183599) · [R2](https://awesome.raphael.app/materials/7e929228-5fb4-4502-9451-94e9511d68b0.jpg) |
+| 15 | 2026-12-11 | [紫发女枪手的单线插画](cases/cms-3144e14e/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2131423244553183599) · [R2](https://awesome.raphael.app/materials/b172a910-c26e-4286-8f53-be6ec29c5dd5.jpg) |
+| 16 | 2026-12-11 | [四格赛璐珞角色插画](cases/cms-9b5f3250/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2131423244553183599) · [R2](https://awesome.raphael.app/materials/35397e66-8fff-43a5-b6bc-7f7e48daf308.jpg) |
+| 17 | 2026-12-11 | [蒙眼银发剑士的单线插画](cases/cms-91ee1909/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2131423244553183599) · [R2](https://awesome.raphael.app/materials/1179562a-116c-4857-93a5-26a7340eb570.jpg) |
+| 18 | 2026-12-11 | [戴透明护目镜的土豆吉祥物（双模型对比）](cases/cms-692d5aa1/README.zh-CN.md) | 角色与一致性 | [@argofowl](https://x.com/argofowl) | [原帖](https://x.com/argofowl/status/2130490563577434391) · [R2](https://awesome.raphael.app/materials/2e97b7a8-0143-478b-bd73-c406f92866d5.jpg) |
+| 19 | 2026-12-11 | [镜面房间里的破碎蓝椅（双模型对比）](cases/cms-9e95808c/README.zh-CN.md) | 品牌与商品 | [@argofowl](https://x.com/argofowl) | [原帖](https://x.com/argofowl/status/2130490559324442892) · [R2](https://awesome.raphael.app/materials/f5d2f991-59e1-430e-b202-47b51c57acce.jpg) |
+| 20 | 2026-12-11 | [凌晨闪光灯下的眼镜土豆（双模型对比）](cases/cms-7c1a970c/README.zh-CN.md) | 角色与一致性 | [@argofowl](https://x.com/argofowl) | [原帖](https://x.com/argofowl/status/2130490555352432713) · [R2](https://awesome.raphael.app/materials/5a11b569-a26e-478b-881e-edf1e944cc2f.jpg) |
 
-上方展示最新 20 / 544 条 CMS 同步素材；完整记录请查看[分页总索引](docs/ALL_CASES.zh-CN.md)或 [`content/cms-materials.json`](content/cms-materials.json)。
+上方展示最新 20 / 545 条 CMS 同步素材；完整记录请查看[分页总索引](docs/ALL_CASES.zh-CN.md)或 [`content/cms-materials.json`](content/cms-materials.json)。
 
 <a id="using"></a>
 

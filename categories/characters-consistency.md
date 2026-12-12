@@ -4,7 +4,7 @@
 
 [← Back to README](../README.md) · [All cases](../docs/ALL_CASES.md) · [简体中文](characters-consistency.zh-CN.md)
 
-Total: **142** (26 curated + 116 new CMS) · Last sync: `2026-12-12 04:01:49 UTC` / `2026-12-12 12:01:49 UTC+8`
+Total: **142** (26 curated + 116 new CMS) · Last sync: `2026-12-12 05:53:38 UTC` / `2026-12-12 13:53:38 UTC+8`
 
 Page 1 of 2 · [Next →](characters-consistency-page-2.md)
 

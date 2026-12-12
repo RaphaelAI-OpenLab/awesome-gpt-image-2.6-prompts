@@ -2,9 +2,32 @@
   "collection": "materials",
   "cms_base_url": "https://raphael-cms.colorepistle.com",
   "media_base_url": "https://awesome.raphael.app/materials/",
-  "synced_at": "2026-12-12T04:01:49Z",
-  "total_cms_records": 544,
+  "synced_at": "2026-12-12T05:53:38Z",
+  "total_cms_records": 545,
   "items": [
+    {
+      "id": "cms-fb98072f",
+      "cms_id": "fb98072f-cdc9-400a-99c3-45fe31513d3c",
+      "title": "粉色冬装雪山九宫格人像",
+      "prompt": "Create a highly realistic 3×3 photo collage featuring the same young woman from the reference image, maintaining consistent facial features, hairstyle, natural skin texture, outfit, and overall appearance across all nine frames.\n\nOutfit: A cute pastel pink winter outfit featuring a knitted pink beanie, fluffy white earmuffs, pink knitted gloves, a soft pink sweater with brown Nordic patterns, and a cozy winter scarf.\n\nLocation: A beautiful snowy mountain landscape with snow-covered mountains, pine trees, a clear vibrant blue sky, and soft white clouds in the background.\n\nComposition: A perfectly aligned 3×3 grid collage containing nine separate portrait photographs. Each frame should feature a different natural pose and facial expression.\n\nNine Different Poses:\n\n1. Sitting in the snow, raising one gloved hand high and smiling at the camera.\n2. Winking playfully while making a peace sign near her face.\n3. Holding both gloved hands close to her cheeks with a cute smile.\n4. Looking back over her shoulder with a gentle smile.\n5. Stretching both arms outward while enjoying the snowy scenery.\n6. Making a heart shape with her gloved hands in front of her chest.\n7. Sitting on the snow and looking up toward the sky with a happy expression.\n8. Bringing one gloved hand close to the camera for a playful perspective shot.\n9. Making a cute finger heart gesture while winking at the camera.\n\nPhotography Style: Ultra-photorealistic winter travel photography, natural candid expressions, beautiful soft daylight, realistic snow textures, detailed knitted fabric, natural hair movement, subtle camera depth of field, flattering natural lighting, crisp facial details, and vibrant winter colors.\n\nImportant: All nine frames must show exactly the same girl with consistent facial identity, clothing, accessories, and hairstyle. Every frame must have a unique pose and composition. Clean, symmetrical 3×3 collage layout, equal-sized panels, no borders, no text, no watermarks.\n\nAspect Ratio: 3:4 portrait collage, high resolution, professional photography quality.",
+      "category": "gif-animation",
+      "tags": [
+        "GPT Image 2.6",
+        "人像",
+        "拼贴"
+      ],
+      "image_url": "https://awesome.raphael.app/materials/718c0504-cf0f-4f1a-9e60-e19be4615f4b.jpg",
+      "r2_object_key": "materials/718c0504-cf0f-4f1a-9e60-e19be4615f4b.jpg",
+      "author": "@Ziha_ai",
+      "author_url": "https://x.com/Ziha_ai",
+      "source_url": "https://x.com/Ziha_ai/status/2121227240994427316",
+      "source_published_at": "2026-11-13",
+      "added_at": "2026-12-12",
+      "date_created": "2026-12-12T04:11:04.183Z",
+      "status": "ready",
+      "notes": "GPT Image 2.6 为作者在 X 原帖中的自述，未经独立核实。X 原图：https://pbs.twimg.com/media/HXAc69SbEAE8Dq5?format=jpg&name=orig",
+      "matched_curated_case_id": null
+    },
     {
       "id": "cms-ea7e1035",
       "cms_id": "ea7e1035-b418-46e1-bb63-d006e556b617",
