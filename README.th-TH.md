@@ -58,7 +58,7 @@
 
 ## 🏷️ ดูตามหมวดหมู่
 
-[ทั้งหมด (679)](README.md#all-cases) · [โปสเตอร์และการจัดวางตัวอักษร (248)](README.md#category-posters-typography) · [ตัวละครและความสม่ำเสมอ (142)](README.md#category-characters-consistency) · [GIF และแอนิเมชัน (94)](README.md#category-gif-animation) · [ภาพสำหรับแบรนด์และผลิตภัณฑ์ (79)](README.md#category-brand-products) · [SVG และทรัพยากรงานออกแบบ (63)](README.md#category-svg-design-assets) · [อินโฟกราฟิก (23)](README.md#category-infographics) · [การทำเครื่องหมายและการแก้ไขเฉพาะจุด (17)](README.md#category-markup-edits) · [การตกแต่งภายในและสถาปัตยกรรม (13)](README.md#category-interiors-architecture)
+[ทั้งหมด (681)](README.md#all-cases) · [โปสเตอร์และการจัดวางตัวอักษร (249)](README.md#category-posters-typography) · [ตัวละครและความสม่ำเสมอ (142)](README.md#category-characters-consistency) · [GIF และแอนิเมชัน (94)](README.md#category-gif-animation) · [ภาพสำหรับแบรนด์และผลิตภัณฑ์ (80)](README.md#category-brand-products) · [SVG และทรัพยากรงานออกแบบ (63)](README.md#category-svg-design-assets) · [อินโฟกราฟิก (23)](README.md#category-infographics) · [การทำเครื่องหมายและการแก้ไขเฉพาะจุด (17)](README.md#category-markup-edits) · [การตกแต่งภายในและสถาปัตยกรรม (13)](README.md#category-interiors-architecture)
 
 <a id="contents"></a>
 
@@ -154,12 +154,12 @@ curl https://api.openai.com/v1/images/generations \
 
 | **ตัวชี้วัด** | **จำนวน** |
 | --- | --- |
-| 📝 พรอมป์ต์ทั้งหมด | **677** |
+| 📝 พรอมป์ต์ทั้งหมด | **679** |
 | ⭐ คัดสรร | **12** |
-| 🗂️ จำนวนสื่อใน CMS | **550** |
-| 🔄 อัปเดตล่าสุด | **2026-12-12 UTC 12:01:41** |
+| 🗂️ จำนวนสื่อใน CMS | **552** |
+| 🔄 อัปเดตล่าสุด | **2026-12-12 UTC 16:01:40** |
 
-<!-- cms-stats 550 2026-12-12T12:01:41Z -->
+<!-- cms-stats 552 2026-12-12T16:01:40Z -->
 
 <a id="featured"></a>
 
@@ -537,28 +537,28 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 
 ## 📋 กรณีตัวอย่างทั้งหมด
 
-ฉบับภาษานี้ประกอบด้วยภาพรวมที่แปลแล้ว คู่มือเริ่มต้นเร็ว API สถิติล่าสุด และเคสเด่นทั้งหมด เพื่อไม่ให้มีพรอมต์ภาษาอังกฤษซ้ำซ้อนกัน 14 ไฟล์ กรุณาเลือกดูดัชนีครบ 679 เคสตามหมวดหมู่ด้านล่างหรือเปิดแกลเลอรีบนเว็บ
+ฉบับภาษานี้ประกอบด้วยภาพรวมที่แปลแล้ว คู่มือเริ่มต้นเร็ว API สถิติล่าสุด และเคสเด่นทั้งหมด เพื่อไม่ให้มีพรอมต์ภาษาอังกฤษซ้ำซ้อนกัน 14 ไฟล์ กรุณาเลือกดูดัชนีครบ 681 เคสตามหมวดหมู่ด้านล่างหรือเปิดแกลเลอรีบนเว็บ
 
 | หมวดหมู่ | จำนวนเคส | ดูตัวอย่าง |
 | --- | ---: | --- |
-| โปสเตอร์และการจัดวางตัวอักษร | **248** | [อ่านเป็นภาษาอังกฤษ](README.md#category-posters-typography) |
+| โปสเตอร์และการจัดวางตัวอักษร | **249** | [อ่านเป็นภาษาอังกฤษ](README.md#category-posters-typography) |
 | ตัวละครและความสม่ำเสมอ | **142** | [อ่านเป็นภาษาอังกฤษ](README.md#category-characters-consistency) |
 | GIF และแอนิเมชัน | **94** | [อ่านเป็นภาษาอังกฤษ](README.md#category-gif-animation) |
-| ภาพสำหรับแบรนด์และผลิตภัณฑ์ | **79** | [อ่านเป็นภาษาอังกฤษ](README.md#category-brand-products) |
+| ภาพสำหรับแบรนด์และผลิตภัณฑ์ | **80** | [อ่านเป็นภาษาอังกฤษ](README.md#category-brand-products) |
 | SVG และทรัพยากรงานออกแบบ | **63** | [อ่านเป็นภาษาอังกฤษ](README.md#category-svg-design-assets) |
 | อินโฟกราฟิก | **23** | [อ่านเป็นภาษาอังกฤษ](README.md#category-infographics) |
 | การทำเครื่องหมายและการแก้ไขเฉพาะจุด | **17** | [อ่านเป็นภาษาอังกฤษ](README.md#category-markup-edits) |
 | การตกแต่งภายในและสถาปัตยกรรม | **13** | [อ่านเป็นภาษาอังกฤษ](README.md#category-interiors-architecture) |
 
-**[👉 ดูคอลเลกชันฉบับเต็มภาษาอังกฤษ (ครบทั้ง 679 เคส) →](README.md#all-cases)**
+**[👉 ดูคอลเลกชันฉบับเต็มภาษาอังกฤษ (ครบทั้ง 681 เคส) →](README.md#all-cases)**
 
 [เปิดเว็บแกลเลอรี Raphael ภาษาไทย ↗](https://raphael.app/th/gpt-image-2-6-prompts?utm_source=github&utm_medium=repository&utm_campaign=gpt_image_2_6_launch&utm_content=localized_all_cases&utm_term=th-TH)
 
 <a id="cms-latest"></a>
 
-## 🆕 เพิ่มล่าสุด (550)
+## 🆕 เพิ่มล่าสุด (552)
 
-[เพิ่มล่าสุด (550) →](README.md#cms-latest)
+[เพิ่มล่าสุด (552) →](README.md#cms-latest)
 
 <a id="using"></a>
 
