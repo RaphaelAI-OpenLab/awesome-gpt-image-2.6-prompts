@@ -25,7 +25,7 @@
 
 | Unique cases | CMS synced rows | Last sync (UTC) | Last sync (UTC+8) | Full archive |
 | ---: | ---: | --- | --- | --- |
-| **674** | **545** | `2026-12-12 05:53:38` | `2026-12-12 13:53:38` | [Browse all 674 cases →](docs/ALL_CASES.md) |
+| **679** | **550** | `2026-12-12 12:01:41` | `2026-12-12 20:01:41` | [Browse all 679 cases →](docs/ALL_CASES.md) |
 
 ---
 
@@ -58,7 +58,7 @@ Free generation uses the basic mode. Other models have their own credit and plan
 
 ## 🏷️ Browse by category
 
-[All (674)](#all-cases) · [Posters & typography (248)](#category-posters-typography) · [Characters & consistency (142)](#category-characters-consistency) · [GIF & animation (94)](#category-gif-animation) · [Brand & product visuals (74)](#category-brand-products) · [SVG & design assets (63)](#category-svg-design-assets) · [Infographics (23)](#category-infographics) · [Markup & targeted edits (17)](#category-markup-edits) · [Interiors & architecture (13)](#category-interiors-architecture)
+[All (679)](#all-cases) · [Posters & typography (248)](#category-posters-typography) · [Characters & consistency (142)](#category-characters-consistency) · [GIF & animation (94)](#category-gif-animation) · [Brand & product visuals (79)](#category-brand-products) · [SVG & design assets (63)](#category-svg-design-assets) · [Infographics (23)](#category-infographics) · [Markup & targeted edits (17)](#category-markup-edits) · [Interiors & architecture (13)](#category-interiors-architecture)
 
 <a id="contents"></a>
 
@@ -154,14 +154,14 @@ curl https://api.openai.com/v1/images/generations \
 
 | **Metric** | **Count** |
 | --- | --- |
-| 📝 Total prompts | **672** |
+| 📝 Total prompts | **677** |
 | ⭐ Featured | **12** |
-| 🗂️ CMS materials | **545** |
-| 🔄 Last updated | **2026-12-12 UTC 05:53:38** |
-| 📚 Total unique cases | **674** (158 curated + 516 new CMS; 29 matched curated) |
-| 📂 Complete archive | [All 674 cases (paginated, &lt;=96 KB)](docs/ALL_CASES.md) · [By category](#all-cases) |
+| 🗂️ CMS materials | **550** |
+| 🔄 Last updated | **2026-12-12 UTC 12:01:41** |
+| 📚 Total unique cases | **679** (158 curated + 521 new CMS; 29 matched curated) |
+| 📂 Complete archive | [All 679 cases (paginated, &lt;=96 KB)](docs/ALL_CASES.md) · [By category](#all-cases) |
 
-<!-- cms-stats 545 2026-12-12T05:53:38Z -->
+<!-- cms-stats 550 2026-12-12T12:01:41Z -->
 
 <a id="featured"></a>
 
@@ -543,7 +543,7 @@ To keep GitHub server-side rendering (SSR) fast and prevent GitHub’s 512 KiB R
 
 | Category | Curated | New CMS | Total | Catalog |
 | --- | ---: | ---: | ---: | --- |
-| <a id="category-brand-products"></a>Brand & product visuals | 8 | 66 | **74** | [Open catalog →](categories/brand-products.md) |
+| <a id="category-brand-products"></a>Brand & product visuals | 8 | 71 | **79** | [Open catalog →](categories/brand-products.md) |
 | <a id="category-posters-typography"></a>Posters & typography | 9 | 239 | **248** | [Open catalog →](categories/posters-typography.md) |
 | <a id="category-infographics"></a>Infographics | 8 | 15 | **23** | [Open catalog →](categories/infographics.md) |
 | <a id="category-interiors-architecture"></a>Interiors & architecture | 3 | 10 | **13** | [Open catalog →](categories/interiors-architecture.md) |
@@ -552,7 +552,7 @@ To keep GitHub server-side rendering (SSR) fast and prevent GitHub’s 512 KiB R
 | <a id="category-svg-design-assets"></a>SVG & design assets | 4 | 59 | **63** | [Open catalog →](categories/svg-design-assets.md) |
 | <a id="category-gif-animation"></a>GIF & animation | 89 | 5 | **94** | [Open catalog →](categories/gif-animation.md) |
 
-**[👉 Browse all 674 unique cases (paginated archive) →](docs/ALL_CASES.md)**
+**[👉 Browse all 679 unique cases (paginated archive) →](docs/ALL_CASES.md)**
 
 <a id="collection"></a>
 
@@ -562,49 +562,49 @@ All **15** curated copy-paste prompt recipes are indexed in [docs/FULL_PROMPTS.m
 
 <a id="cms-latest"></a>
 
-## 🆕 Recently added (545)
+## 🆕 Recently added (550)
 
 Automatically synced from Directus CMS (`content/cms-materials.json`). Images load directly from first-party R2 links without bloating Git; every entry has a standalone detail page under `cases/cms-*/`.
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="cases/cms-3b2db08d/README.md"><img src="https://awesome.raphael.app/materials/8a14617b-8c09-422b-ad7b-787364ddd7b6.jpg" alt="硬闪光下的午夜假面人像" width="360" /></a><br /><strong><a href="cases/cms-3b2db08d/README.md">硬闪光下的午夜假面人像</a></strong><br /><sub>Brand &amp; product visuals · 2026-12-12 · @iamdomprompt</sub><br /><sub>Theme: Midnight Masquerade Editorial. Mysterious high-fashion allure and evening elegance.  Composition · Camera: Vertical 4:5 medium-for…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-fa66f26e/README.md"><img src="https://awesome.raphael.app/materials/9517cff5-6ab3-4c6d-b24b-4b74b2a27c4c.jpg" alt="向日葵珐琅徽章" width="360" /></a><br /><strong><a href="cases/cms-fa66f26e/README.md">向日葵珐琅徽章</a></strong><br /><sub>Brand &amp; product visuals · 2026-12-12 · @Ziha_ai</sub><br /><sub>create a vertical, split-view image (top and bottom) with dimensions of 1086 × 1448 pixels (a 3:4 aspect ratio), based on the photo I hav…</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="cases/cms-c945cf69/README.md"><img src="https://awesome.raphael.app/materials/b8dc66fe-152d-4691-ac0b-9b2927ceba08.jpg" alt="夕阳下的蓝蜻蜓珐琅徽章" width="360" /></a><br /><strong><a href="cases/cms-c945cf69/README.md">夕阳下的蓝蜻蜓珐琅徽章</a></strong><br /><sub>Brand &amp; product visuals · 2026-12-12 · @Ziha_ai</sub><br /><sub>create a vertical, split-view image (top and bottom) with dimensions of 1086 × 1448 pixels (a 3:4 aspect ratio), based on the photo I hav…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-300ae240/README.md"><img src="https://awesome.raphael.app/materials/6cbb2ff9-8532-4650-9a25-d0047dd2173d.jpg" alt="青蛙帽和彩虹毛衣珐琅徽章" width="360" /></a><br /><strong><a href="cases/cms-300ae240/README.md">青蛙帽和彩虹毛衣珐琅徽章</a></strong><br /><sub>Brand &amp; product visuals · 2026-12-12 · @Ziha_ai</sub><br /><sub>create a vertical, split-view image (top and bottom) with dimensions of 1086 × 1448 pixels (a 3:4 aspect ratio), based on the photo I hav…</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="cases/cms-49d0c211/README.md"><img src="https://awesome.raphael.app/materials/2f6c8f9c-b945-415d-93cd-1b02df33f730.jpg" alt="雪中猫咪与山雀珐琅徽章" width="360" /></a><br /><strong><a href="cases/cms-49d0c211/README.md">雪中猫咪与山雀珐琅徽章</a></strong><br /><sub>Brand &amp; product visuals · 2026-12-12 · @Ziha_ai</sub><br /><sub>create a vertical, split-view image (top and bottom) with dimensions of 1086 × 1448 pixels (a 3:4 aspect ratio), based on the photo I hav…</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-fb98072f/README.md"><img src="https://awesome.raphael.app/materials/718c0504-cf0f-4f1a-9e60-e19be4615f4b.jpg" alt="粉色冬装雪山九宫格人像" width="360" /></a><br /><strong><a href="cases/cms-fb98072f/README.md">粉色冬装雪山九宫格人像</a></strong><br /><sub>GIF &amp; animation · 2026-12-12 · @Ziha_ai</sub><br /><sub>Create a highly realistic 3×3 photo collage featuring the same young woman from the reference image, maintaining consistent facial featur…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-ea7e1035/README.md"><img src="https://awesome.raphael.app/materials/4d979aac-dfaf-4019-a4f8-3370f9e73abe.jpg" alt="金色逆光下伸手的装甲人物" width="360" /></a><br /><strong><a href="cases/cms-ea7e1035/README.md">金色逆光下伸手的装甲人物</a></strong><br /><sub>Characters &amp; consistency · 2026-12-12 · @ZondarkAI</sub><br /><sub>1980s epic cinema still shot on 35mm Kodak film, extreme low-angle upward shot of Elon Musk gazing down with serene godlike intensity, re…</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="cases/cms-699ba53e/README.md"><img src="https://awesome.raphael.app/materials/6f4f40a8-d8ce-41e7-86f1-e89ff4a7bf5e.jpg" alt="液态铬装甲的暗色电影肖像" width="360" /></a><br /><strong><a href="cases/cms-699ba53e/README.md">液态铬装甲的暗色电影肖像</a></strong><br /><sub>Brand &amp; product visuals · 2026-12-12 · @ZondarkAI</sub><br /><sub>1980s heavy-metal dark fantasy film still, tight moody portrait of Elon Musk with wind-tousled hair, half-shadowed stoic face turned slig…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-00f44e20/README.md"><img src="https://awesome.raphael.app/materials/a73c0a30-f9f9-43f5-954e-5fff5afea3bc.jpg" alt="暗光中的黑曜石装甲肖像" width="360" /></a><br /><strong><a href="cases/cms-00f44e20/README.md">暗光中的黑曜石装甲肖像</a></strong><br /><sub>Brand &amp; product visuals · 2026-12-12 · @ZondarkAI</sub><br /><sub>1989 dark fantasy cinema still on 35mm Kodak film, Elon Musk helmet off, head bowed slightly downward, face half-submerged in deep dramat…</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="cases/cms-0161c77e/README.md"><img src="https://awesome.raphael.app/materials/b30281b3-751e-4319-b83b-0cd7859c3298.jpg" alt="欧式图书室里的烛光晚宴" width="360" /></a><br /><strong><a href="cases/cms-0161c77e/README.md">欧式图书室里的烛光晚宴</a></strong><br /><sub>SVG &amp; design assets · 2026-12-12 · @ZondarkAI</sub><br /><sub>An iconic, ultra-photorealistic 21:9 wide-angle candid 35mm film photograph in the style of an Annie Leibovitz Vanity Fair foldout, captu…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-26709931/README.md"><img src="https://awesome.raphael.app/materials/2add3141-1c2f-4fd7-a0c4-7d3731804850.jpg" alt="夕阳下的火山黑沙滩巨浪" width="360" /></a><br /><strong><a href="cases/cms-26709931/README.md">夕阳下的火山黑沙滩巨浪</a></strong><br /><sub>Characters &amp; consistency · 2026-12-12 · @ZondarkAI</sub><br /><sub>An astonishing, razor-sharp 16:9 high-speed seascape photograph freezing a colossal, towering 15-meter curling ocean wave at the exact mo…</sub></td>
 </tr>
 </table>
 
 | # | Added | Example | Category | Author | Original source |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-12 | [粉色冬装雪山九宫格人像](cases/cms-fb98072f/README.md) | GIF & animation | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2121227240994427316) · [R2](https://awesome.raphael.app/materials/718c0504-cf0f-4f1a-9e60-e19be4615f4b.jpg) |
-| 2 | 2026-12-12 | [金色逆光下伸手的装甲人物](cases/cms-ea7e1035/README.md) | Characters & consistency | [@ZondarkAI](https://x.com/ZondarkAI) | [Post](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/4d979aac-dfaf-4019-a4f8-3370f9e73abe.jpg) |
-| 3 | 2026-12-12 | [液态铬装甲的暗色电影肖像](cases/cms-699ba53e/README.md) | Brand & product visuals | [@ZondarkAI](https://x.com/ZondarkAI) | [Post](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/6f4f40a8-d8ce-41e7-86f1-e89ff4a7bf5e.jpg) |
-| 4 | 2026-12-12 | [暗光中的黑曜石装甲肖像](cases/cms-00f44e20/README.md) | Brand & product visuals | [@ZondarkAI](https://x.com/ZondarkAI) | [Post](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/a73c0a30-f9f9-43f5-954e-5fff5afea3bc.jpg) |
-| 5 | 2026-12-12 | [欧式图书室里的烛光晚宴](cases/cms-0161c77e/README.md) | SVG & design assets | [@ZondarkAI](https://x.com/ZondarkAI) | [Post](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/b30281b3-751e-4319-b83b-0cd7859c3298.jpg) |
-| 6 | 2026-12-12 | [夕阳下的火山黑沙滩巨浪](cases/cms-26709931/README.md) | Characters & consistency | [@ZondarkAI](https://x.com/ZondarkAI) | [Post](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/2add3141-1c2f-4fd7-a0c4-7d3731804850.jpg) |
-| 7 | 2026-12-12 | [冰岛冰川潟湖上空的黑洞](cases/cms-87434722/README.md) | Characters & consistency | [@ZondarkAI](https://x.com/ZondarkAI) | [Post](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/3ff4d95d-017b-4f81-96c3-8cdd69e22559.jpg) |
-| 8 | 2026-12-11 | [红白剑士与朱红鸟居海报](cases/cms-5f95631a/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2131384346611466362) · [R2](https://awesome.raphael.app/materials/c80e9e38-fa29-49ea-8256-11a33702b804.jpg) |
-| 9 | 2026-12-11 | [银发黑衣角色与紫色控制台](cases/cms-be2ffa9e/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2131384346611466362) · [R2](https://awesome.raphael.app/materials/2d5642bc-eaf0-40eb-a077-ea0deef1ca7f.jpg) |
-| 10 | 2026-12-11 | [蓝发法师与月相海报](cases/cms-1abfcdb5/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2131384346611466362) · [R2](https://awesome.raphael.app/materials/0bd9fa16-d318-4f69-b97b-98a27d6f7237.jpg) |
-| 11 | 2026-12-11 | [红发长枪战士海报](cases/cms-d300c23a/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2131384346611466362) · [R2](https://awesome.raphael.app/materials/207dd6aa-10cd-405f-9cfa-d64ef0a16388.jpg) |
-| 12 | 2026-12-11 | [冰晶法杖与雪花海报](cases/cms-17b0bbb7/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2131384346611466362) · [R2](https://awesome.raphael.app/materials/1cd08f06-5677-4896-b895-f18a3813189c.jpg) |
-| 13 | 2026-12-11 | [绿发弓手与叶纹海报](cases/cms-66b33ea9/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2131384346611466362) · [R2](https://awesome.raphael.app/materials/53f12977-b8e3-4753-a185-e2d978fc3bd0.jpg) |
-| 14 | 2026-12-11 | [银发精灵与红宝石法杖](cases/cms-aeb8b470/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2131423244553183599) · [R2](https://awesome.raphael.app/materials/7e929228-5fb4-4502-9451-94e9511d68b0.jpg) |
-| 15 | 2026-12-11 | [紫发女枪手的单线插画](cases/cms-3144e14e/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2131423244553183599) · [R2](https://awesome.raphael.app/materials/b172a910-c26e-4286-8f53-be6ec29c5dd5.jpg) |
-| 16 | 2026-12-11 | [四格赛璐珞角色插画](cases/cms-9b5f3250/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2131423244553183599) · [R2](https://awesome.raphael.app/materials/35397e66-8fff-43a5-b6bc-7f7e48daf308.jpg) |
-| 17 | 2026-12-11 | [蒙眼银发剑士的单线插画](cases/cms-91ee1909/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2131423244553183599) · [R2](https://awesome.raphael.app/materials/1179562a-116c-4857-93a5-26a7340eb570.jpg) |
-| 18 | 2026-12-11 | [戴透明护目镜的土豆吉祥物（双模型对比）](cases/cms-692d5aa1/README.md) | Characters & consistency | [@argofowl](https://x.com/argofowl) | [Post](https://x.com/argofowl/status/2130490563577434391) · [R2](https://awesome.raphael.app/materials/2e97b7a8-0143-478b-bd73-c406f92866d5.jpg) |
-| 19 | 2026-12-11 | [镜面房间里的破碎蓝椅（双模型对比）](cases/cms-9e95808c/README.md) | Brand & product visuals | [@argofowl](https://x.com/argofowl) | [Post](https://x.com/argofowl/status/2130490559324442892) · [R2](https://awesome.raphael.app/materials/f5d2f991-59e1-430e-b202-47b51c57acce.jpg) |
-| 20 | 2026-12-11 | [凌晨闪光灯下的眼镜土豆（双模型对比）](cases/cms-7c1a970c/README.md) | Characters & consistency | [@argofowl](https://x.com/argofowl) | [Post](https://x.com/argofowl/status/2130490555352432713) · [R2](https://awesome.raphael.app/materials/5a11b569-a26e-478b-881e-edf1e944cc2f.jpg) |
+| 1 | 2026-12-12 | [硬闪光下的午夜假面人像](cases/cms-3b2db08d/README.md) | Brand & product visuals | [@iamdomprompt](https://x.com/iamdomprompt) | [Post](https://x.com/iamdomprompt/status/2130935872350466549) · [R2](https://awesome.raphael.app/materials/8a14617b-8c09-422b-ad7b-787364ddd7b6.jpg) |
+| 2 | 2026-12-12 | [向日葵珐琅徽章](cases/cms-fa66f26e/README.md) | Brand & product visuals | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2131052806853611969) · [R2](https://awesome.raphael.app/materials/9517cff5-6ab3-4c6d-b24b-4b74b2a27c4c.jpg) |
+| 3 | 2026-12-12 | [夕阳下的蓝蜻蜓珐琅徽章](cases/cms-c945cf69/README.md) | Brand & product visuals | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2131052806853611969) · [R2](https://awesome.raphael.app/materials/b8dc66fe-152d-4691-ac0b-9b2927ceba08.jpg) |
+| 4 | 2026-12-12 | [青蛙帽和彩虹毛衣珐琅徽章](cases/cms-300ae240/README.md) | Brand & product visuals | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2131052806853611969) · [R2](https://awesome.raphael.app/materials/6cbb2ff9-8532-4650-9a25-d0047dd2173d.jpg) |
+| 5 | 2026-12-12 | [雪中猫咪与山雀珐琅徽章](cases/cms-49d0c211/README.md) | Brand & product visuals | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2131052806853611969) · [R2](https://awesome.raphael.app/materials/2f6c8f9c-b945-415d-93cd-1b02df33f730.jpg) |
+| 6 | 2026-12-12 | [粉色冬装雪山九宫格人像](cases/cms-fb98072f/README.md) | GIF & animation | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2121227240994427316) · [R2](https://awesome.raphael.app/materials/718c0504-cf0f-4f1a-9e60-e19be4615f4b.jpg) |
+| 7 | 2026-12-12 | [金色逆光下伸手的装甲人物](cases/cms-ea7e1035/README.md) | Characters & consistency | [@ZondarkAI](https://x.com/ZondarkAI) | [Post](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/4d979aac-dfaf-4019-a4f8-3370f9e73abe.jpg) |
+| 8 | 2026-12-12 | [液态铬装甲的暗色电影肖像](cases/cms-699ba53e/README.md) | Brand & product visuals | [@ZondarkAI](https://x.com/ZondarkAI) | [Post](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/6f4f40a8-d8ce-41e7-86f1-e89ff4a7bf5e.jpg) |
+| 9 | 2026-12-12 | [暗光中的黑曜石装甲肖像](cases/cms-00f44e20/README.md) | Brand & product visuals | [@ZondarkAI](https://x.com/ZondarkAI) | [Post](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/a73c0a30-f9f9-43f5-954e-5fff5afea3bc.jpg) |
+| 10 | 2026-12-12 | [欧式图书室里的烛光晚宴](cases/cms-0161c77e/README.md) | SVG & design assets | [@ZondarkAI](https://x.com/ZondarkAI) | [Post](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/b30281b3-751e-4319-b83b-0cd7859c3298.jpg) |
+| 11 | 2026-12-12 | [夕阳下的火山黑沙滩巨浪](cases/cms-26709931/README.md) | Characters & consistency | [@ZondarkAI](https://x.com/ZondarkAI) | [Post](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/2add3141-1c2f-4fd7-a0c4-7d3731804850.jpg) |
+| 12 | 2026-12-12 | [冰岛冰川潟湖上空的黑洞](cases/cms-87434722/README.md) | Characters & consistency | [@ZondarkAI](https://x.com/ZondarkAI) | [Post](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/3ff4d95d-017b-4f81-96c3-8cdd69e22559.jpg) |
+| 13 | 2026-12-11 | [红白剑士与朱红鸟居海报](cases/cms-5f95631a/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2131384346611466362) · [R2](https://awesome.raphael.app/materials/c80e9e38-fa29-49ea-8256-11a33702b804.jpg) |
+| 14 | 2026-12-11 | [银发黑衣角色与紫色控制台](cases/cms-be2ffa9e/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2131384346611466362) · [R2](https://awesome.raphael.app/materials/2d5642bc-eaf0-40eb-a077-ea0deef1ca7f.jpg) |
+| 15 | 2026-12-11 | [蓝发法师与月相海报](cases/cms-1abfcdb5/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2131384346611466362) · [R2](https://awesome.raphael.app/materials/0bd9fa16-d318-4f69-b97b-98a27d6f7237.jpg) |
+| 16 | 2026-12-11 | [红发长枪战士海报](cases/cms-d300c23a/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2131384346611466362) · [R2](https://awesome.raphael.app/materials/207dd6aa-10cd-405f-9cfa-d64ef0a16388.jpg) |
+| 17 | 2026-12-11 | [冰晶法杖与雪花海报](cases/cms-17b0bbb7/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2131384346611466362) · [R2](https://awesome.raphael.app/materials/1cd08f06-5677-4896-b895-f18a3813189c.jpg) |
+| 18 | 2026-12-11 | [绿发弓手与叶纹海报](cases/cms-66b33ea9/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2131384346611466362) · [R2](https://awesome.raphael.app/materials/53f12977-b8e3-4753-a185-e2d978fc3bd0.jpg) |
+| 19 | 2026-12-11 | [银发精灵与红宝石法杖](cases/cms-aeb8b470/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2131423244553183599) · [R2](https://awesome.raphael.app/materials/7e929228-5fb4-4502-9451-94e9511d68b0.jpg) |
+| 20 | 2026-12-11 | [紫发女枪手的单线插画](cases/cms-3144e14e/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2131423244553183599) · [R2](https://awesome.raphael.app/materials/b172a910-c26e-4286-8f53-be6ec29c5dd5.jpg) |
 
-Showing the latest 20 of 545 synced CMS items. Browse the [complete paginated archive](docs/ALL_CASES.md) or raw JSON in [`content/cms-materials.json`](content/cms-materials.json).
+Showing the latest 20 of 550 synced CMS items. Browse the [complete paginated archive](docs/ALL_CASES.md) or raw JSON in [`content/cms-materials.json`](content/cms-materials.json).
 
 <a id="using"></a>
 
