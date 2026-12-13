@@ -25,7 +25,7 @@
 
 | Unique cases | CMS synced rows | Last sync (UTC) | Last sync (UTC+8) | Full archive |
 | ---: | ---: | --- | --- | --- |
-| **715** | **586** | `2026-12-13 04:01:47` | `2026-12-13 12:01:47` | [Browse all 715 cases →](docs/ALL_CASES.md) |
+| **731** | **602** | `2026-12-13 08:01:45` | `2026-12-13 16:01:45` | [Browse all 731 cases →](docs/ALL_CASES.md) |
 
 ---
 
@@ -58,7 +58,7 @@ Free generation uses the basic mode. Other models have their own credit and plan
 
 ## 🏷️ Browse by category
 
-[All (715)](#all-cases) · [Posters & typography (262)](#category-posters-typography) · [Characters & consistency (161)](#category-characters-consistency) · [GIF & animation (94)](#category-gif-animation) · [Brand & product visuals (81)](#category-brand-products) · [SVG & design assets (63)](#category-svg-design-assets) · [Infographics (23)](#category-infographics) · [Markup & targeted edits (17)](#category-markup-edits) · [Interiors & architecture (14)](#category-interiors-architecture)
+[All (731)](#all-cases) · [Posters & typography (278)](#category-posters-typography) · [Characters & consistency (161)](#category-characters-consistency) · [GIF & animation (94)](#category-gif-animation) · [Brand & product visuals (81)](#category-brand-products) · [SVG & design assets (63)](#category-svg-design-assets) · [Infographics (23)](#category-infographics) · [Markup & targeted edits (17)](#category-markup-edits) · [Interiors & architecture (14)](#category-interiors-architecture)
 
 <a id="contents"></a>
 
@@ -154,14 +154,14 @@ curl https://api.openai.com/v1/images/generations \
 
 | **Metric** | **Count** |
 | --- | --- |
-| 📝 Total prompts | **713** |
+| 📝 Total prompts | **729** |
 | ⭐ Featured | **12** |
-| 🗂️ CMS materials | **586** |
-| 🔄 Last updated | **2026-12-13 UTC 04:01:47** |
-| 📚 Total unique cases | **715** (158 curated + 557 new CMS; 29 matched curated) |
-| 📂 Complete archive | [All 715 cases (paginated, &lt;=96 KB)](docs/ALL_CASES.md) · [By category](#all-cases) |
+| 🗂️ CMS materials | **602** |
+| 🔄 Last updated | **2026-12-13 UTC 08:01:45** |
+| 📚 Total unique cases | **731** (158 curated + 573 new CMS; 29 matched curated) |
+| 📂 Complete archive | [All 731 cases (paginated, &lt;=96 KB)](docs/ALL_CASES.md) · [By category](#all-cases) |
 
-<!-- cms-stats 586 2026-12-13T04:01:47Z -->
+<!-- cms-stats 602 2026-12-13T08:01:45Z -->
 
 <a id="featured"></a>
 
@@ -544,7 +544,7 @@ To keep GitHub server-side rendering (SSR) fast and prevent GitHub’s 512 KiB R
 | Category | Curated | New CMS | Total | Catalog |
 | --- | ---: | ---: | ---: | --- |
 | <a id="category-brand-products"></a>Brand & product visuals | 8 | 73 | **81** | [Open catalog →](categories/brand-products.md) |
-| <a id="category-posters-typography"></a>Posters & typography | 9 | 253 | **262** | [Open catalog →](categories/posters-typography.md) |
+| <a id="category-posters-typography"></a>Posters & typography | 9 | 269 | **278** | [Open catalog →](categories/posters-typography.md) |
 | <a id="category-infographics"></a>Infographics | 8 | 15 | **23** | [Open catalog →](categories/infographics.md) |
 | <a id="category-interiors-architecture"></a>Interiors & architecture | 3 | 11 | **14** | [Open catalog →](categories/interiors-architecture.md) |
 | <a id="category-characters-consistency"></a>Characters & consistency | 26 | 135 | **161** | [Open catalog →](categories/characters-consistency.md) |
@@ -552,7 +552,7 @@ To keep GitHub server-side rendering (SSR) fast and prevent GitHub’s 512 KiB R
 | <a id="category-svg-design-assets"></a>SVG & design assets | 4 | 59 | **63** | [Open catalog →](categories/svg-design-assets.md) |
 | <a id="category-gif-animation"></a>GIF & animation | 89 | 5 | **94** | [Open catalog →](categories/gif-animation.md) |
 
-**[👉 Browse all 715 unique cases (paginated archive) →](docs/ALL_CASES.md)**
+**[👉 Browse all 731 unique cases (paginated archive) →](docs/ALL_CASES.md)**
 
 <a id="collection"></a>
 
@@ -562,49 +562,49 @@ All **15** curated copy-paste prompt recipes are indexed in [docs/FULL_PROMPTS.m
 
 <a id="cms-latest"></a>
 
-## 🆕 Recently added (586)
+## 🆕 Recently added (602)
 
 Automatically synced from Directus CMS (`content/cms-materials.json`). Images load directly from first-party R2 links without bloating Git; every entry has a standalone detail page under `cases/cms-*/`.
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-ce629c9e/README.md"><img src="https://awesome.raphael.app/materials/dc72e202-bfa9-4199-be0e-4cd4b4a07b67.jpg" alt="酒吧卡座里的内心独白" width="360" /></a><br /><strong><a href="cases/cms-ce629c9e/README.md">酒吧卡座里的内心独白</a></strong><br /><sub>Characters &amp; consistency · 2026-12-13 · @DeepBlueX0</sub><br /><sub>《平行的她｜表面營業，內心發瘋》  真人化二次元成年女性角色 × 真實生活抓拍 × 表裡人格反差 × 半透明內心自我 × 漫畫OS。  每張獨立隨機選擇一位經典動漫或遊戲成年女性角色，以真人COS自然呈現，保留標誌性造型與性格。  自由構思意想不到又合乎生活邏輯的現實事件。…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-53f47605/README.md"><img src="https://awesome.raphael.app/materials/5a5ba44b-3b50-4884-96f0-2c1797a7b1ca.jpg" alt="溪石上端坐的洛神" width="360" /></a><br /><strong><a href="cases/cms-53f47605/README.md">溪石上端坐的洛神</a></strong><br /><sub>Characters &amp; consistency · 2026-12-13 · @DeepBlueX0</sub><br /><sub>《洛神赋》写真集 × 同一位洛河神女 × 随机镜头 × CCD柔焦。  每张独立创作一张严格 9:16 竖版单图，满幅取景，逐张输出。景别、机位、构图和事件开放抽取。每张都能清楚辨认洛神的脸和神态，全身照也要近到能读出表情。  【人物与服装】 全组为同一位二十多岁的成年东亚…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-66634738/README.md"><img src="https://awesome.raphael.app/materials/855840d3-95a4-4505-9ee1-a9e74c98cdf2.jpg" alt="红裙回眸的艾达·王" width="360" /></a><br /><strong><a href="cases/cms-66634738/README.md">红裙回眸的艾达·王</a></strong><br /><sub>Posters &amp; typography · 2026-12-13 · @DeepBlueX0</sub><br /><sub>動漫遊戲女角色 × Semi-realistic 3D Character Art × Oriental Fantasy Aesthetics × Sculptural Pose Variations × Minimalist Luxury Editorial Typogr…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-5203a343/README.md"><img src="https://awesome.raphael.app/materials/a5c2f0ca-0170-42fb-baa7-beae96c230f9.jpg" alt="粉樱和服八重神子海报" width="360" /></a><br /><strong><a href="cases/cms-5203a343/README.md">粉樱和服八重神子海报</a></strong><br /><sub>Posters &amp; typography · 2026-12-13 · @DeepBlueX0</sub><br /><sub>動漫遊戲女角色 × Semi-realistic 3D Character Art × Oriental Fantasy Aesthetics × Sculptural Pose Variations × Minimalist Luxury Editorial Typogr…</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-74d587c7/README.md"><img src="https://awesome.raphael.app/materials/a3ec42bd-f17b-4a29-9392-665973a8a70f.jpg" alt="积木桌旁的内心独白" width="360" /></a><br /><strong><a href="cases/cms-74d587c7/README.md">积木桌旁的内心独白</a></strong><br /><sub>Characters &amp; consistency · 2026-12-13 · @DeepBlueX0</sub><br /><sub>《平行的她｜表面營業，內心發瘋》  真人化二次元成年女性角色 × 真實生活抓拍 × 表裡人格反差 × 半透明內心自我 × 漫畫OS。  每張獨立隨機選擇一位經典動漫或遊戲成年女性角色，以真人COS自然呈現，保留標誌性造型與性格。  自由構思意想不到又合乎生活邏輯的現實事件。…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-758b218d/README.md"><img src="https://awesome.raphael.app/materials/0afa36f0-5951-4790-9d03-9618757c298d.jpg" alt="远山前扶耳的洛神侧像" width="360" /></a><br /><strong><a href="cases/cms-758b218d/README.md">远山前扶耳的洛神侧像</a></strong><br /><sub>Characters &amp; consistency · 2026-12-13 · @DeepBlueX0</sub><br /><sub>《洛神赋》写真集 × 同一位洛河神女 × 随机镜头 × CCD柔焦。  每张独立创作一张严格 9:16 竖版单图，满幅取景，逐张输出。景别、机位、构图和事件开放抽取。每张都能清楚辨认洛神的脸和神态，全身照也要近到能读出表情。  【人物与服装】 全组为同一位二十多岁的成年东亚…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-27e16cbf/README.md"><img src="https://awesome.raphael.app/materials/b37e88e8-c461-46b9-904d-6d736a15b08c.jpg" alt="紫铠持剑的雷电将军" width="360" /></a><br /><strong><a href="cases/cms-27e16cbf/README.md">紫铠持剑的雷电将军</a></strong><br /><sub>Posters &amp; typography · 2026-12-13 · @DeepBlueX0</sub><br /><sub>動漫遊戲女角色 × Semi-realistic 3D Character Art × Oriental Fantasy Aesthetics × Sculptural Pose Variations × Minimalist Luxury Editorial Typogr…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-61d1a8ad/README.md"><img src="https://awesome.raphael.app/materials/1e240fe1-fefe-4bc8-a907-4990be232cc7.jpg" alt="红袍端坐的波雅·汉库克" width="360" /></a><br /><strong><a href="cases/cms-61d1a8ad/README.md">红袍端坐的波雅·汉库克</a></strong><br /><sub>Posters &amp; typography · 2026-12-13 · @DeepBlueX0</sub><br /><sub>動漫遊戲女角色 × Semi-realistic 3D Character Art × Oriental Fantasy Aesthetics × Sculptural Pose Variations × Minimalist Luxury Editorial Typogr…</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-c941742d/README.md"><img src="https://awesome.raphael.app/materials/f4fe724d-4485-476f-ba82-99a201718bf7.jpg" alt="安检托盘前的内心独白" width="360" /></a><br /><strong><a href="cases/cms-c941742d/README.md">安检托盘前的内心独白</a></strong><br /><sub>Characters &amp; consistency · 2026-12-13 · @DeepBlueX0</sub><br /><sub>《平行的她｜表面營業，內心發瘋》  真人化二次元成年女性角色 × 真實生活抓拍 × 表裡人格反差 × 半透明內心自我 × 漫畫OS。  每張獨立隨機選擇一位經典動漫或遊戲成年女性角色，以真人COS自然呈現，保留標誌性造型與性格。  自由構思意想不到又合乎生活邏輯的現實事件。…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-7103610c/README.md"><img src="https://awesome.raphael.app/materials/717cb892-6da2-4616-a959-865056507721.jpg" alt="隔着岸草探身的洛神" width="360" /></a><br /><strong><a href="cases/cms-7103610c/README.md">隔着岸草探身的洛神</a></strong><br /><sub>Characters &amp; consistency · 2026-12-13 · @DeepBlueX0</sub><br /><sub>《洛神赋》写真集 × 同一位洛河神女 × 随机镜头 × CCD柔焦。  每张独立创作一张严格 9:16 竖版单图，满幅取景，逐张输出。景别、机位、构图和事件开放抽取。每张都能清楚辨认洛神的脸和神态，全身照也要近到能读出表情。  【人物与服装】 全组为同一位二十多岁的成年东亚…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-357c8db7/README.md"><img src="https://awesome.raphael.app/materials/e7dfb3d4-488d-4907-babe-9a9a3ccc6f87.jpg" alt="米白翻领复古喷气时代制服" width="360" /></a><br /><strong><a href="cases/cms-357c8db7/README.md">米白翻领复古喷气时代制服</a></strong><br /><sub>Posters &amp; typography · 2026-12-13 · @DeepBlueX0</sub><br /><sub>成年東亞女性 × 空乘制服設計 × Aviation Aesthetics × iPhone 自然抓拍 × Minimalist Editorial Typography。  每張從不同年代、地域文化與航空美學中獨立抽取服裝原型，重新設計空乘制服。廓形、剪裁、衣裝組合、材質…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-da7c7ed3/README.md"><img src="https://awesome.raphael.app/materials/1885c1a2-8ea5-4ca3-bd98-64cc68ad7012.jpg" alt="执杖起舞的尤娜" width="360" /></a><br /><strong><a href="cases/cms-da7c7ed3/README.md">执杖起舞的尤娜</a></strong><br /><sub>Posters &amp; typography · 2026-12-13 · @DeepBlueX0</sub><br /><sub>動漫遊戲女角色 × Semi-realistic 3D Character Art × Oriental Fantasy Aesthetics × Sculptural Pose Variations × Minimalist Luxury Editorial Typogr…</sub></td>
 </tr>
 </table>
 
 | # | Added | Example | Category | Author | Original source |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-13 | [酒吧卡座里的内心独白](cases/cms-ce629c9e/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2122248306084761860) · [R2](https://awesome.raphael.app/materials/dc72e202-bfa9-4199-be0e-4cd4b4a07b67.jpg) |
-| 2 | 2026-12-13 | [溪石上端坐的洛神](cases/cms-53f47605/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2121230469882871858) · [R2](https://awesome.raphael.app/materials/5a5ba44b-3b50-4884-96f0-2c1797a7b1ca.jpg) |
-| 3 | 2026-12-13 | [积木桌旁的内心独白](cases/cms-74d587c7/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2122248306084761860) · [R2](https://awesome.raphael.app/materials/a3ec42bd-f17b-4a29-9392-665973a8a70f.jpg) |
-| 4 | 2026-12-13 | [远山前扶耳的洛神侧像](cases/cms-758b218d/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2121230469882871858) · [R2](https://awesome.raphael.app/materials/0afa36f0-5951-4790-9d03-9618757c298d.jpg) |
-| 5 | 2026-12-13 | [安检托盘前的内心独白](cases/cms-c941742d/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2122248306084761860) · [R2](https://awesome.raphael.app/materials/f4fe724d-4485-476f-ba82-99a201718bf7.jpg) |
-| 6 | 2026-12-13 | [隔着岸草探身的洛神](cases/cms-7103610c/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2121230469882871858) · [R2](https://awesome.raphael.app/materials/717cb892-6da2-4616-a959-865056507721.jpg) |
-| 7 | 2026-12-13 | [电梯里的金毛与内心独白](cases/cms-291c4b72/README.md) | Interiors & architecture | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2122248306084761860) · [R2](https://awesome.raphael.app/materials/f5de3da1-db07-4c6a-9203-988b551beb60.jpg) |
-| 8 | 2026-12-13 | [低机位岩畔俯身的洛神](cases/cms-3da3a520/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2121230469882871858) · [R2](https://awesome.raphael.app/materials/4656ea51-e0b8-4975-b4b8-6ea9b6e7916d.jpg) |
-| 9 | 2026-12-13 | [展柜前的紫衣角色与内心独白](cases/cms-0a6d17ce/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2122248306084761860) · [R2](https://awesome.raphael.app/materials/42fdfbe8-8adb-44f2-8747-1492a9d090e1.jpg) |
-| 10 | 2026-12-13 | [浅滩迎风而立的洛神](cases/cms-dfb1bcbc/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2121230469882871858) · [R2](https://awesome.raphael.app/materials/c81231d8-a69b-480e-aa35-5d9c20695ea7.jpg) |
-| 11 | 2026-12-13 | [俯拍察看指尖的洛神](cases/cms-7fbc94c5/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2121230469882871858) · [R2](https://awesome.raphael.app/materials/987aa508-10af-4ad9-9180-6fdbbacc281b.jpg) |
-| 12 | 2026-12-13 | [餐桌旁的粉发角色与内心独白](cases/cms-cc0730b4/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2122248306084761860) · [R2](https://awesome.raphael.app/materials/18bf80ef-b734-4b22-a930-5c8dfbebdb6c.jpg) |
-| 13 | 2026-12-13 | [岩岸拾衣的洛神](cases/cms-2650d882/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2121230469882871858) · [R2](https://awesome.raphael.app/materials/f21c32c9-c1f9-441d-ae29-6e0d338bb976.jpg) |
-| 14 | 2026-12-13 | [候诊室里的内心独白](cases/cms-eb80c76a/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2122248306084761860) · [R2](https://awesome.raphael.app/materials/537a37ca-21b3-4ba4-bc43-e78583836989.jpg) |
-| 15 | 2026-12-13 | [水边低眸的洛神特写](cases/cms-37bcae26/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2121230469882871858) · [R2](https://awesome.raphael.app/materials/5aa18aa0-adc7-41ed-8cd9-1f12ca8eaee7.jpg) |
-| 16 | 2026-12-13 | [纸箱旁的内心独白](cases/cms-f7a1e294/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2122248306084761860) · [R2](https://awesome.raphael.app/materials/47672a2d-606d-4492-a58e-076576246ac2.jpg) |
-| 17 | 2026-12-13 | [夕照中回眸的洛神](cases/cms-00cb8018/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2121230469882871858) · [R2](https://awesome.raphael.app/materials/d2d77cdc-4724-4c4f-bd24-4ffc2f6d09d7.jpg) |
-| 18 | 2026-12-13 | [漫展排队时的内心独白](cases/cms-2161fc98/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2122248306084761860) · [R2](https://awesome.raphael.app/materials/f588e32b-117c-46c8-b9cb-40003b84a5c3.jpg) |
-| 19 | 2026-12-13 | [笑掩长袖的洛神](cases/cms-4fe12c8b/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2121230469882871858) · [R2](https://awesome.raphael.app/materials/b0d7e5a8-a7ef-4193-ac88-af6dde154e16.jpg) |
-| 20 | 2026-12-13 | [会议桌前的内心独白](cases/cms-40658544/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2122248306084761860) · [R2](https://awesome.raphael.app/materials/85e030b2-84dc-4867-91ba-63ad1b28d2ca.jpg) |
+| 1 | 2026-12-13 | [红裙回眸的艾达·王](cases/cms-66634738/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/855840d3-95a4-4505-9ee1-a9e74c98cdf2.jpg) |
+| 2 | 2026-12-13 | [粉樱和服八重神子海报](cases/cms-5203a343/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/a5c2f0ca-0170-42fb-baa7-beae96c230f9.jpg) |
+| 3 | 2026-12-13 | [紫铠持剑的雷电将军](cases/cms-27e16cbf/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/b37e88e8-c461-46b9-904d-6d736a15b08c.jpg) |
+| 4 | 2026-12-13 | [红袍端坐的波雅·汉库克](cases/cms-61d1a8ad/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/1e240fe1-fefe-4bc8-a907-4990be232cc7.jpg) |
+| 5 | 2026-12-13 | [米白翻领复古喷气时代制服](cases/cms-357c8db7/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129600870274986221) · [R2](https://awesome.raphael.app/materials/e7dfb3d4-488d-4907-babe-9a9a3ccc6f87.jpg) |
+| 6 | 2026-12-13 | [执杖起舞的尤娜](cases/cms-da7c7ed3/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/1885c1a2-8ea5-4ca3-bd98-64cc68ad7012.jpg) |
+| 7 | 2026-12-13 | [拉杆箱旁的藏蓝云岚制服](cases/cms-75d4099a/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129600870274986221) · [R2](https://awesome.raphael.app/materials/55d4da57-28d4-49c8-81c2-67c209b77cea.jpg) |
+| 8 | 2026-12-13 | [紫电环绕的雷电将军](cases/cms-396dd9d9/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/966ed06d-6f97-4056-a09d-8708a1b7ff0b.jpg) |
+| 9 | 2026-12-13 | [候机厅的金绣云锦制服](cases/cms-c7f8e933/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129600870274986221) · [R2](https://awesome.raphael.app/materials/5bff6511-ac93-40a9-af7a-5e13873e0df7.jpg) |
+| 10 | 2026-12-13 | [白蛇环绕的波雅·汉库克](cases/cms-3f367d90/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/d43ef374-03f8-4888-819e-f0a09c16ab1a.jpg) |
+| 11 | 2026-12-13 | [舷窗前的银蓝星翼制服](cases/cms-7ba6e54d/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129600870274986221) · [R2](https://awesome.raphael.app/materials/615d41a8-35f6-41e7-88b0-d9cbbc83992e.jpg) |
+| 12 | 2026-12-13 | [绿金莲纹纲手海报](cases/cms-408d1e69/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/1d349f82-f5f7-47ef-84d9-12aabbb00654.jpg) |
+| 13 | 2026-12-13 | [登机口的红金南洋花绣制服](cases/cms-9772ef45/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129600870274986221) · [R2](https://awesome.raphael.app/materials/ab72a7bf-0533-4e8b-ba34-6904e2dae72d.jpg) |
+| 14 | 2026-12-13 | [红金武装蒂法海报](cases/cms-04352f69/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/48873335-d919-4fa4-a3f6-a36af914980b.jpg) |
+| 15 | 2026-12-13 | [蓝金锦衣春丽海报](cases/cms-c74545ca/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/dce144a0-1913-4933-9464-5207ecd9b2d4.jpg) |
+| 16 | 2026-12-13 | [机舱内的藏蓝金边空乘制服](cases/cms-97693f23/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129600870274986221) · [R2](https://awesome.raphael.app/materials/0adf9728-85b8-4214-a6dd-86b79b469dd4.jpg) |
+| 17 | 2026-12-13 | [酒吧卡座里的内心独白](cases/cms-ce629c9e/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2122248306084761860) · [R2](https://awesome.raphael.app/materials/dc72e202-bfa9-4199-be0e-4cd4b4a07b67.jpg) |
+| 18 | 2026-12-13 | [溪石上端坐的洛神](cases/cms-53f47605/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2121230469882871858) · [R2](https://awesome.raphael.app/materials/5a5ba44b-3b50-4884-96f0-2c1797a7b1ca.jpg) |
+| 19 | 2026-12-13 | [积木桌旁的内心独白](cases/cms-74d587c7/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2122248306084761860) · [R2](https://awesome.raphael.app/materials/a3ec42bd-f17b-4a29-9392-665973a8a70f.jpg) |
+| 20 | 2026-12-13 | [远山前扶耳的洛神侧像](cases/cms-758b218d/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2121230469882871858) · [R2](https://awesome.raphael.app/materials/0afa36f0-5951-4790-9d03-9618757c298d.jpg) |
 
-Showing the latest 20 of 586 synced CMS items. Browse the [complete paginated archive](docs/ALL_CASES.md) or raw JSON in [`content/cms-materials.json`](content/cms-materials.json).
+Showing the latest 20 of 602 synced CMS items. Browse the [complete paginated archive](docs/ALL_CASES.md) or raw JSON in [`content/cms-materials.json`](content/cms-materials.json).
 
 <a id="using"></a>
 
