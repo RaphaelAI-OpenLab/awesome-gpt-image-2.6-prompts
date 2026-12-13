@@ -4,7 +4,7 @@
 
 [← 返回首页 README](../README.zh-CN.md) · [全部案例索引](../docs/ALL_CASES.zh-CN.md) · [English](brand-products.md)
 
-本分类合计：**81**（8 精选 + 73 CMS 新增） · 最后同步：`2026-12-13 00:02:05 UTC` / `2026-12-13 08:02:05 UTC+8`
+本分类合计：**81**（8 精选 + 73 CMS 新增） · 最后同步：`2026-12-13 04:01:47 UTC` / `2026-12-13 12:01:47 UTC+8`
 
 [← 上一页](brand-products.zh-CN.md) · 第 2 / 2 页
 
