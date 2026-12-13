@@ -25,7 +25,7 @@
 
 | Unique cases | CMS synced rows | Last sync (UTC) | Last sync (UTC+8) | Full archive |
 | ---: | ---: | --- | --- | --- |
-| **688** | **559** | `2026-12-12 20:01:43` | `2026-12-13 04:01:43` | [Browse all 688 cases →](docs/ALL_CASES.md) |
+| **695** | **566** | `2026-12-13 00:02:05` | `2026-12-13 08:02:05` | [Browse all 695 cases →](docs/ALL_CASES.md) |
 
 ---
 
@@ -58,7 +58,7 @@ Free generation uses the basic mode. Other models have their own credit and plan
 
 ## 🏷️ Browse by category
 
-[All (688)](#all-cases) · [Posters & typography (256)](#category-posters-typography) · [Characters & consistency (142)](#category-characters-consistency) · [GIF & animation (94)](#category-gif-animation) · [Brand & product visuals (80)](#category-brand-products) · [SVG & design assets (63)](#category-svg-design-assets) · [Infographics (23)](#category-infographics) · [Markup & targeted edits (17)](#category-markup-edits) · [Interiors & architecture (13)](#category-interiors-architecture)
+[All (695)](#all-cases) · [Posters & typography (262)](#category-posters-typography) · [Characters & consistency (142)](#category-characters-consistency) · [GIF & animation (94)](#category-gif-animation) · [Brand & product visuals (81)](#category-brand-products) · [SVG & design assets (63)](#category-svg-design-assets) · [Infographics (23)](#category-infographics) · [Markup & targeted edits (17)](#category-markup-edits) · [Interiors & architecture (13)](#category-interiors-architecture)
 
 <a id="contents"></a>
 
@@ -154,14 +154,14 @@ curl https://api.openai.com/v1/images/generations \
 
 | **Metric** | **Count** |
 | --- | --- |
-| 📝 Total prompts | **686** |
+| 📝 Total prompts | **693** |
 | ⭐ Featured | **12** |
-| 🗂️ CMS materials | **559** |
-| 🔄 Last updated | **2026-12-12 UTC 20:01:43** |
-| 📚 Total unique cases | **688** (158 curated + 530 new CMS; 29 matched curated) |
-| 📂 Complete archive | [All 688 cases (paginated, &lt;=96 KB)](docs/ALL_CASES.md) · [By category](#all-cases) |
+| 🗂️ CMS materials | **566** |
+| 🔄 Last updated | **2026-12-13 UTC 00:02:05** |
+| 📚 Total unique cases | **695** (158 curated + 537 new CMS; 29 matched curated) |
+| 📂 Complete archive | [All 695 cases (paginated, &lt;=96 KB)](docs/ALL_CASES.md) · [By category](#all-cases) |
 
-<!-- cms-stats 559 2026-12-12T20:01:43Z -->
+<!-- cms-stats 566 2026-12-13T00:02:05Z -->
 
 <a id="featured"></a>
 
@@ -543,8 +543,8 @@ To keep GitHub server-side rendering (SSR) fast and prevent GitHub’s 512 KiB R
 
 | Category | Curated | New CMS | Total | Catalog |
 | --- | ---: | ---: | ---: | --- |
-| <a id="category-brand-products"></a>Brand & product visuals | 8 | 72 | **80** | [Open catalog →](categories/brand-products.md) |
-| <a id="category-posters-typography"></a>Posters & typography | 9 | 247 | **256** | [Open catalog →](categories/posters-typography.md) |
+| <a id="category-brand-products"></a>Brand & product visuals | 8 | 73 | **81** | [Open catalog →](categories/brand-products.md) |
+| <a id="category-posters-typography"></a>Posters & typography | 9 | 253 | **262** | [Open catalog →](categories/posters-typography.md) |
 | <a id="category-infographics"></a>Infographics | 8 | 15 | **23** | [Open catalog →](categories/infographics.md) |
 | <a id="category-interiors-architecture"></a>Interiors & architecture | 3 | 10 | **13** | [Open catalog →](categories/interiors-architecture.md) |
 | <a id="category-characters-consistency"></a>Characters & consistency | 26 | 116 | **142** | [Open catalog →](categories/characters-consistency.md) |
@@ -552,7 +552,7 @@ To keep GitHub server-side rendering (SSR) fast and prevent GitHub’s 512 KiB R
 | <a id="category-svg-design-assets"></a>SVG & design assets | 4 | 59 | **63** | [Open catalog →](categories/svg-design-assets.md) |
 | <a id="category-gif-animation"></a>GIF & animation | 89 | 5 | **94** | [Open catalog →](categories/gif-animation.md) |
 
-**[👉 Browse all 688 unique cases (paginated archive) →](docs/ALL_CASES.md)**
+**[👉 Browse all 695 unique cases (paginated archive) →](docs/ALL_CASES.md)**
 
 <a id="collection"></a>
 
@@ -562,49 +562,49 @@ All **15** curated copy-paste prompt recipes are indexed in [docs/FULL_PROMPTS.m
 
 <a id="cms-latest"></a>
 
-## 🆕 Recently added (559)
+## 🆕 Recently added (566)
 
 Automatically synced from Directus CMS (`content/cms-materials.json`). Images load directly from first-party R2 links without bloating Git; every entry has a standalone detail page under `cases/cms-*/`.
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-65e346ea/README.md"><img src="https://awesome.raphael.app/materials/5276619a-c1cb-491d-bdae-cf815e643ed3.jpg" alt="书架前的酒红短款针织衫" width="360" /></a><br /><strong><a href="cases/cms-65e346ea/README.md">书架前的酒红短款针织衫</a></strong><br /><sub>Posters &amp; typography · 2026-12-12 · @DeepBlueX0</sub><br /><sub>成年東亞女性 × 多樣化短款針織穿搭 × Experimental Knitwear × Variable Knit Density × iPhone 抓拍 × Minimalist Editorial Typography。  每張獨立隨機設計不同款式的短款針織服裝，利用…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-60c90971/README.md"><img src="https://awesome.raphael.app/materials/40f42905-7cad-4b9a-a2bc-d0d4beaddc87.jpg" alt="工作室里的浅紫镂空针织套装" width="360" /></a><br /><strong><a href="cases/cms-60c90971/README.md">工作室里的浅紫镂空针织套装</a></strong><br /><sub>Posters &amp; typography · 2026-12-12 · @DeepBlueX0</sub><br /><sub>成年東亞女性 × 多樣化短款針織穿搭 × Experimental Knitwear × Variable Knit Density × iPhone 抓拍 × Minimalist Editorial Typography。  每張獨立隨機設計不同款式的短款針織服裝，利用…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-a26f87df/README.md"><img src="https://awesome.raphael.app/materials/ced89819-979c-4773-85af-2564fabb29a7.jpg" alt="紫金配色的日式美容精华广告" width="360" /></a><br /><strong><a href="cases/cms-a26f87df/README.md">紫金配色的日式美容精华广告</a></strong><br /><sub>Brand &amp; product visuals · 2026-12-12 · @tas_buppan</sub><br /><sub>日本国内のD2C・定期通販向けリポソーム美容液のLP（ランディングページ）のファーストビューを作成してください。  単なる化粧品のイメージ広告ではなく、商品の魅力・高級感・信頼性・購入意欲を最大限に引き出す、コンバージョンを重視した日本の定期通販LPとしてデザインしてくださ…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-b08e641e/README.md"><img src="https://awesome.raphael.app/materials/3889a164-187a-4fc9-9329-9e610b09e72e.jpg" alt="湖畔巨型青蛙双联海报" width="360" /></a><br /><strong><a href="cases/cms-b08e641e/README.md">湖畔巨型青蛙双联海报</a></strong><br /><sub>Posters &amp; typography · 2026-12-12 · @Just_sharon7</sub><br /><sub>Using the uploaded photograph, create an exceptionally beautiful, surreal, and sophisticated editorial art poster in a vertical 3:4 aspec…</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-cb850d4b/README.md"><img src="https://awesome.raphael.app/materials/90c8050a-42dc-4fa2-a9ad-962193dc000b.jpg" alt="花店里的青绿色渐变针织衫" width="360" /></a><br /><strong><a href="cases/cms-cb850d4b/README.md">花店里的青绿色渐变针织衫</a></strong><br /><sub>Posters &amp; typography · 2026-12-12 · @DeepBlueX0</sub><br /><sub>成年東亞女性 × 多樣化短款針織穿搭 × Experimental Knitwear × Variable Knit Density × iPhone 抓拍 × Minimalist Editorial Typography。  每張獨立隨機設計不同款式的短款針織服裝，利用…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-a9eb0de7/README.md"><img src="https://awesome.raphael.app/materials/5764b522-708a-460a-ba83-0713b563fa7f.jpg" alt="厨房里的米色针织背心" width="360" /></a><br /><strong><a href="cases/cms-a9eb0de7/README.md">厨房里的米色针织背心</a></strong><br /><sub>Posters &amp; typography · 2026-12-12 · @DeepBlueX0</sub><br /><sub>成年東亞女性 × 多樣化短款針織穿搭 × Experimental Knitwear × Variable Knit Density × iPhone 抓拍 × Minimalist Editorial Typography。  每張獨立隨機設計不同款式的短款針織服裝，利用…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-53ae2712/README.md"><img src="https://awesome.raphael.app/materials/50d2129b-0e04-45c8-b2b3-1828a0e556b4.jpg" alt="海滩巨型香水瓶双联海报" width="360" /></a><br /><strong><a href="cases/cms-53ae2712/README.md">海滩巨型香水瓶双联海报</a></strong><br /><sub>Posters &amp; typography · 2026-12-12 · @Just_sharon7</sub><br /><sub>Using the uploaded photograph, create an exceptionally beautiful, surreal, and sophisticated editorial art poster in a vertical 3:4 aspec…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-baef98cd/README.md"><img src="https://awesome.raphael.app/materials/ca3d2786-55c6-4237-bc30-9e538f2a916b.jpg" alt="海边巨型贝壳双联海报" width="360" /></a><br /><strong><a href="cases/cms-baef98cd/README.md">海边巨型贝壳双联海报</a></strong><br /><sub>Posters &amp; typography · 2026-12-12 · @Just_sharon7</sub><br /><sub>Using the uploaded photograph, create an exceptionally beautiful, surreal, and sophisticated editorial art poster in a vertical 3:4 aspec…</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-7ecb1129/README.md"><img src="https://awesome.raphael.app/materials/f2ea2a29-41fa-4de8-b4a5-541b8c3fddd7.jpg" alt="短款针织穿搭六宫格" width="360" /></a><br /><strong><a href="cases/cms-7ecb1129/README.md">短款针织穿搭六宫格</a></strong><br /><sub>Posters &amp; typography · 2026-12-12 · @DeepBlueX0</sub><br /><sub>成年東亞女性 × 多樣化短款針織穿搭 × Experimental Knitwear × Variable Knit Density × iPhone 抓拍 × Minimalist Editorial Typography。  每張獨立隨機設計不同款式的短款針織服裝，利用…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-443d1547/README.md"><img src="https://awesome.raphael.app/materials/62d51814-83dd-42ad-bea0-eb56a26144e1.jpg" alt="蓝色座椅旁的灰紫针织穿搭" width="360" /></a><br /><strong><a href="cases/cms-443d1547/README.md">蓝色座椅旁的灰紫针织穿搭</a></strong><br /><sub>Posters &amp; typography · 2026-12-12 · @DeepBlueX0</sub><br /><sub>成年東亞女性 × 多樣化短款針織穿搭 × Experimental Knitwear × Variable Knit Density × iPhone 抓拍 × Minimalist Editorial Typography。  每張獨立隨機設計不同款式的短款針織服裝，利用…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-c81f6072/README.md"><img src="https://awesome.raphael.app/materials/3436ba55-7f86-41a7-a894-a77fcb25a926.jpg" alt="林间巨型红蘑菇双联海报" width="360" /></a><br /><strong><a href="cases/cms-c81f6072/README.md">林间巨型红蘑菇双联海报</a></strong><br /><sub>Posters &amp; typography · 2026-12-12 · @Just_sharon7</sub><br /><sub>Using the uploaded photograph, create an exceptionally beautiful, surreal, and sophisticated editorial art poster in a vertical 3:4 aspec…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-89a79bdf/README.md"><img src="https://awesome.raphael.app/materials/ffad6183-2be2-4b41-a18e-bf0489143d95.jpg" alt="巨型草莓双联海报" width="360" /></a><br /><strong><a href="cases/cms-89a79bdf/README.md">巨型草莓双联海报</a></strong><br /><sub>Posters &amp; typography · 2026-12-12 · @Just_sharon7</sub><br /><sub>Using the uploaded photograph, create an exceptionally beautiful, surreal, and sophisticated editorial art poster in a vertical 3:4 aspec…</sub></td>
 </tr>
 </table>
 
 | # | Added | Example | Category | Author | Original source |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-12 | [书架前的酒红短款针织衫](cases/cms-65e346ea/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129373255353901487) · [R2](https://awesome.raphael.app/materials/5276619a-c1cb-491d-bdae-cf815e643ed3.jpg) |
-| 2 | 2026-12-12 | [工作室里的浅紫镂空针织套装](cases/cms-60c90971/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129373255353901487) · [R2](https://awesome.raphael.app/materials/40f42905-7cad-4b9a-a2bc-d0d4beaddc87.jpg) |
-| 3 | 2026-12-12 | [花店里的青绿色渐变针织衫](cases/cms-cb850d4b/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129373255353901487) · [R2](https://awesome.raphael.app/materials/90c8050a-42dc-4fa2-a9ad-962193dc000b.jpg) |
-| 4 | 2026-12-12 | [厨房里的米色针织背心](cases/cms-a9eb0de7/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129373255353901487) · [R2](https://awesome.raphael.app/materials/5764b522-708a-460a-ba83-0713b563fa7f.jpg) |
-| 5 | 2026-12-12 | [短款针织穿搭六宫格](cases/cms-7ecb1129/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129373255353901487) · [R2](https://awesome.raphael.app/materials/f2ea2a29-41fa-4de8-b4a5-541b8c3fddd7.jpg) |
-| 6 | 2026-12-12 | [蓝色座椅旁的灰紫针织穿搭](cases/cms-443d1547/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129373255353901487) · [R2](https://awesome.raphael.app/materials/62d51814-83dd-42ad-bea0-eb56a26144e1.jpg) |
-| 7 | 2026-12-12 | [咖啡馆里的浅色镂空针织套装](cases/cms-30ac4a27/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129373255353901487) · [R2](https://awesome.raphael.app/materials/4bfb4707-a17a-4188-86ca-8457ba05e041.jpg) |
-| 8 | 2026-12-12 | [荧光黄笔触冬季街装海报](cases/cms-62c64f33/README.md) | Posters & typography | [@abs_crea8or](https://x.com/abs_crea8or) | [Post](https://x.com/abs_crea8or/status/2129981136222695575) · [R2](https://awesome.raphael.app/materials/7ef3e70c-e009-40a8-b255-379eb4c88ab0.jpg) |
-| 9 | 2026-12-12 | [玳瑁眼镜与紫色手机的镜前自拍](cases/cms-d7ee7dcd/README.md) | Brand & product visuals | [@mehvishs25](https://x.com/mehvishs25) | [Post](https://x.com/mehvishs25/status/2131032489967988942) · [R2](https://awesome.raphael.app/materials/310501b3-7859-4f33-9ebb-2efd125af8b8.jpg) |
-| 10 | 2026-12-12 | [硬闪光下的午夜假面人像](cases/cms-3b2db08d/README.md) | Brand & product visuals | [@iamdomprompt](https://x.com/iamdomprompt) | [Post](https://x.com/iamdomprompt/status/2130935872350466549) · [R2](https://awesome.raphael.app/materials/8a14617b-8c09-422b-ad7b-787364ddd7b6.jpg) |
-| 11 | 2026-12-12 | [向日葵珐琅徽章](cases/cms-fa66f26e/README.md) | Brand & product visuals | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2131052806853611969) · [R2](https://awesome.raphael.app/materials/9517cff5-6ab3-4c6d-b24b-4b74b2a27c4c.jpg) |
-| 12 | 2026-12-12 | [夕阳下的蓝蜻蜓珐琅徽章](cases/cms-c945cf69/README.md) | Brand & product visuals | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2131052806853611969) · [R2](https://awesome.raphael.app/materials/b8dc66fe-152d-4691-ac0b-9b2927ceba08.jpg) |
-| 13 | 2026-12-12 | [青蛙帽和彩虹毛衣珐琅徽章](cases/cms-300ae240/README.md) | Brand & product visuals | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2131052806853611969) · [R2](https://awesome.raphael.app/materials/6cbb2ff9-8532-4650-9a25-d0047dd2173d.jpg) |
-| 14 | 2026-12-12 | [雪中猫咪与山雀珐琅徽章](cases/cms-49d0c211/README.md) | Brand & product visuals | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2131052806853611969) · [R2](https://awesome.raphael.app/materials/2f6c8f9c-b945-415d-93cd-1b02df33f730.jpg) |
-| 15 | 2026-12-12 | [粉色冬装雪山九宫格人像](cases/cms-fb98072f/README.md) | GIF & animation | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2121227240994427316) · [R2](https://awesome.raphael.app/materials/718c0504-cf0f-4f1a-9e60-e19be4615f4b.jpg) |
-| 16 | 2026-12-12 | [金色逆光下伸手的装甲人物](cases/cms-ea7e1035/README.md) | Characters & consistency | [@ZondarkAI](https://x.com/ZondarkAI) | [Post](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/4d979aac-dfaf-4019-a4f8-3370f9e73abe.jpg) |
-| 17 | 2026-12-12 | [液态铬装甲的暗色电影肖像](cases/cms-699ba53e/README.md) | Brand & product visuals | [@ZondarkAI](https://x.com/ZondarkAI) | [Post](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/6f4f40a8-d8ce-41e7-86f1-e89ff4a7bf5e.jpg) |
-| 18 | 2026-12-12 | [暗光中的黑曜石装甲肖像](cases/cms-00f44e20/README.md) | Brand & product visuals | [@ZondarkAI](https://x.com/ZondarkAI) | [Post](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/a73c0a30-f9f9-43f5-954e-5fff5afea3bc.jpg) |
-| 19 | 2026-12-12 | [欧式图书室里的烛光晚宴](cases/cms-0161c77e/README.md) | SVG & design assets | [@ZondarkAI](https://x.com/ZondarkAI) | [Post](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/b30281b3-751e-4319-b83b-0cd7859c3298.jpg) |
-| 20 | 2026-12-12 | [夕阳下的火山黑沙滩巨浪](cases/cms-26709931/README.md) | Characters & consistency | [@ZondarkAI](https://x.com/ZondarkAI) | [Post](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/2add3141-1c2f-4fd7-a0c4-7d3731804850.jpg) |
+| 1 | 2026-12-12 | [紫金配色的日式美容精华广告](cases/cms-a26f87df/README.md) | Brand & product visuals | [@tas_buppan](https://x.com/tas_buppan) | [Post](https://x.com/tas_buppan/status/2130676710354059674) · [R2](https://awesome.raphael.app/materials/ced89819-979c-4773-85af-2564fabb29a7.jpg) |
+| 2 | 2026-12-12 | [湖畔巨型青蛙双联海报](cases/cms-b08e641e/README.md) | Posters & typography | [@Just_sharon7](https://x.com/Just_sharon7) | [Post](https://x.com/Just_sharon7/status/2129602487602872478) · [R2](https://awesome.raphael.app/materials/3889a164-187a-4fc9-9329-9e610b09e72e.jpg) |
+| 3 | 2026-12-12 | [海滩巨型香水瓶双联海报](cases/cms-53ae2712/README.md) | Posters & typography | [@Just_sharon7](https://x.com/Just_sharon7) | [Post](https://x.com/Just_sharon7/status/2129602487602872478) · [R2](https://awesome.raphael.app/materials/50d2129b-0e04-45c8-b2b3-1828a0e556b4.jpg) |
+| 4 | 2026-12-12 | [海边巨型贝壳双联海报](cases/cms-baef98cd/README.md) | Posters & typography | [@Just_sharon7](https://x.com/Just_sharon7) | [Post](https://x.com/Just_sharon7/status/2129602487602872478) · [R2](https://awesome.raphael.app/materials/ca3d2786-55c6-4237-bc30-9e538f2a916b.jpg) |
+| 5 | 2026-12-12 | [林间巨型红蘑菇双联海报](cases/cms-c81f6072/README.md) | Posters & typography | [@Just_sharon7](https://x.com/Just_sharon7) | [Post](https://x.com/Just_sharon7/status/2129602487602872478) · [R2](https://awesome.raphael.app/materials/3436ba55-7f86-41a7-a894-a77fcb25a926.jpg) |
+| 6 | 2026-12-12 | [巨型草莓双联海报](cases/cms-89a79bdf/README.md) | Posters & typography | [@Just_sharon7](https://x.com/Just_sharon7) | [Post](https://x.com/Just_sharon7/status/2129602487602872478) · [R2](https://awesome.raphael.app/materials/ffad6183-2be2-4b41-a18e-bf0489143d95.jpg) |
+| 7 | 2026-12-12 | [巨型银框与花饰人像](cases/cms-f879d3df/README.md) | Posters & typography | [@Just_sharon7](https://x.com/Just_sharon7) | [Post](https://x.com/Just_sharon7/status/2129602487602872478) · [R2](https://awesome.raphael.app/materials/ab01a678-a7ff-4dfd-9c05-7a6405238af0.jpg) |
+| 8 | 2026-12-12 | [书架前的酒红短款针织衫](cases/cms-65e346ea/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129373255353901487) · [R2](https://awesome.raphael.app/materials/5276619a-c1cb-491d-bdae-cf815e643ed3.jpg) |
+| 9 | 2026-12-12 | [工作室里的浅紫镂空针织套装](cases/cms-60c90971/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129373255353901487) · [R2](https://awesome.raphael.app/materials/40f42905-7cad-4b9a-a2bc-d0d4beaddc87.jpg) |
+| 10 | 2026-12-12 | [花店里的青绿色渐变针织衫](cases/cms-cb850d4b/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129373255353901487) · [R2](https://awesome.raphael.app/materials/90c8050a-42dc-4fa2-a9ad-962193dc000b.jpg) |
+| 11 | 2026-12-12 | [厨房里的米色针织背心](cases/cms-a9eb0de7/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129373255353901487) · [R2](https://awesome.raphael.app/materials/5764b522-708a-460a-ba83-0713b563fa7f.jpg) |
+| 12 | 2026-12-12 | [短款针织穿搭六宫格](cases/cms-7ecb1129/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129373255353901487) · [R2](https://awesome.raphael.app/materials/f2ea2a29-41fa-4de8-b4a5-541b8c3fddd7.jpg) |
+| 13 | 2026-12-12 | [蓝色座椅旁的灰紫针织穿搭](cases/cms-443d1547/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129373255353901487) · [R2](https://awesome.raphael.app/materials/62d51814-83dd-42ad-bea0-eb56a26144e1.jpg) |
+| 14 | 2026-12-12 | [咖啡馆里的浅色镂空针织套装](cases/cms-30ac4a27/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129373255353901487) · [R2](https://awesome.raphael.app/materials/4bfb4707-a17a-4188-86ca-8457ba05e041.jpg) |
+| 15 | 2026-12-12 | [荧光黄笔触冬季街装海报](cases/cms-62c64f33/README.md) | Posters & typography | [@abs_crea8or](https://x.com/abs_crea8or) | [Post](https://x.com/abs_crea8or/status/2129981136222695575) · [R2](https://awesome.raphael.app/materials/7ef3e70c-e009-40a8-b255-379eb4c88ab0.jpg) |
+| 16 | 2026-12-12 | [玳瑁眼镜与紫色手机的镜前自拍](cases/cms-d7ee7dcd/README.md) | Brand & product visuals | [@mehvishs25](https://x.com/mehvishs25) | [Post](https://x.com/mehvishs25/status/2131032489967988942) · [R2](https://awesome.raphael.app/materials/310501b3-7859-4f33-9ebb-2efd125af8b8.jpg) |
+| 17 | 2026-12-12 | [硬闪光下的午夜假面人像](cases/cms-3b2db08d/README.md) | Brand & product visuals | [@iamdomprompt](https://x.com/iamdomprompt) | [Post](https://x.com/iamdomprompt/status/2130935872350466549) · [R2](https://awesome.raphael.app/materials/8a14617b-8c09-422b-ad7b-787364ddd7b6.jpg) |
+| 18 | 2026-12-12 | [向日葵珐琅徽章](cases/cms-fa66f26e/README.md) | Brand & product visuals | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2131052806853611969) · [R2](https://awesome.raphael.app/materials/9517cff5-6ab3-4c6d-b24b-4b74b2a27c4c.jpg) |
+| 19 | 2026-12-12 | [夕阳下的蓝蜻蜓珐琅徽章](cases/cms-c945cf69/README.md) | Brand & product visuals | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2131052806853611969) · [R2](https://awesome.raphael.app/materials/b8dc66fe-152d-4691-ac0b-9b2927ceba08.jpg) |
+| 20 | 2026-12-12 | [青蛙帽和彩虹毛衣珐琅徽章](cases/cms-300ae240/README.md) | Brand & product visuals | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2131052806853611969) · [R2](https://awesome.raphael.app/materials/6cbb2ff9-8532-4650-9a25-d0047dd2173d.jpg) |
 
-Showing the latest 20 of 559 synced CMS items. Browse the [complete paginated archive](docs/ALL_CASES.md) or raw JSON in [`content/cms-materials.json`](content/cms-materials.json).
+Showing the latest 20 of 566 synced CMS items. Browse the [complete paginated archive](docs/ALL_CASES.md) or raw JSON in [`content/cms-materials.json`](content/cms-materials.json).
 
 <a id="using"></a>
 
