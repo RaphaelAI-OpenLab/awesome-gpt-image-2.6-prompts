@@ -25,7 +25,7 @@
 
 | Unique cases | CMS synced rows | Last sync (UTC) | Last sync (UTC+8) | Full archive |
 | ---: | ---: | --- | --- | --- |
-| **731** | **602** | `2026-12-13 08:01:45` | `2026-12-13 16:01:45` | [Browse all 731 cases →](docs/ALL_CASES.md) |
+| **737** | **608** | `2026-12-13 12:01:51` | `2026-12-13 20:01:51` | [Browse all 737 cases →](docs/ALL_CASES.md) |
 
 ---
 
@@ -58,7 +58,7 @@ Free generation uses the basic mode. Other models have their own credit and plan
 
 ## 🏷️ Browse by category
 
-[All (731)](#all-cases) · [Posters & typography (278)](#category-posters-typography) · [Characters & consistency (161)](#category-characters-consistency) · [GIF & animation (94)](#category-gif-animation) · [Brand & product visuals (81)](#category-brand-products) · [SVG & design assets (63)](#category-svg-design-assets) · [Infographics (23)](#category-infographics) · [Markup & targeted edits (17)](#category-markup-edits) · [Interiors & architecture (14)](#category-interiors-architecture)
+[All (737)](#all-cases) · [Posters & typography (280)](#category-posters-typography) · [Characters & consistency (163)](#category-characters-consistency) · [GIF & animation (94)](#category-gif-animation) · [Brand & product visuals (83)](#category-brand-products) · [SVG & design assets (63)](#category-svg-design-assets) · [Infographics (23)](#category-infographics) · [Markup & targeted edits (17)](#category-markup-edits) · [Interiors & architecture (14)](#category-interiors-architecture)
 
 <a id="contents"></a>
 
@@ -154,14 +154,14 @@ curl https://api.openai.com/v1/images/generations \
 
 | **Metric** | **Count** |
 | --- | --- |
-| 📝 Total prompts | **729** |
+| 📝 Total prompts | **735** |
 | ⭐ Featured | **12** |
-| 🗂️ CMS materials | **602** |
-| 🔄 Last updated | **2026-12-13 UTC 08:01:45** |
-| 📚 Total unique cases | **731** (158 curated + 573 new CMS; 29 matched curated) |
-| 📂 Complete archive | [All 731 cases (paginated, &lt;=96 KB)](docs/ALL_CASES.md) · [By category](#all-cases) |
+| 🗂️ CMS materials | **608** |
+| 🔄 Last updated | **2026-12-13 UTC 12:01:51** |
+| 📚 Total unique cases | **737** (158 curated + 579 new CMS; 29 matched curated) |
+| 📂 Complete archive | [All 737 cases (paginated, &lt;=96 KB)](docs/ALL_CASES.md) · [By category](#all-cases) |
 
-<!-- cms-stats 602 2026-12-13T08:01:45Z -->
+<!-- cms-stats 608 2026-12-13T12:01:51Z -->
 
 <a id="featured"></a>
 
@@ -543,16 +543,16 @@ To keep GitHub server-side rendering (SSR) fast and prevent GitHub’s 512 KiB R
 
 | Category | Curated | New CMS | Total | Catalog |
 | --- | ---: | ---: | ---: | --- |
-| <a id="category-brand-products"></a>Brand & product visuals | 8 | 73 | **81** | [Open catalog →](categories/brand-products.md) |
-| <a id="category-posters-typography"></a>Posters & typography | 9 | 269 | **278** | [Open catalog →](categories/posters-typography.md) |
+| <a id="category-brand-products"></a>Brand & product visuals | 8 | 75 | **83** | [Open catalog →](categories/brand-products.md) |
+| <a id="category-posters-typography"></a>Posters & typography | 9 | 271 | **280** | [Open catalog →](categories/posters-typography.md) |
 | <a id="category-infographics"></a>Infographics | 8 | 15 | **23** | [Open catalog →](categories/infographics.md) |
 | <a id="category-interiors-architecture"></a>Interiors & architecture | 3 | 11 | **14** | [Open catalog →](categories/interiors-architecture.md) |
-| <a id="category-characters-consistency"></a>Characters & consistency | 26 | 135 | **161** | [Open catalog →](categories/characters-consistency.md) |
+| <a id="category-characters-consistency"></a>Characters & consistency | 26 | 137 | **163** | [Open catalog →](categories/characters-consistency.md) |
 | <a id="category-markup-edits"></a>Markup & targeted edits | 11 | 6 | **17** | [Open catalog →](categories/markup-edits.md) |
 | <a id="category-svg-design-assets"></a>SVG & design assets | 4 | 59 | **63** | [Open catalog →](categories/svg-design-assets.md) |
 | <a id="category-gif-animation"></a>GIF & animation | 89 | 5 | **94** | [Open catalog →](categories/gif-animation.md) |
 
-**[👉 Browse all 731 unique cases (paginated archive) →](docs/ALL_CASES.md)**
+**[👉 Browse all 737 unique cases (paginated archive) →](docs/ALL_CASES.md)**
 
 <a id="collection"></a>
 
@@ -562,49 +562,49 @@ All **15** curated copy-paste prompt recipes are indexed in [docs/FULL_PROMPTS.m
 
 <a id="cms-latest"></a>
 
-## 🆕 Recently added (602)
+## 🆕 Recently added (608)
 
 Automatically synced from Directus CMS (`content/cms-materials.json`). Images load directly from first-party R2 links without bloating Git; every entry has a standalone detail page under `cases/cms-*/`.
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-66634738/README.md"><img src="https://awesome.raphael.app/materials/855840d3-95a4-4505-9ee1-a9e74c98cdf2.jpg" alt="红裙回眸的艾达·王" width="360" /></a><br /><strong><a href="cases/cms-66634738/README.md">红裙回眸的艾达·王</a></strong><br /><sub>Posters &amp; typography · 2026-12-13 · @DeepBlueX0</sub><br /><sub>動漫遊戲女角色 × Semi-realistic 3D Character Art × Oriental Fantasy Aesthetics × Sculptural Pose Variations × Minimalist Luxury Editorial Typogr…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-5203a343/README.md"><img src="https://awesome.raphael.app/materials/a5c2f0ca-0170-42fb-baa7-beae96c230f9.jpg" alt="粉樱和服八重神子海报" width="360" /></a><br /><strong><a href="cases/cms-5203a343/README.md">粉樱和服八重神子海报</a></strong><br /><sub>Posters &amp; typography · 2026-12-13 · @DeepBlueX0</sub><br /><sub>動漫遊戲女角色 × Semi-realistic 3D Character Art × Oriental Fantasy Aesthetics × Sculptural Pose Variations × Minimalist Luxury Editorial Typogr…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-e4064cbe/README.md"><img src="https://awesome.raphael.app/materials/e668c1b5-9555-4b80-b9ad-5e04c147e71f.jpg" alt="长发女士的复古圣诞邮票" width="360" /></a><br /><strong><a href="cases/cms-e4064cbe/README.md">长发女士的复古圣诞邮票</a></strong><br /><sub>Brand &amp; product visuals · 2026-12-13 · @Goodmanprotocol</sub><br /><sub>VINTAGE CHRISTMAS POSTAGE STAMP PORTRAIT | 2027 HOLIDAY EDITION  Create a beautiful, nostalgic Christmas-themed vintage postage stamp ill…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-043b719f/README.md"><img src="https://awesome.raphael.app/materials/fb50d14a-92a2-4082-8fb8-2b0519876b0a.jpg" alt="伦敦圣诞市集复古海报" width="360" /></a><br /><strong><a href="cases/cms-043b719f/README.md">伦敦圣诞市集复古海报</a></strong><br /><sub>Posters &amp; typography · 2026-12-13 · @Naiknelofar788</sub><br /><sub>Create a beautifully detailed miniature Christmas world inspired by [PLACE NAME]. Feature its most recognisable landmark, famous location…</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-27e16cbf/README.md"><img src="https://awesome.raphael.app/materials/b37e88e8-c461-46b9-904d-6d736a15b08c.jpg" alt="紫铠持剑的雷电将军" width="360" /></a><br /><strong><a href="cases/cms-27e16cbf/README.md">紫铠持剑的雷电将军</a></strong><br /><sub>Posters &amp; typography · 2026-12-13 · @DeepBlueX0</sub><br /><sub>動漫遊戲女角色 × Semi-realistic 3D Character Art × Oriental Fantasy Aesthetics × Sculptural Pose Variations × Minimalist Luxury Editorial Typogr…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-61d1a8ad/README.md"><img src="https://awesome.raphael.app/materials/1e240fe1-fefe-4bc8-a907-4990be232cc7.jpg" alt="红袍端坐的波雅·汉库克" width="360" /></a><br /><strong><a href="cases/cms-61d1a8ad/README.md">红袍端坐的波雅·汉库克</a></strong><br /><sub>Posters &amp; typography · 2026-12-13 · @DeepBlueX0</sub><br /><sub>動漫遊戲女角色 × Semi-realistic 3D Character Art × Oriental Fantasy Aesthetics × Sculptural Pose Variations × Minimalist Luxury Editorial Typogr…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-3f1fbf4a/README.md"><img src="https://awesome.raphael.app/materials/1c38a9b6-4c12-421a-bab8-ce43bf33b4f5.jpg" alt="日本风景拍立得旅行手账" width="360" /></a><br /><strong><a href="cases/cms-3f1fbf4a/README.md">日本风景拍立得旅行手账</a></strong><br /><sub>Characters &amp; consistency · 2026-12-13 · @Naiknelofar788</sub><br /><sub>LITTLE MEMORIES FROM [CITY / COUNTRY / LANDMARK NAME]  Create a beautiful, richly detailed travel memory scrapbook collage celebrating [D…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-75f571e8/README.md"><img src="https://awesome.raphael.app/materials/15fb3486-46b1-447c-a793-cf5761420bd4.jpg" alt="纽约雪夜圣诞旅行海报" width="360" /></a><br /><strong><a href="cases/cms-75f571e8/README.md">纽约雪夜圣诞旅行海报</a></strong><br /><sub>Posters &amp; typography · 2026-12-13 · @Naiknelofar788</sub><br /><sub>Create a beautifully detailed miniature Christmas world inspired by [PLACE NAME]. Feature its most recognisable landmark, famous location…</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-357c8db7/README.md"><img src="https://awesome.raphael.app/materials/e7dfb3d4-488d-4907-babe-9a9a3ccc6f87.jpg" alt="米白翻领复古喷气时代制服" width="360" /></a><br /><strong><a href="cases/cms-357c8db7/README.md">米白翻领复古喷气时代制服</a></strong><br /><sub>Posters &amp; typography · 2026-12-13 · @DeepBlueX0</sub><br /><sub>成年東亞女性 × 空乘制服設計 × Aviation Aesthetics × iPhone 自然抓拍 × Minimalist Editorial Typography。  每張從不同年代、地域文化與航空美學中獨立抽取服裝原型，重新設計空乘制服。廓形、剪裁、衣裝組合、材質…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-da7c7ed3/README.md"><img src="https://awesome.raphael.app/materials/1885c1a2-8ea5-4ca3-bd98-64cc68ad7012.jpg" alt="执杖起舞的尤娜" width="360" /></a><br /><strong><a href="cases/cms-da7c7ed3/README.md">执杖起舞的尤娜</a></strong><br /><sub>Posters &amp; typography · 2026-12-13 · @DeepBlueX0</sub><br /><sub>動漫遊戲女角色 × Semi-realistic 3D Character Art × Oriental Fantasy Aesthetics × Sculptural Pose Variations × Minimalist Luxury Editorial Typogr…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-9c1614b3/README.md"><img src="https://awesome.raphael.app/materials/d25ee72b-91d8-4eec-94ba-20371671b15a.jpg" alt="黑外套男士的复古圣诞邮票" width="360" /></a><br /><strong><a href="cases/cms-9c1614b3/README.md">黑外套男士的复古圣诞邮票</a></strong><br /><sub>Brand &amp; product visuals · 2026-12-13 · @Goodmanprotocol</sub><br /><sub>VINTAGE CHRISTMAS POSTAGE STAMP PORTRAIT | 2027 HOLIDAY EDITION  Create a beautiful, nostalgic Christmas-themed vintage postage stamp ill…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-bdcaf0d4/README.md"><img src="https://awesome.raphael.app/materials/319d3db7-2840-453f-a602-6667bc16a8f0.jpg" alt="英国地标拍立得旅行手账" width="360" /></a><br /><strong><a href="cases/cms-bdcaf0d4/README.md">英国地标拍立得旅行手账</a></strong><br /><sub>Characters &amp; consistency · 2026-12-13 · @Naiknelofar788</sub><br /><sub>LITTLE MEMORIES FROM [CITY / COUNTRY / LANDMARK NAME]  Create a beautiful, richly detailed travel memory scrapbook collage celebrating [D…</sub></td>
 </tr>
 </table>
 
 | # | Added | Example | Category | Author | Original source |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-13 | [红裙回眸的艾达·王](cases/cms-66634738/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/855840d3-95a4-4505-9ee1-a9e74c98cdf2.jpg) |
-| 2 | 2026-12-13 | [粉樱和服八重神子海报](cases/cms-5203a343/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/a5c2f0ca-0170-42fb-baa7-beae96c230f9.jpg) |
-| 3 | 2026-12-13 | [紫铠持剑的雷电将军](cases/cms-27e16cbf/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/b37e88e8-c461-46b9-904d-6d736a15b08c.jpg) |
-| 4 | 2026-12-13 | [红袍端坐的波雅·汉库克](cases/cms-61d1a8ad/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/1e240fe1-fefe-4bc8-a907-4990be232cc7.jpg) |
-| 5 | 2026-12-13 | [米白翻领复古喷气时代制服](cases/cms-357c8db7/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129600870274986221) · [R2](https://awesome.raphael.app/materials/e7dfb3d4-488d-4907-babe-9a9a3ccc6f87.jpg) |
-| 6 | 2026-12-13 | [执杖起舞的尤娜](cases/cms-da7c7ed3/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/1885c1a2-8ea5-4ca3-bd98-64cc68ad7012.jpg) |
-| 7 | 2026-12-13 | [拉杆箱旁的藏蓝云岚制服](cases/cms-75d4099a/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129600870274986221) · [R2](https://awesome.raphael.app/materials/55d4da57-28d4-49c8-81c2-67c209b77cea.jpg) |
-| 8 | 2026-12-13 | [紫电环绕的雷电将军](cases/cms-396dd9d9/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/966ed06d-6f97-4056-a09d-8708a1b7ff0b.jpg) |
-| 9 | 2026-12-13 | [候机厅的金绣云锦制服](cases/cms-c7f8e933/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129600870274986221) · [R2](https://awesome.raphael.app/materials/5bff6511-ac93-40a9-af7a-5e13873e0df7.jpg) |
-| 10 | 2026-12-13 | [白蛇环绕的波雅·汉库克](cases/cms-3f367d90/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/d43ef374-03f8-4888-819e-f0a09c16ab1a.jpg) |
-| 11 | 2026-12-13 | [舷窗前的银蓝星翼制服](cases/cms-7ba6e54d/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129600870274986221) · [R2](https://awesome.raphael.app/materials/615d41a8-35f6-41e7-88b0-d9cbbc83992e.jpg) |
-| 12 | 2026-12-13 | [绿金莲纹纲手海报](cases/cms-408d1e69/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/1d349f82-f5f7-47ef-84d9-12aabbb00654.jpg) |
-| 13 | 2026-12-13 | [登机口的红金南洋花绣制服](cases/cms-9772ef45/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129600870274986221) · [R2](https://awesome.raphael.app/materials/ab72a7bf-0533-4e8b-ba34-6904e2dae72d.jpg) |
-| 14 | 2026-12-13 | [红金武装蒂法海报](cases/cms-04352f69/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/48873335-d919-4fa4-a3f6-a36af914980b.jpg) |
-| 15 | 2026-12-13 | [蓝金锦衣春丽海报](cases/cms-c74545ca/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/dce144a0-1913-4933-9464-5207ecd9b2d4.jpg) |
-| 16 | 2026-12-13 | [机舱内的藏蓝金边空乘制服](cases/cms-97693f23/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129600870274986221) · [R2](https://awesome.raphael.app/materials/0adf9728-85b8-4214-a6dd-86b79b469dd4.jpg) |
-| 17 | 2026-12-13 | [酒吧卡座里的内心独白](cases/cms-ce629c9e/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2122248306084761860) · [R2](https://awesome.raphael.app/materials/dc72e202-bfa9-4199-be0e-4cd4b4a07b67.jpg) |
-| 18 | 2026-12-13 | [溪石上端坐的洛神](cases/cms-53f47605/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2121230469882871858) · [R2](https://awesome.raphael.app/materials/5a5ba44b-3b50-4884-96f0-2c1797a7b1ca.jpg) |
-| 19 | 2026-12-13 | [积木桌旁的内心独白](cases/cms-74d587c7/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2122248306084761860) · [R2](https://awesome.raphael.app/materials/a3ec42bd-f17b-4a29-9392-665973a8a70f.jpg) |
-| 20 | 2026-12-13 | [远山前扶耳的洛神侧像](cases/cms-758b218d/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2121230469882871858) · [R2](https://awesome.raphael.app/materials/0afa36f0-5951-4790-9d03-9618757c298d.jpg) |
+| 1 | 2026-12-13 | [长发女士的复古圣诞邮票](cases/cms-e4064cbe/README.md) | Brand & product visuals | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [Post](https://x.com/Goodmanprotocol/status/2127984355532583405) · [R2](https://awesome.raphael.app/materials/e668c1b5-9555-4b80-b9ad-5e04c147e71f.jpg) |
+| 2 | 2026-12-13 | [伦敦圣诞市集复古海报](cases/cms-043b719f/README.md) | Posters & typography | [@Naiknelofar788](https://x.com/Naiknelofar788) | [Post](https://x.com/Naiknelofar788/status/2129790917641187490) · [R2](https://awesome.raphael.app/materials/fb50d14a-92a2-4082-8fb8-2b0519876b0a.jpg) |
+| 3 | 2026-12-13 | [日本风景拍立得旅行手账](cases/cms-3f1fbf4a/README.md) | Characters & consistency | [@Naiknelofar788](https://x.com/Naiknelofar788) | [Post](https://x.com/Naiknelofar788/status/2129458766630490500) · [R2](https://awesome.raphael.app/materials/1c38a9b6-4c12-421a-bab8-ce43bf33b4f5.jpg) |
+| 4 | 2026-12-13 | [纽约雪夜圣诞旅行海报](cases/cms-75f571e8/README.md) | Posters & typography | [@Naiknelofar788](https://x.com/Naiknelofar788) | [Post](https://x.com/Naiknelofar788/status/2129790917641187490) · [R2](https://awesome.raphael.app/materials/15fb3486-46b1-447c-a793-cf5761420bd4.jpg) |
+| 5 | 2026-12-13 | [黑外套男士的复古圣诞邮票](cases/cms-9c1614b3/README.md) | Brand & product visuals | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [Post](https://x.com/Goodmanprotocol/status/2127984355532583405) · [R2](https://awesome.raphael.app/materials/d25ee72b-91d8-4eec-94ba-20371671b15a.jpg) |
+| 6 | 2026-12-13 | [英国地标拍立得旅行手账](cases/cms-bdcaf0d4/README.md) | Characters & consistency | [@Naiknelofar788](https://x.com/Naiknelofar788) | [Post](https://x.com/Naiknelofar788/status/2129458766630490500) · [R2](https://awesome.raphael.app/materials/319d3db7-2840-453f-a602-6667bc16a8f0.jpg) |
+| 7 | 2026-12-13 | [红裙回眸的艾达·王](cases/cms-66634738/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/855840d3-95a4-4505-9ee1-a9e74c98cdf2.jpg) |
+| 8 | 2026-12-13 | [粉樱和服八重神子海报](cases/cms-5203a343/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/a5c2f0ca-0170-42fb-baa7-beae96c230f9.jpg) |
+| 9 | 2026-12-13 | [紫铠持剑的雷电将军](cases/cms-27e16cbf/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/b37e88e8-c461-46b9-904d-6d736a15b08c.jpg) |
+| 10 | 2026-12-13 | [红袍端坐的波雅·汉库克](cases/cms-61d1a8ad/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/1e240fe1-fefe-4bc8-a907-4990be232cc7.jpg) |
+| 11 | 2026-12-13 | [米白翻领复古喷气时代制服](cases/cms-357c8db7/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129600870274986221) · [R2](https://awesome.raphael.app/materials/e7dfb3d4-488d-4907-babe-9a9a3ccc6f87.jpg) |
+| 12 | 2026-12-13 | [执杖起舞的尤娜](cases/cms-da7c7ed3/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/1885c1a2-8ea5-4ca3-bd98-64cc68ad7012.jpg) |
+| 13 | 2026-12-13 | [拉杆箱旁的藏蓝云岚制服](cases/cms-75d4099a/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129600870274986221) · [R2](https://awesome.raphael.app/materials/55d4da57-28d4-49c8-81c2-67c209b77cea.jpg) |
+| 14 | 2026-12-13 | [紫电环绕的雷电将军](cases/cms-396dd9d9/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/966ed06d-6f97-4056-a09d-8708a1b7ff0b.jpg) |
+| 15 | 2026-12-13 | [候机厅的金绣云锦制服](cases/cms-c7f8e933/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129600870274986221) · [R2](https://awesome.raphael.app/materials/5bff6511-ac93-40a9-af7a-5e13873e0df7.jpg) |
+| 16 | 2026-12-13 | [白蛇环绕的波雅·汉库克](cases/cms-3f367d90/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/d43ef374-03f8-4888-819e-f0a09c16ab1a.jpg) |
+| 17 | 2026-12-13 | [舷窗前的银蓝星翼制服](cases/cms-7ba6e54d/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129600870274986221) · [R2](https://awesome.raphael.app/materials/615d41a8-35f6-41e7-88b0-d9cbbc83992e.jpg) |
+| 18 | 2026-12-13 | [绿金莲纹纲手海报](cases/cms-408d1e69/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/1d349f82-f5f7-47ef-84d9-12aabbb00654.jpg) |
+| 19 | 2026-12-13 | [登机口的红金南洋花绣制服](cases/cms-9772ef45/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129600870274986221) · [R2](https://awesome.raphael.app/materials/ab72a7bf-0533-4e8b-ba34-6904e2dae72d.jpg) |
+| 20 | 2026-12-13 | [红金武装蒂法海报](cases/cms-04352f69/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/48873335-d919-4fa4-a3f6-a36af914980b.jpg) |
 
-Showing the latest 20 of 602 synced CMS items. Browse the [complete paginated archive](docs/ALL_CASES.md) or raw JSON in [`content/cms-materials.json`](content/cms-materials.json).
+Showing the latest 20 of 608 synced CMS items. Browse the [complete paginated archive](docs/ALL_CASES.md) or raw JSON in [`content/cms-materials.json`](content/cms-materials.json).
 
 <a id="using"></a>
 
