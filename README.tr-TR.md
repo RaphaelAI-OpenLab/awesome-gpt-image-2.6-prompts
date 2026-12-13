@@ -58,7 +58,7 @@ Neden web sitesinde oluşturmalısınız?
 
 ## 🏷️ Kategoriye göre göz atın
 
-[Tümü (737)](README.md#all-cases) · [Afişler ve tipografi (280)](README.md#category-posters-typography) · [Karakterler ve tutarlılık (163)](README.md#category-characters-consistency) · [GIF ve animasyon (94)](README.md#category-gif-animation) · [Marka ve ürün görselleri (83)](README.md#category-brand-products) · [SVG ve tasarım varlıkları (63)](README.md#category-svg-design-assets) · [İnfografikler (23)](README.md#category-infographics) · [İşaretleme ve hedefli düzenlemeler (17)](README.md#category-markup-edits) · [İç mekân ve mimari (14)](README.md#category-interiors-architecture)
+[Tümü (740)](README.md#all-cases) · [Afişler ve tipografi (280)](README.md#category-posters-typography) · [Karakterler ve tutarlılık (166)](README.md#category-characters-consistency) · [GIF ve animasyon (94)](README.md#category-gif-animation) · [Marka ve ürün görselleri (83)](README.md#category-brand-products) · [SVG ve tasarım varlıkları (63)](README.md#category-svg-design-assets) · [İnfografikler (23)](README.md#category-infographics) · [İşaretleme ve hedefli düzenlemeler (17)](README.md#category-markup-edits) · [İç mekân ve mimari (14)](README.md#category-interiors-architecture)
 
 <a id="contents"></a>
 
@@ -154,12 +154,12 @@ curl https://api.openai.com/v1/images/generations \
 
 | **Ölçüt** | **Sayı** |
 | --- | --- |
-| 📝 Toplam istem | **735** |
+| 📝 Toplam istem | **738** |
 | ⭐ Öne çıkanlar | **12** |
-| 🗂️ CMS materyal sayısı | **608** |
-| 🔄 Son güncelleme | **2026-12-13 UTC 12:01:51** |
+| 🗂️ CMS materyal sayısı | **611** |
+| 🔄 Son güncelleme | **2026-12-13 UTC 13:28:40** |
 
-<!-- cms-stats 608 2026-12-13T12:01:51Z -->
+<!-- cms-stats 611 2026-12-13T13:28:40Z -->
 
 <a id="featured"></a>
 
@@ -537,12 +537,12 @@ Video önizlemeleri ilk sabit karedir; hareketi görmek için bağlantılı dosy
 
 ## 📋 Tüm örnekler
 
-Bu yerelleştirilmiş sürüm çevrilmiş genel bakışı, API hızlı başlangıcını, canlı istatistikleri ve öne çıkan tüm örnekleri içerir. Çevrilmemiş İngilizce istemlerin 14 dosyada tekrarlanmasını önlemek için aşağıdaki kategorilerden tüm 737 örneğe geçin veya yerelleştirilmiş web galerisini açın.
+Bu yerelleştirilmiş sürüm çevrilmiş genel bakışı, API hızlı başlangıcını, canlı istatistikleri ve öne çıkan tüm örnekleri içerir. Çevrilmemiş İngilizce istemlerin 14 dosyada tekrarlanmasını önlemek için aşağıdaki kategorilerden tüm 740 örneğe geçin veya yerelleştirilmiş web galerisini açın.
 
 | Kategori | Örnek sayısı | Örnekleri incele |
 | --- | ---: | --- |
 | Afişler ve tipografi | **280** | [İngilizce okuyun](README.md#category-posters-typography) |
-| Karakterler ve tutarlılık | **163** | [İngilizce okuyun](README.md#category-characters-consistency) |
+| Karakterler ve tutarlılık | **166** | [İngilizce okuyun](README.md#category-characters-consistency) |
 | GIF ve animasyon | **94** | [İngilizce okuyun](README.md#category-gif-animation) |
 | Marka ve ürün görselleri | **83** | [İngilizce okuyun](README.md#category-brand-products) |
 | SVG ve tasarım varlıkları | **63** | [İngilizce okuyun](README.md#category-svg-design-assets) |
@@ -550,15 +550,15 @@ Bu yerelleştirilmiş sürüm çevrilmiş genel bakışı, API hızlı başlang�
 | İşaretleme ve hedefli düzenlemeler | **17** | [İngilizce okuyun](README.md#category-markup-edits) |
 | İç mekân ve mimari | **14** | [İngilizce okuyun](README.md#category-interiors-architecture) |
 
-**[👉 İngilizce tam koleksiyonu görüntüle (tüm 737 örnek) →](README.md#all-cases)**
+**[👉 İngilizce tam koleksiyonu görüntüle (tüm 740 örnek) →](README.md#all-cases)**
 
 [Raphael Türkçe web galerisini aç ↗](https://raphael.app/tr/gpt-image-2-6-prompts?utm_source=github&utm_medium=repository&utm_campaign=gpt_image_2_6_launch&utm_content=localized_all_cases&utm_term=tr-TR)
 
 <a id="cms-latest"></a>
 
-## 🆕 Son eklenenler (608)
+## 🆕 Son eklenenler (611)
 
-[Son eklenenler (608) →](README.md#cms-latest)
+[Son eklenenler (611) →](README.md#cms-latest)
 
 <a id="using"></a>
 

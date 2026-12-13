@@ -25,7 +25,7 @@
 
 | 去重案例总数 | CMS 同步记录 | 最后同步（UTC） | 最后同步（北京时间） | 完整索引 |
 | ---: | ---: | --- | --- | --- |
-| **737** | **608** | `2026-12-13 12:01:51` | `2026-12-13 20:01:51` | [浏览全部 737 个案例 →](docs/ALL_CASES.zh-CN.md) |
+| **740** | **611** | `2026-12-13 13:28:40` | `2026-12-13 21:28:40` | [浏览全部 740 个案例 →](docs/ALL_CASES.zh-CN.md) |
 
 ---
 
@@ -58,7 +58,7 @@
 
 ## 🏷️ 按分类浏览
 
-[全部 (737)](#all-cases) · [海报与文字排版 (280)](#category-posters-typography) · [角色与一致性 (163)](#category-characters-consistency) · [GIF 与动画 (94)](#category-gif-animation) · [品牌与商品 (83)](#category-brand-products) · [SVG 与设计素材 (63)](#category-svg-design-assets) · [信息图 (23)](#category-infographics) · [标注与局部编辑 (17)](#category-markup-edits) · [室内与建筑 (14)](#category-interiors-architecture)
+[全部 (740)](#all-cases) · [海报与文字排版 (280)](#category-posters-typography) · [角色与一致性 (166)](#category-characters-consistency) · [GIF 与动画 (94)](#category-gif-animation) · [品牌与商品 (83)](#category-brand-products) · [SVG 与设计素材 (63)](#category-svg-design-assets) · [信息图 (23)](#category-infographics) · [标注与局部编辑 (17)](#category-markup-edits) · [室内与建筑 (14)](#category-interiors-architecture)
 
 <a id="contents"></a>
 
@@ -154,14 +154,14 @@ curl https://api.openai.com/v1/images/generations \
 
 | **指标** | **数量** |
 | --- | --- |
-| 📝 提示词总数 | **735** |
+| 📝 提示词总数 | **738** |
 | ⭐ 精选 | **12** |
-| 🗂️ CMS 素材总数 | **608** |
-| 🔄 最后更新 | **2026年12月13日星期日 UTC 12:01:51** |
-| 📚 去重案例总数 | **737**（158 精选 + 579 CMS 新增；29 条与精选同源合并） |
-| 📂 完整分页目录 | [全部 737 个案例（分页直出，&lt;=96 KB）](docs/ALL_CASES.zh-CN.md) · [按分类目录](#all-cases) |
+| 🗂️ CMS 素材总数 | **611** |
+| 🔄 最后更新 | **2026年12月13日星期日 UTC 13:28:40** |
+| 📚 去重案例总数 | **740**（158 精选 + 582 CMS 新增；29 条与精选同源合并） |
+| 📂 完整分页目录 | [全部 740 个案例（分页直出，&lt;=96 KB）](docs/ALL_CASES.zh-CN.md) · [按分类目录](#all-cases) |
 
-<!-- cms-stats 608 2026-12-13T12:01:51Z -->
+<!-- cms-stats 611 2026-12-13T13:28:40Z -->
 
 <a id="featured"></a>
 
@@ -547,12 +547,12 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 | <a id="category-posters-typography"></a>海报与文字排版 | 9 | 271 | **280** | [查看分类 →](categories/posters-typography.zh-CN.md) |
 | <a id="category-infographics"></a>信息图 | 8 | 15 | **23** | [查看分类 →](categories/infographics.zh-CN.md) |
 | <a id="category-interiors-architecture"></a>室内与建筑 | 3 | 11 | **14** | [查看分类 →](categories/interiors-architecture.zh-CN.md) |
-| <a id="category-characters-consistency"></a>角色与一致性 | 26 | 137 | **163** | [查看分类 →](categories/characters-consistency.zh-CN.md) |
+| <a id="category-characters-consistency"></a>角色与一致性 | 26 | 140 | **166** | [查看分类 →](categories/characters-consistency.zh-CN.md) |
 | <a id="category-markup-edits"></a>标注与局部编辑 | 11 | 6 | **17** | [查看分类 →](categories/markup-edits.zh-CN.md) |
 | <a id="category-svg-design-assets"></a>SVG 与设计素材 | 4 | 59 | **63** | [查看分类 →](categories/svg-design-assets.zh-CN.md) |
 | <a id="category-gif-animation"></a>GIF 与动画 | 89 | 5 | **94** | [查看分类 →](categories/gif-animation.zh-CN.md) |
 
-**[👉 浏览全部 737 个去重案例（完整分页目录）→](docs/ALL_CASES.zh-CN.md)**
+**[👉 浏览全部 740 个去重案例（完整分页目录）→](docs/ALL_CASES.zh-CN.md)**
 
 <a id="collection"></a>
 
@@ -562,49 +562,49 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 
 <a id="cms-latest"></a>
 
-## 🆕 最近收录 (608)
+## 🆕 最近收录 (611)
 
 由 GitHub Actions 从 Directus CMS 自动拉取至 `content/cms-materials.json`。图片均使用第一方 R2 外链加载不撑爆仓库，每条素材都在 `cases/cms-*/` 生成独立详情页。
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="cases/cms-4979ac75/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/d5b4014b-4d54-4fef-b027-52e2a342c40f.jpg" alt="红围巾女孩掀开飘雪礼盒" width="360" /></a><br /><strong><a href="cases/cms-4979ac75/README.zh-CN.md">红围巾女孩掀开飘雪礼盒</a></strong><br /><sub>角色与一致性 · 2026-12-13 · @DeepBlueX0</sub><br /><sub>動漫遊戲女角色 × 真人 Cosplay × 聖誕開箱 × 局部降雪 × 電影式生活抓拍。  抽取一位成年動漫遊戲女角色，像真人 Cosplayer 一樣還原她的標誌性髮型、頭飾或配件，以及原作的身高感、體態與整體比例，保留辨識度，不額外誇張。把原作代表色和服裝輪廓改寫成她…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-9172dc8d/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/eba91c2b-4bbf-4f73-881c-0f27d0cefc16.jpg" alt="紫发女孩的圣诞礼盒" width="360" /></a><br /><strong><a href="cases/cms-9172dc8d/README.zh-CN.md">紫发女孩的圣诞礼盒</a></strong><br /><sub>角色与一致性 · 2026-12-13 · @DeepBlueX0</sub><br /><sub>動漫遊戲女角色 × 真人 Cosplay × 聖誕開箱 × 局部降雪 × 電影式生活抓拍。  抽取一位成年動漫遊戲女角色，像真人 Cosplayer 一樣還原她的標誌性髮型、頭飾或配件，以及原作的身高感、體態與整體比例，保留辨識度，不額外誇張。把原作代表色和服裝輪廓改寫成她…</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="cases/cms-8b44c7bc/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/6c6bea03-c9e8-47e1-a1ea-f53e2b06fc68.jpg" alt="金缎带礼盒里的圣诞雪景" width="360" /></a><br /><strong><a href="cases/cms-8b44c7bc/README.zh-CN.md">金缎带礼盒里的圣诞雪景</a></strong><br /><sub>角色与一致性 · 2026-12-13 · @DeepBlueX0</sub><br /><sub>動漫遊戲女角色 × 真人 Cosplay × 聖誕開箱 × 局部降雪 × 電影式生活抓拍。  抽取一位成年動漫遊戲女角色，像真人 Cosplayer 一樣還原她的標誌性髮型、頭飾或配件，以及原作的身高感、體態與整體比例，保留辨識度，不額外誇張。把原作代表色和服裝輪廓改寫成她…</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-e4064cbe/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/e668c1b5-9555-4b80-b9ad-5e04c147e71f.jpg" alt="长发女士的复古圣诞邮票" width="360" /></a><br /><strong><a href="cases/cms-e4064cbe/README.zh-CN.md">长发女士的复古圣诞邮票</a></strong><br /><sub>品牌与商品 · 2026-12-13 · @Goodmanprotocol</sub><br /><sub>VINTAGE CHRISTMAS POSTAGE STAMP PORTRAIT | 2027 HOLIDAY EDITION  Create a beautiful, nostalgic Christmas-themed vintage postage stamp ill…</sub></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="cases/cms-043b719f/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/fb50d14a-92a2-4082-8fb8-2b0519876b0a.jpg" alt="伦敦圣诞市集复古海报" width="360" /></a><br /><strong><a href="cases/cms-043b719f/README.zh-CN.md">伦敦圣诞市集复古海报</a></strong><br /><sub>海报与文字排版 · 2026-12-13 · @Naiknelofar788</sub><br /><sub>Create a beautifully detailed miniature Christmas world inspired by [PLACE NAME]. Feature its most recognisable landmark, famous location…</sub></td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="cases/cms-3f1fbf4a/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/1c38a9b6-4c12-421a-bab8-ce43bf33b4f5.jpg" alt="日本风景拍立得旅行手账" width="360" /></a><br /><strong><a href="cases/cms-3f1fbf4a/README.zh-CN.md">日本风景拍立得旅行手账</a></strong><br /><sub>角色与一致性 · 2026-12-13 · @Naiknelofar788</sub><br /><sub>LITTLE MEMORIES FROM [CITY / COUNTRY / LANDMARK NAME]  Create a beautiful, richly detailed travel memory scrapbook collage celebrating [D…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-75f571e8/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/15fb3486-46b1-447c-a793-cf5761420bd4.jpg" alt="纽约雪夜圣诞旅行海报" width="360" /></a><br /><strong><a href="cases/cms-75f571e8/README.zh-CN.md">纽约雪夜圣诞旅行海报</a></strong><br /><sub>海报与文字排版 · 2026-12-13 · @Naiknelofar788</sub><br /><sub>Create a beautifully detailed miniature Christmas world inspired by [PLACE NAME]. Feature its most recognisable landmark, famous location…</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="cases/cms-9c1614b3/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/d25ee72b-91d8-4eec-94ba-20371671b15a.jpg" alt="黑外套男士的复古圣诞邮票" width="360" /></a><br /><strong><a href="cases/cms-9c1614b3/README.zh-CN.md">黑外套男士的复古圣诞邮票</a></strong><br /><sub>品牌与商品 · 2026-12-13 · @Goodmanprotocol</sub><br /><sub>VINTAGE CHRISTMAS POSTAGE STAMP PORTRAIT | 2027 HOLIDAY EDITION  Create a beautiful, nostalgic Christmas-themed vintage postage stamp ill…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-bdcaf0d4/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/319d3db7-2840-453f-a602-6667bc16a8f0.jpg" alt="英国地标拍立得旅行手账" width="360" /></a><br /><strong><a href="cases/cms-bdcaf0d4/README.zh-CN.md">英国地标拍立得旅行手账</a></strong><br /><sub>角色与一致性 · 2026-12-13 · @Naiknelofar788</sub><br /><sub>LITTLE MEMORIES FROM [CITY / COUNTRY / LANDMARK NAME]  Create a beautiful, richly detailed travel memory scrapbook collage celebrating [D…</sub></td>
 </tr>
 </table>
 
 | # | 收录日期 | 案例 | 分类 | 作者 | 原始来源 |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-13 | [长发女士的复古圣诞邮票](cases/cms-e4064cbe/README.zh-CN.md) | 品牌与商品 | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [原帖](https://x.com/Goodmanprotocol/status/2127984355532583405) · [R2](https://awesome.raphael.app/materials/e668c1b5-9555-4b80-b9ad-5e04c147e71f.jpg) |
-| 2 | 2026-12-13 | [伦敦圣诞市集复古海报](cases/cms-043b719f/README.zh-CN.md) | 海报与文字排版 | [@Naiknelofar788](https://x.com/Naiknelofar788) | [原帖](https://x.com/Naiknelofar788/status/2129790917641187490) · [R2](https://awesome.raphael.app/materials/fb50d14a-92a2-4082-8fb8-2b0519876b0a.jpg) |
-| 3 | 2026-12-13 | [日本风景拍立得旅行手账](cases/cms-3f1fbf4a/README.zh-CN.md) | 角色与一致性 | [@Naiknelofar788](https://x.com/Naiknelofar788) | [原帖](https://x.com/Naiknelofar788/status/2129458766630490500) · [R2](https://awesome.raphael.app/materials/1c38a9b6-4c12-421a-bab8-ce43bf33b4f5.jpg) |
-| 4 | 2026-12-13 | [纽约雪夜圣诞旅行海报](cases/cms-75f571e8/README.zh-CN.md) | 海报与文字排版 | [@Naiknelofar788](https://x.com/Naiknelofar788) | [原帖](https://x.com/Naiknelofar788/status/2129790917641187490) · [R2](https://awesome.raphael.app/materials/15fb3486-46b1-447c-a793-cf5761420bd4.jpg) |
-| 5 | 2026-12-13 | [黑外套男士的复古圣诞邮票](cases/cms-9c1614b3/README.zh-CN.md) | 品牌与商品 | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [原帖](https://x.com/Goodmanprotocol/status/2127984355532583405) · [R2](https://awesome.raphael.app/materials/d25ee72b-91d8-4eec-94ba-20371671b15a.jpg) |
-| 6 | 2026-12-13 | [英国地标拍立得旅行手账](cases/cms-bdcaf0d4/README.zh-CN.md) | 角色与一致性 | [@Naiknelofar788](https://x.com/Naiknelofar788) | [原帖](https://x.com/Naiknelofar788/status/2129458766630490500) · [R2](https://awesome.raphael.app/materials/319d3db7-2840-453f-a602-6667bc16a8f0.jpg) |
-| 7 | 2026-12-13 | [红裙回眸的艾达·王](cases/cms-66634738/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/855840d3-95a4-4505-9ee1-a9e74c98cdf2.jpg) |
-| 8 | 2026-12-13 | [粉樱和服八重神子海报](cases/cms-5203a343/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/a5c2f0ca-0170-42fb-baa7-beae96c230f9.jpg) |
-| 9 | 2026-12-13 | [紫铠持剑的雷电将军](cases/cms-27e16cbf/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/b37e88e8-c461-46b9-904d-6d736a15b08c.jpg) |
-| 10 | 2026-12-13 | [红袍端坐的波雅·汉库克](cases/cms-61d1a8ad/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/1e240fe1-fefe-4bc8-a907-4990be232cc7.jpg) |
-| 11 | 2026-12-13 | [米白翻领复古喷气时代制服](cases/cms-357c8db7/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129600870274986221) · [R2](https://awesome.raphael.app/materials/e7dfb3d4-488d-4907-babe-9a9a3ccc6f87.jpg) |
-| 12 | 2026-12-13 | [执杖起舞的尤娜](cases/cms-da7c7ed3/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/1885c1a2-8ea5-4ca3-bd98-64cc68ad7012.jpg) |
-| 13 | 2026-12-13 | [拉杆箱旁的藏蓝云岚制服](cases/cms-75d4099a/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129600870274986221) · [R2](https://awesome.raphael.app/materials/55d4da57-28d4-49c8-81c2-67c209b77cea.jpg) |
-| 14 | 2026-12-13 | [紫电环绕的雷电将军](cases/cms-396dd9d9/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/966ed06d-6f97-4056-a09d-8708a1b7ff0b.jpg) |
-| 15 | 2026-12-13 | [候机厅的金绣云锦制服](cases/cms-c7f8e933/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129600870274986221) · [R2](https://awesome.raphael.app/materials/5bff6511-ac93-40a9-af7a-5e13873e0df7.jpg) |
-| 16 | 2026-12-13 | [白蛇环绕的波雅·汉库克](cases/cms-3f367d90/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/d43ef374-03f8-4888-819e-f0a09c16ab1a.jpg) |
-| 17 | 2026-12-13 | [舷窗前的银蓝星翼制服](cases/cms-7ba6e54d/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129600870274986221) · [R2](https://awesome.raphael.app/materials/615d41a8-35f6-41e7-88b0-d9cbbc83992e.jpg) |
-| 18 | 2026-12-13 | [绿金莲纹纲手海报](cases/cms-408d1e69/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/1d349f82-f5f7-47ef-84d9-12aabbb00654.jpg) |
-| 19 | 2026-12-13 | [登机口的红金南洋花绣制服](cases/cms-9772ef45/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129600870274986221) · [R2](https://awesome.raphael.app/materials/ab72a7bf-0533-4e8b-ba34-6904e2dae72d.jpg) |
-| 20 | 2026-12-13 | [红金武装蒂法海报](cases/cms-04352f69/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/48873335-d919-4fa4-a3f6-a36af914980b.jpg) |
+| 1 | 2026-12-13 | [红围巾女孩掀开飘雪礼盒](cases/cms-4979ac75/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2131938797822804067) · [R2](https://awesome.raphael.app/materials/d5b4014b-4d54-4fef-b027-52e2a342c40f.jpg) |
+| 2 | 2026-12-13 | [紫发女孩的圣诞礼盒](cases/cms-9172dc8d/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2131938797822804067) · [R2](https://awesome.raphael.app/materials/eba91c2b-4bbf-4f73-881c-0f27d0cefc16.jpg) |
+| 3 | 2026-12-13 | [金缎带礼盒里的圣诞雪景](cases/cms-8b44c7bc/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2131938797822804067) · [R2](https://awesome.raphael.app/materials/6c6bea03-c9e8-47e1-a1ea-f53e2b06fc68.jpg) |
+| 4 | 2026-12-13 | [长发女士的复古圣诞邮票](cases/cms-e4064cbe/README.zh-CN.md) | 品牌与商品 | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [原帖](https://x.com/Goodmanprotocol/status/2127984355532583405) · [R2](https://awesome.raphael.app/materials/e668c1b5-9555-4b80-b9ad-5e04c147e71f.jpg) |
+| 5 | 2026-12-13 | [伦敦圣诞市集复古海报](cases/cms-043b719f/README.zh-CN.md) | 海报与文字排版 | [@Naiknelofar788](https://x.com/Naiknelofar788) | [原帖](https://x.com/Naiknelofar788/status/2129790917641187490) · [R2](https://awesome.raphael.app/materials/fb50d14a-92a2-4082-8fb8-2b0519876b0a.jpg) |
+| 6 | 2026-12-13 | [日本风景拍立得旅行手账](cases/cms-3f1fbf4a/README.zh-CN.md) | 角色与一致性 | [@Naiknelofar788](https://x.com/Naiknelofar788) | [原帖](https://x.com/Naiknelofar788/status/2129458766630490500) · [R2](https://awesome.raphael.app/materials/1c38a9b6-4c12-421a-bab8-ce43bf33b4f5.jpg) |
+| 7 | 2026-12-13 | [纽约雪夜圣诞旅行海报](cases/cms-75f571e8/README.zh-CN.md) | 海报与文字排版 | [@Naiknelofar788](https://x.com/Naiknelofar788) | [原帖](https://x.com/Naiknelofar788/status/2129790917641187490) · [R2](https://awesome.raphael.app/materials/15fb3486-46b1-447c-a793-cf5761420bd4.jpg) |
+| 8 | 2026-12-13 | [黑外套男士的复古圣诞邮票](cases/cms-9c1614b3/README.zh-CN.md) | 品牌与商品 | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [原帖](https://x.com/Goodmanprotocol/status/2127984355532583405) · [R2](https://awesome.raphael.app/materials/d25ee72b-91d8-4eec-94ba-20371671b15a.jpg) |
+| 9 | 2026-12-13 | [英国地标拍立得旅行手账](cases/cms-bdcaf0d4/README.zh-CN.md) | 角色与一致性 | [@Naiknelofar788](https://x.com/Naiknelofar788) | [原帖](https://x.com/Naiknelofar788/status/2129458766630490500) · [R2](https://awesome.raphael.app/materials/319d3db7-2840-453f-a602-6667bc16a8f0.jpg) |
+| 10 | 2026-12-13 | [红裙回眸的艾达·王](cases/cms-66634738/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/855840d3-95a4-4505-9ee1-a9e74c98cdf2.jpg) |
+| 11 | 2026-12-13 | [粉樱和服八重神子海报](cases/cms-5203a343/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/a5c2f0ca-0170-42fb-baa7-beae96c230f9.jpg) |
+| 12 | 2026-12-13 | [紫铠持剑的雷电将军](cases/cms-27e16cbf/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/b37e88e8-c461-46b9-904d-6d736a15b08c.jpg) |
+| 13 | 2026-12-13 | [红袍端坐的波雅·汉库克](cases/cms-61d1a8ad/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/1e240fe1-fefe-4bc8-a907-4990be232cc7.jpg) |
+| 14 | 2026-12-13 | [米白翻领复古喷气时代制服](cases/cms-357c8db7/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129600870274986221) · [R2](https://awesome.raphael.app/materials/e7dfb3d4-488d-4907-babe-9a9a3ccc6f87.jpg) |
+| 15 | 2026-12-13 | [执杖起舞的尤娜](cases/cms-da7c7ed3/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/1885c1a2-8ea5-4ca3-bd98-64cc68ad7012.jpg) |
+| 16 | 2026-12-13 | [拉杆箱旁的藏蓝云岚制服](cases/cms-75d4099a/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129600870274986221) · [R2](https://awesome.raphael.app/materials/55d4da57-28d4-49c8-81c2-67c209b77cea.jpg) |
+| 17 | 2026-12-13 | [紫电环绕的雷电将军](cases/cms-396dd9d9/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/966ed06d-6f97-4056-a09d-8708a1b7ff0b.jpg) |
+| 18 | 2026-12-13 | [候机厅的金绣云锦制服](cases/cms-c7f8e933/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129600870274986221) · [R2](https://awesome.raphael.app/materials/5bff6511-ac93-40a9-af7a-5e13873e0df7.jpg) |
+| 19 | 2026-12-13 | [白蛇环绕的波雅·汉库克](cases/cms-3f367d90/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129772558069506105) · [R2](https://awesome.raphael.app/materials/d43ef374-03f8-4888-819e-f0a09c16ab1a.jpg) |
+| 20 | 2026-12-13 | [舷窗前的银蓝星翼制服](cases/cms-7ba6e54d/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129600870274986221) · [R2](https://awesome.raphael.app/materials/615d41a8-35f6-41e7-88b0-d9cbbc83992e.jpg) |
 
-上方展示最新 20 / 608 条 CMS 同步素材；完整记录请查看[分页总索引](docs/ALL_CASES.zh-CN.md)或 [`content/cms-materials.json`](content/cms-materials.json)。
+上方展示最新 20 / 611 条 CMS 同步素材；完整记录请查看[分页总索引](docs/ALL_CASES.zh-CN.md)或 [`content/cms-materials.json`](content/cms-materials.json)。
 
 <a id="using"></a>
 
