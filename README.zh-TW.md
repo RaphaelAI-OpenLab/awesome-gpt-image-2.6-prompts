@@ -58,7 +58,7 @@
 
 ## 🏷️ 依分類瀏覽
 
-[全部 (749)](README.md#all-cases) · [海報與文字排版 (287)](README.md#category-posters-typography) · [角色與一致性 (166)](README.md#category-characters-consistency) · [GIF 與動畫 (94)](README.md#category-gif-animation) · [品牌與產品視覺 (85)](README.md#category-brand-products) · [SVG 與設計素材 (63)](README.md#category-svg-design-assets) · [資訊圖表 (23)](README.md#category-infographics) · [標註與局部編輯 (17)](README.md#category-markup-edits) · [室內設計與建築 (14)](README.md#category-interiors-architecture)
+[全部 (750)](README.md#all-cases) · [海報與文字排版 (287)](README.md#category-posters-typography) · [角色與一致性 (166)](README.md#category-characters-consistency) · [GIF 與動畫 (94)](README.md#category-gif-animation) · [品牌與產品視覺 (86)](README.md#category-brand-products) · [SVG 與設計素材 (63)](README.md#category-svg-design-assets) · [資訊圖表 (23)](README.md#category-infographics) · [標註與局部編輯 (17)](README.md#category-markup-edits) · [室內設計與建築 (14)](README.md#category-interiors-architecture)
 
 <a id="contents"></a>
 
@@ -154,12 +154,12 @@ curl https://api.openai.com/v1/images/generations \
 
 | **指標** | **數量** |
 | --- | --- |
-| 📝 提示詞總數 | **747** |
+| 📝 提示詞總數 | **748** |
 | ⭐ 精選 | **12** |
-| 🗂️ CMS 素材總數 | **620** |
-| 🔄 最後更新 | **2026年12月14日星期一 UTC 04:01:40** |
+| 🗂️ CMS 素材總數 | **621** |
+| 🔄 最後更新 | **2026年12月14日星期一 UTC 06:26:59** |
 
-<!-- cms-stats 620 2026-12-14T04:01:40Z -->
+<!-- cms-stats 621 2026-12-14T06:26:59Z -->
 
 <a id="featured"></a>
 
@@ -537,28 +537,28 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 
 ## 📋 所有案例
 
-本語言版本提供本地化簡介、API 速查、即時統計與全部精選案例。為避免在 14 個檔案中重複堆砌未翻譯的英文提示詞，請在下方依分類前往完整 749 個案例，或開啟本地化網頁圖庫。
+本語言版本提供本地化簡介、API 速查、即時統計與全部精選案例。為避免在 14 個檔案中重複堆砌未翻譯的英文提示詞，請在下方依分類前往完整 750 個案例，或開啟本地化網頁圖庫。
 
 | 分類 | 案例數 | 查看案例 |
 | --- | ---: | --- |
 | 海報與文字排版 | **287** | [閱讀英文版](README.md#category-posters-typography) |
 | 角色與一致性 | **166** | [閱讀英文版](README.md#category-characters-consistency) |
 | GIF 與動畫 | **94** | [閱讀英文版](README.md#category-gif-animation) |
-| 品牌與產品視覺 | **85** | [閱讀英文版](README.md#category-brand-products) |
+| 品牌與產品視覺 | **86** | [閱讀英文版](README.md#category-brand-products) |
 | SVG 與設計素材 | **63** | [閱讀英文版](README.md#category-svg-design-assets) |
 | 資訊圖表 | **23** | [閱讀英文版](README.md#category-infographics) |
 | 標註與局部編輯 | **17** | [閱讀英文版](README.md#category-markup-edits) |
 | 室內設計與建築 | **14** | [閱讀英文版](README.md#category-interiors-architecture) |
 
-**[👉 在英文主文件查看全部 749 個案例 →](README.md#all-cases)**
+**[👉 在英文主文件查看全部 750 個案例 →](README.md#all-cases)**
 
 [開啟 Raphael 繁體中文網頁圖庫 ↗](https://raphael.app/zh-Hant/gpt-image-2-6-prompts?utm_source=github&utm_medium=repository&utm_campaign=gpt_image_2_6_launch&utm_content=localized_all_cases&utm_term=zh-TW)
 
 <a id="cms-latest"></a>
 
-## 🆕 最近新增 (620)
+## 🆕 最近新增 (621)
 
-[最近新增 (620) →](README.md#cms-latest)
+[最近新增 (621) →](README.md#cms-latest)
 
 <a id="using"></a>
 

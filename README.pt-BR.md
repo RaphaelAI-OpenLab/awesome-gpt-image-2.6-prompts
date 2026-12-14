@@ -58,7 +58,7 @@ A geração gratuita usa o modo básico. Os créditos e planos exigidos pelos de
 
 ## 🏷️ Explorar por categoria
 
-[Todos (749)](README.md#all-cases) · [Pôsteres e tipografia (287)](README.md#category-posters-typography) · [Personagens e consistência (166)](README.md#category-characters-consistency) · [GIF e animação (94)](README.md#category-gif-animation) · [Imagens de marcas e produtos (85)](README.md#category-brand-products) · [SVG e recursos de design (63)](README.md#category-svg-design-assets) · [Infográficos (23)](README.md#category-infographics) · [Anotações e edições pontuais (17)](README.md#category-markup-edits) · [Interiores e arquitetura (14)](README.md#category-interiors-architecture)
+[Todos (750)](README.md#all-cases) · [Pôsteres e tipografia (287)](README.md#category-posters-typography) · [Personagens e consistência (166)](README.md#category-characters-consistency) · [GIF e animação (94)](README.md#category-gif-animation) · [Imagens de marcas e produtos (86)](README.md#category-brand-products) · [SVG e recursos de design (63)](README.md#category-svg-design-assets) · [Infográficos (23)](README.md#category-infographics) · [Anotações e edições pontuais (17)](README.md#category-markup-edits) · [Interiores e arquitetura (14)](README.md#category-interiors-architecture)
 
 <a id="contents"></a>
 
@@ -154,12 +154,12 @@ curl https://api.openai.com/v1/images/generations \
 
 | **Métrica** | **Quantidade** |
 | --- | --- |
-| 📝 Total de prompts | **747** |
+| 📝 Total de prompts | **748** |
 | ⭐ Destaques | **12** |
-| 🗂️ Materiais no CMS | **620** |
-| 🔄 Última atualização | **2026-12-14 UTC 04:01:40** |
+| 🗂️ Materiais no CMS | **621** |
+| 🔄 Última atualização | **2026-12-14 UTC 06:26:59** |
 
-<!-- cms-stats 620 2026-12-14T04:01:40Z -->
+<!-- cms-stats 621 2026-12-14T06:26:59Z -->
 
 <a id="featured"></a>
 
@@ -537,28 +537,28 @@ As prévias de vídeo mostram o primeiro quadro; abra o arquivo vinculado para v
 
 ## 📋 Todos os casos
 
-Esta edição localizada inclui a visão geral traduzida, o início rápido da API, estatísticas em tempo real e todos os casos em destaque. Para evitar duplicar prompts em inglês sem tradução em 14 arquivos, navegue pelo índice completo de 749 casos por categoria abaixo ou abra a galeria web localizada.
+Esta edição localizada inclui a visão geral traduzida, o início rápido da API, estatísticas em tempo real e todos os casos em destaque. Para evitar duplicar prompts em inglês sem tradução em 14 arquivos, navegue pelo índice completo de 750 casos por categoria abaixo ou abra a galeria web localizada.
 
 | Categoria | Casos | Explorar exemplos |
 | --- | ---: | --- |
 | Pôsteres e tipografia | **287** | [Ler em inglês](README.md#category-posters-typography) |
 | Personagens e consistência | **166** | [Ler em inglês](README.md#category-characters-consistency) |
 | GIF e animação | **94** | [Ler em inglês](README.md#category-gif-animation) |
-| Imagens de marcas e produtos | **85** | [Ler em inglês](README.md#category-brand-products) |
+| Imagens de marcas e produtos | **86** | [Ler em inglês](README.md#category-brand-products) |
 | SVG e recursos de design | **63** | [Ler em inglês](README.md#category-svg-design-assets) |
 | Infográficos | **23** | [Ler em inglês](README.md#category-infographics) |
 | Anotações e edições pontuais | **17** | [Ler em inglês](README.md#category-markup-edits) |
 | Interiores e arquitetura | **14** | [Ler em inglês](README.md#category-interiors-architecture) |
 
-**[👉 Ver a coleção completa em inglês (todos os 749 casos) →](README.md#all-cases)**
+**[👉 Ver a coleção completa em inglês (todos os 750 casos) →](README.md#all-cases)**
 
 [Abrir a galeria web Raphael em português ↗](https://raphael.app/pt/gpt-image-2-6-prompts?utm_source=github&utm_medium=repository&utm_campaign=gpt_image_2_6_launch&utm_content=localized_all_cases&utm_term=pt-BR)
 
 <a id="cms-latest"></a>
 
-## 🆕 Adicionado recentemente (620)
+## 🆕 Adicionado recentemente (621)
 
-[Adicionado recentemente (620) →](README.md#cms-latest)
+[Adicionado recentemente (621) →](README.md#cms-latest)
 
 <a id="using"></a>
 
