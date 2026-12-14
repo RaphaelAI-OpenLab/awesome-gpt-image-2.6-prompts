@@ -25,7 +25,7 @@
 
 | Unique cases | CMS synced rows | Last sync (UTC) | Last sync (UTC+8) | Full archive |
 | ---: | ---: | --- | --- | --- |
-| **769** | **640** | `2026-12-14 16:01:58` | `2026-12-15 00:01:58` | [Browse all 769 cases →](docs/ALL_CASES.md) |
+| **788** | **659** | `2026-12-14 20:01:51` | `2026-12-15 04:01:51` | [Browse all 788 cases →](docs/ALL_CASES.md) |
 
 ---
 
@@ -58,7 +58,7 @@ Free generation uses the basic mode. Other models have their own credit and plan
 
 ## 🏷️ Browse by category
 
-[All (769)](#all-cases) · [Posters & typography (292)](#category-posters-typography) · [Characters & consistency (179)](#category-characters-consistency) · [GIF & animation (94)](#category-gif-animation) · [Brand & product visuals (86)](#category-brand-products) · [SVG & design assets (64)](#category-svg-design-assets) · [Infographics (23)](#category-infographics) · [Markup & targeted edits (17)](#category-markup-edits) · [Interiors & architecture (14)](#category-interiors-architecture)
+[All (788)](#all-cases) · [Posters & typography (306)](#category-posters-typography) · [Characters & consistency (179)](#category-characters-consistency) · [GIF & animation (94)](#category-gif-animation) · [Brand & product visuals (90)](#category-brand-products) · [SVG & design assets (65)](#category-svg-design-assets) · [Infographics (23)](#category-infographics) · [Markup & targeted edits (17)](#category-markup-edits) · [Interiors & architecture (14)](#category-interiors-architecture)
 
 <a id="contents"></a>
 
@@ -154,14 +154,14 @@ curl https://api.openai.com/v1/images/generations \
 
 | **Metric** | **Count** |
 | --- | --- |
-| 📝 Total prompts | **767** |
+| 📝 Total prompts | **786** |
 | ⭐ Featured | **12** |
-| 🗂️ CMS materials | **640** |
-| 🔄 Last updated | **2026-12-14 UTC 16:01:58** |
-| 📚 Total unique cases | **769** (158 curated + 611 new CMS; 29 matched curated) |
-| 📂 Complete archive | [All 769 cases (paginated, &lt;=96 KB)](docs/ALL_CASES.md) · [By category](#all-cases) |
+| 🗂️ CMS materials | **659** |
+| 🔄 Last updated | **2026-12-14 UTC 20:01:51** |
+| 📚 Total unique cases | **788** (158 curated + 630 new CMS; 29 matched curated) |
+| 📂 Complete archive | [All 788 cases (paginated, &lt;=96 KB)](docs/ALL_CASES.md) · [By category](#all-cases) |
 
-<!-- cms-stats 640 2026-12-14T16:01:58Z -->
+<!-- cms-stats 659 2026-12-14T20:01:51Z -->
 
 <a id="featured"></a>
 
@@ -543,16 +543,16 @@ To keep GitHub server-side rendering (SSR) fast and prevent GitHub’s 512 KiB R
 
 | Category | Curated | New CMS | Total | Catalog |
 | --- | ---: | ---: | ---: | --- |
-| <a id="category-brand-products"></a>Brand & product visuals | 8 | 78 | **86** | [Open catalog →](categories/brand-products.md) |
-| <a id="category-posters-typography"></a>Posters & typography | 9 | 283 | **292** | [Open catalog →](categories/posters-typography.md) |
+| <a id="category-brand-products"></a>Brand & product visuals | 8 | 82 | **90** | [Open catalog →](categories/brand-products.md) |
+| <a id="category-posters-typography"></a>Posters & typography | 9 | 297 | **306** | [Open catalog →](categories/posters-typography.md) |
 | <a id="category-infographics"></a>Infographics | 8 | 15 | **23** | [Open catalog →](categories/infographics.md) |
 | <a id="category-interiors-architecture"></a>Interiors & architecture | 3 | 11 | **14** | [Open catalog →](categories/interiors-architecture.md) |
 | <a id="category-characters-consistency"></a>Characters & consistency | 26 | 153 | **179** | [Open catalog →](categories/characters-consistency.md) |
 | <a id="category-markup-edits"></a>Markup & targeted edits | 11 | 6 | **17** | [Open catalog →](categories/markup-edits.md) |
-| <a id="category-svg-design-assets"></a>SVG & design assets | 4 | 60 | **64** | [Open catalog →](categories/svg-design-assets.md) |
+| <a id="category-svg-design-assets"></a>SVG & design assets | 4 | 61 | **65** | [Open catalog →](categories/svg-design-assets.md) |
 | <a id="category-gif-animation"></a>GIF & animation | 89 | 5 | **94** | [Open catalog →](categories/gif-animation.md) |
 
-**[👉 Browse all 769 unique cases (paginated archive) →](docs/ALL_CASES.md)**
+**[👉 Browse all 788 unique cases (paginated archive) →](docs/ALL_CASES.md)**
 
 <a id="collection"></a>
 
@@ -562,49 +562,49 @@ All **15** curated copy-paste prompt recipes are indexed in [docs/FULL_PROMPTS.m
 
 <a id="cms-latest"></a>
 
-## 🆕 Recently added (640)
+## 🆕 Recently added (659)
 
 Automatically synced from Directus CMS (`content/cms-materials.json`). Images load directly from first-party R2 links without bloating Git; every entry has a standalone detail page under `cases/cms-*/`.
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-61dbae67/README.md"><img src="https://awesome.raphael.app/materials/8d9dfa50-c977-48fd-8eb8-ee95d82e3d9d.jpg" alt="伦敦塔桥现代主义旅行海报" width="360" /></a><br /><strong><a href="cases/cms-61dbae67/README.md">伦敦塔桥现代主义旅行海报</a></strong><br /><sub>Posters &amp; typography · 2026-12-14 · @Ziha_ai</sub><br /><sub>Create a sophisticated collectible travel poster celebrating [CITY], featuring [LANDMARK] as the single dominant architectural subject.…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-9f44ee49/README.md"><img src="https://awesome.raphael.app/materials/d9b08505-da35-4a2d-82fd-d22063114931.jpg" alt="罗马斗兽场现代主义旅行海报" width="360" /></a><br /><strong><a href="cases/cms-9f44ee49/README.md">罗马斗兽场现代主义旅行海报</a></strong><br /><sub>Posters &amp; typography · 2026-12-14 · @Ziha_ai</sub><br /><sub>Create a sophisticated collectible travel poster celebrating [CITY], featuring [LANDMARK] as the single dominant architectural subject.…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-7b23bf4b/README.md"><img src="https://awesome.raphael.app/materials/b0e3ef60-d3fd-4d32-a277-7110437758c7.jpg" alt="折纸角色海报·蓝裙与拱廊" width="360" /></a><br /><strong><a href="cases/cms-7b23bf4b/README.md">折纸角色海报·蓝裙与拱廊</a></strong><br /><sub>Posters &amp; typography · 2026-12-14 · @DeepBlueX0</sub><br /><sub>動漫遊戲女角色 × Paper Engineering × 空間摺疊 × 極簡海報。  隨機抽取不同成年角色，讓紙張的摺痕同時構成人物衣裝與原作世界的空間結構。  9:16，獨立單圖。  左下深藍小圓點，後接白色極細體 DeepBlue。  n=10</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-5354704d/README.md"><img src="https://awesome.raphael.app/materials/883ae6cc-b4b2-403e-ab64-38083e6a2fe7.jpg" alt="折纸角色海报·浅紫长衣" width="360" /></a><br /><strong><a href="cases/cms-5354704d/README.md">折纸角色海报·浅紫长衣</a></strong><br /><sub>Posters &amp; typography · 2026-12-14 · @DeepBlueX0</sub><br /><sub>動漫遊戲女角色 × Paper Engineering × 空間摺疊 × 極簡海報。  隨機抽取不同成年角色，讓紙張的摺痕同時構成人物衣裝與原作世界的空間結構。  9:16，獨立單圖。  左下深藍小圓點，後接白色極細體 DeepBlue。  n=10</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-5c5294e1/README.md"><img src="https://awesome.raphael.app/materials/51533f2e-4317-4ee1-af82-fccbec95fa4b.jpg" alt="雪团与毛线手套的暖意海报" width="360" /></a><br /><strong><a href="cases/cms-5c5294e1/README.md">雪团与毛线手套的暖意海报</a></strong><br /><sub>Posters &amp; typography · 2026-12-14 · @Alyssa4aicreate</sub><br /><sub>Create a 9:16 vertical conceptual art poster titled &quot;STILL WARM&quot;, combining surreal still-life photography with vintage editorial typogra…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-a5b4a3a2/README.md"><img src="https://awesome.raphael.app/materials/3fd40de2-f30f-4d5b-99fc-ce51c9c9ab44.jpg" alt="朱红轨迹的几何麒麟" width="360" /></a><br /><strong><a href="cases/cms-a5b4a3a2/README.md">朱红轨迹的几何麒麟</a></strong><br /><sub>Characters &amp; consistency · 2026-12-14 · @Andy4aicreate</sub><br /><sub>线性几何插画 × 构成主义角色符号 × 极简童趣图形。  主体是麒麟（中国神兽），保留最核心的轮廓与物种特征：龙首、鹿角、鳞身、牛尾与祥云踏足，将其转译为线性几何插画 × 构成主义角色符号 × 极简童趣图形 × 现代视觉识别系统。  将主体高度概括为圆形、弧线、直线、三角形…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-7328ea7e/README.md"><img src="https://awesome.raphael.app/materials/9f0b9db3-368a-40da-9998-f271546cb276.jpg" alt="折纸角色海报·青绿浪形" width="360" /></a><br /><strong><a href="cases/cms-7328ea7e/README.md">折纸角色海报·青绿浪形</a></strong><br /><sub>Posters &amp; typography · 2026-12-14 · @DeepBlueX0</sub><br /><sub>動漫遊戲女角色 × Paper Engineering × 空間摺疊 × 極簡海報。  隨機抽取不同成年角色，讓紙張的摺痕同時構成人物衣裝與原作世界的空間結構。  9:16，獨立單圖。  左下深藍小圓點，後接白色極細體 DeepBlue。  n=10</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-1ae683cd/README.md"><img src="https://awesome.raphael.app/materials/2bcc48d5-cc54-4869-9a2e-2b7e01e369ec.jpg" alt="折纸角色海报·清冷山林" width="360" /></a><br /><strong><a href="cases/cms-1ae683cd/README.md">折纸角色海报·清冷山林</a></strong><br /><sub>Posters &amp; typography · 2026-12-14 · @DeepBlueX0</sub><br /><sub>動漫遊戲女角色 × Paper Engineering × 空間摺疊 × 極簡海報。  隨機抽取不同成年角色，讓紙張的摺痕同時構成人物衣裝與原作世界的空間結構。  9:16，獨立單圖。  左下深藍小圓點，後接白色極細體 DeepBlue。  n=10</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-b5a6dd96/README.md"><img src="https://awesome.raphael.app/materials/665dccad-9660-4324-8a45-3c4676f818d0.jpg" alt="伊斯坦布尔复古渡轮海报" width="360" /></a><br /><strong><a href="cases/cms-b5a6dd96/README.md">伊斯坦布尔复古渡轮海报</a></strong><br /><sub>Posters &amp; typography · 2026-12-14 · @Alyssa4aicreate</sub><br /><sub>VINTAGE CITYSCAPE ILLUSTRATION | UNIVERSAL TRAVEL POSTER.  Create a distinctive, handcrafted vintage travel poster celebrating Istanbul,…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-f85e5962/README.md"><img src="https://awesome.raphael.app/materials/e9c26520-3d58-4a1e-86cc-73b3b53e817b.jpg" alt="冰箱门上的微缩人物" width="360" /></a><br /><strong><a href="cases/cms-f85e5962/README.md">冰箱门上的微缩人物</a></strong><br /><sub>Characters &amp; consistency · 2026-12-14 · @Fujimoto_hina</sub><br /><sub>{   &quot;prompt&quot;: &quot;Create a spectacular vertical 9:16 hyper-realistic surreal miniature world inside a luxurious modern kitchen. Show multipl…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-b88b04a3/README.md"><img src="https://awesome.raphael.app/materials/d985ffa4-80fc-489a-bdf4-5e899c759a74.jpg" alt="折纸角色海报·暮色高架" width="360" /></a><br /><strong><a href="cases/cms-b88b04a3/README.md">折纸角色海报·暮色高架</a></strong><br /><sub>Posters &amp; typography · 2026-12-14 · @DeepBlueX0</sub><br /><sub>動漫遊戲女角色 × Paper Engineering × 空間摺疊 × 極簡海報。  隨機抽取不同成年角色，讓紙張的摺痕同時構成人物衣裝與原作世界的空間結構。  9:16，獨立單圖。  左下深藍小圓點，後接白色極細體 DeepBlue。  n=10</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-ea882b9a/README.md"><img src="https://awesome.raphael.app/materials/c74061e4-4baa-4e8a-aa5e-7553bd789efe.jpg" alt="折纸角色海报·粉衣与飞檐" width="360" /></a><br /><strong><a href="cases/cms-ea882b9a/README.md">折纸角色海报·粉衣与飞檐</a></strong><br /><sub>Posters &amp; typography · 2026-12-14 · @DeepBlueX0</sub><br /><sub>動漫遊戲女角色 × Paper Engineering × 空間摺疊 × 極簡海報。  隨機抽取不同成年角色，讓紙張的摺痕同時構成人物衣裝與原作世界的空間結構。  9:16，獨立單圖。  左下深藍小圓點，後接白色極細體 DeepBlue。  n=10</sub></td>
 </tr>
 </table>
 
 | # | Added | Example | Category | Author | Original source |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-14 | [伦敦塔桥现代主义旅行海报](cases/cms-61dbae67/README.md) | Posters & typography | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2131729953397834055) · [R2](https://awesome.raphael.app/materials/8d9dfa50-c977-48fd-8eb8-ee95d82e3d9d.jpg) |
-| 2 | 2026-12-14 | [罗马斗兽场现代主义旅行海报](cases/cms-9f44ee49/README.md) | Posters & typography | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2131729953397834055) · [R2](https://awesome.raphael.app/materials/d9b08505-da35-4a2d-82fd-d22063114931.jpg) |
-| 3 | 2026-12-14 | [雪团与毛线手套的暖意海报](cases/cms-5c5294e1/README.md) | Posters & typography | [@Alyssa4aicreate](https://x.com/Alyssa4aicreate) | [Post](https://x.com/Alyssa4aicreate/status/2131181395523358921) · [R2](https://awesome.raphael.app/materials/51533f2e-4317-4ee1-af82-fccbec95fa4b.jpg) |
-| 4 | 2026-12-14 | [朱红轨迹的几何麒麟](cases/cms-a5b4a3a2/README.md) | Characters & consistency | [@Andy4aicreate](https://x.com/Andy4aicreate) | [Post](https://x.com/Andy4aicreate/status/2131500516353991014) · [R2](https://awesome.raphael.app/materials/3fd40de2-f30f-4d5b-99fc-ce51c9c9ab44.jpg) |
-| 5 | 2026-12-14 | [伊斯坦布尔复古渡轮海报](cases/cms-b5a6dd96/README.md) | Posters & typography | [@Alyssa4aicreate](https://x.com/Alyssa4aicreate) | [Post](https://x.com/Alyssa4aicreate/status/2131546099340955935) · [R2](https://awesome.raphael.app/materials/665dccad-9660-4324-8a45-3c4676f818d0.jpg) |
-| 6 | 2026-12-14 | [冰箱门上的微缩人物](cases/cms-f85e5962/README.md) | Characters & consistency | [@Fujimoto_hina](https://x.com/Fujimoto_hina) | [Post](https://x.com/Fujimoto_hina/status/2131664247692329389) · [R2](https://awesome.raphael.app/materials/e9c26520-3d58-4a1e-86cc-73b3b53e817b.jpg) |
-| 7 | 2026-12-14 | [巴黎铁塔现代主义旅行海报](cases/cms-54512b9e/README.md) | Posters & typography | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2131729953397834055) · [R2](https://awesome.raphael.app/materials/c7b64c54-21a9-46b1-8375-6cbc6fc1a5d6.jpg) |
-| 8 | 2026-12-14 | [四位数学家的黑白徽章](cases/cms-1de744d8/README.md) | SVG & design assets | [@Gdgtify](https://x.com/Gdgtify) | [Post](https://x.com/Gdgtify/status/2131667879271559437) · [R2](https://awesome.raphael.app/materials/bff8d84c-5d6a-418c-99ff-0a67b2b0eb16.jpg) |
-| 9 | 2026-12-14 | [洛可可纸雕·灰阶尽头的金发少女](cases/cms-3a42bc49/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132116122682212571) · [R2](https://awesome.raphael.app/materials/7bc54206-c6ac-4a49-8c48-26981d23f8f3.jpg) |
-| 10 | 2026-12-14 | [蓝披风与长剑的铠甲骑士](cases/cms-a346e8bc/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132322229224702464) · [R2](https://awesome.raphael.app/materials/88b451e3-f239-4c4b-a50e-00583026e339.jpg) |
-| 11 | 2026-12-14 | [洛可可纸雕·帘后的海上晚霞](cases/cms-777b05b7/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132116122682212571) · [R2](https://awesome.raphael.app/materials/3c664844-561f-4476-bb3d-9eb7b7e3933a.jpg) |
-| 12 | 2026-12-14 | [洛可可纸雕·枯枝前的绿裙少女](cases/cms-80d9ee77/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132116122682212571) · [R2](https://awesome.raphael.app/materials/2c466e5b-601b-40b7-a6c7-d0077860b160.jpg) |
-| 13 | 2026-12-14 | [触碰全息界面的银发军官](cases/cms-8fddb683/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132322229224702464) · [R2](https://awesome.raphael.app/materials/f5ac021e-df38-4e41-918e-85349eac8a2b.jpg) |
-| 14 | 2026-12-14 | [洛可可纸雕·飞鸟与掀幕人](cases/cms-31ebcff5/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132116122682212571) · [R2](https://awesome.raphael.app/materials/0fd667b0-daf9-4ed8-970b-9c1cf6f8a1e0.jpg) |
-| 15 | 2026-12-14 | [紫裙持杖的低多边形魔女](cases/cms-fe1a3b87/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132322229224702464) · [R2](https://awesome.raphael.app/materials/296efc66-fa6c-4598-b7ac-e3107620981b.jpg) |
-| 16 | 2026-12-14 | [洛可可纸雕·夜幕下的持杖少女](cases/cms-7eee3e4e/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132116122682212571) · [R2](https://awesome.raphael.app/materials/cc631465-8211-4041-bc64-4ffdfb82e2e3.jpg) |
-| 17 | 2026-12-14 | [俯身的银发机械战士](cases/cms-d8638b1d/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132322229224702464) · [R2](https://awesome.raphael.app/materials/42aec5a6-e4d0-4222-bd04-7eb6526a7f94.jpg) |
-| 18 | 2026-12-14 | [洛可可纸雕·水庭里的一朵红花](cases/cms-65e1b0d9/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132116122682212571) · [R2](https://awesome.raphael.app/materials/f280f640-fa24-4128-becd-cf9da1c6b326.jpg) |
-| 19 | 2026-12-14 | [绯色裙甲的线框剑士](cases/cms-f8a0a7b4/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132322229224702464) · [R2](https://awesome.raphael.app/materials/699fe431-b329-4f78-b80d-ed1d43c73352.jpg) |
-| 20 | 2026-12-14 | [日式脂质体美容精华广告（Nano Banana 3）](cases/cms-c0f29291/README.md) | Brand & product visuals | [@tas_buppan](https://x.com/tas_buppan) | [Post](https://x.com/tas_buppan/status/2130676710354059674) · [R2](https://awesome.raphael.app/materials/dc4813fd-5692-40f6-b7c1-46746fe85028.jpg) |
+| 1 | 2026-12-14 | [折纸角色海报·蓝裙与拱廊](cases/cms-7b23bf4b/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2127697732022464562) · [R2](https://awesome.raphael.app/materials/b0e3ef60-d3fd-4d32-a277-7110437758c7.jpg) |
+| 2 | 2026-12-14 | [折纸角色海报·浅紫长衣](cases/cms-5354704d/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2127697732022464562) · [R2](https://awesome.raphael.app/materials/883ae6cc-b4b2-403e-ab64-38083e6a2fe7.jpg) |
+| 3 | 2026-12-14 | [折纸角色海报·青绿浪形](cases/cms-7328ea7e/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2127697732022464562) · [R2](https://awesome.raphael.app/materials/9f0b9db3-368a-40da-9998-f271546cb276.jpg) |
+| 4 | 2026-12-14 | [折纸角色海报·清冷山林](cases/cms-1ae683cd/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2127697732022464562) · [R2](https://awesome.raphael.app/materials/2bcc48d5-cc54-4869-9a2e-2b7e01e369ec.jpg) |
+| 5 | 2026-12-14 | [折纸角色海报·暮色高架](cases/cms-b88b04a3/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2127697732022464562) · [R2](https://awesome.raphael.app/materials/d985ffa4-80fc-489a-bdf4-5e899c759a74.jpg) |
+| 6 | 2026-12-14 | [折纸角色海报·粉衣与飞檐](cases/cms-ea882b9a/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2127697732022464562) · [R2](https://awesome.raphael.app/materials/c74061e4-4baa-4e8a-aa5e-7553bd789efe.jpg) |
+| 7 | 2026-12-14 | [折纸角色海报·米白披风](cases/cms-444c37e6/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2127697732022464562) · [R2](https://awesome.raphael.app/materials/b57dd1b2-d5b7-49f6-bcc3-1bcfc1f89dd1.jpg) |
+| 8 | 2026-12-14 | [折纸角色海报·红墙与夜巷](cases/cms-2f05cc5d/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2127697732022464562) · [R2](https://awesome.raphael.app/materials/f1c47398-f78c-4934-9aed-cd848ed3d52a.jpg) |
+| 9 | 2026-12-14 | [折纸角色海报·紫裙与拱门](cases/cms-744d4ae6/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2127697732022464562) · [R2](https://awesome.raphael.app/materials/1bfca04d-7282-4f5f-9f33-71c38c12d2f7.jpg) |
+| 10 | 2026-12-14 | [折纸角色海报·蓝衣与折角](cases/cms-d38c8f91/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2127697732022464562) · [R2](https://awesome.raphael.app/materials/b020a446-8a27-4ac2-80c5-27c5b02c30f9.jpg) |
+| 11 | 2026-12-14 | [阳光少女搪胶收藏卡](cases/cms-299e666a/README.md) | Posters & typography | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2130228257241096650) · [R2](https://awesome.raphael.app/materials/ddcf9239-03e1-4535-a211-33300017581e.jpg) |
+| 12 | 2026-12-14 | [夜街闪光灯下的车旁人像](cases/cms-44849cae/README.md) | Brand & product visuals | [@mehvishs25](https://x.com/mehvishs25) | [Post](https://x.com/mehvishs25/status/2122701314350277015) · [R2](https://awesome.raphael.app/materials/fea1019e-534e-4e75-b026-1f14b8b42b39.jpg) |
+| 13 | 2026-12-14 | [同一人物的六格生活写真](cases/cms-b80d1401/README.md) | Brand & product visuals | [@john_my07](https://x.com/john_my07) | [Post](https://x.com/john_my07/status/2122708731809173839) · [R2](https://awesome.raphael.app/materials/7c4b2598-8e16-4a7f-959f-74e817979317.jpg) |
+| 14 | 2026-12-14 | [花田黄车与几何印记的双拼海报](cases/cms-afa49d1b/README.md) | Posters & typography | [@harboriis](https://x.com/harboriis) | [Post](https://x.com/harboriis/status/2130268217159651476) · [R2](https://awesome.raphael.app/materials/a1fb15ec-c884-44eb-8020-0a0257774a92.jpg) |
+| 15 | 2026-12-14 | [雪团小狗搪胶收藏卡](cases/cms-d8a751c7/README.md) | Posters & typography | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2130228257241096650) · [R2](https://awesome.raphael.app/materials/272ba6a3-7aa2-4fc5-878a-ba2064a414e6.jpg) |
+| 16 | 2026-12-14 | [酒店泳池边的正午人像](cases/cms-b56de675/README.md) | Brand & product visuals | [@Livvux](https://x.com/Livvux) | [Post](https://x.com/Livvux/status/2130253321751441659) · [R2](https://awesome.raphael.app/materials/61f9808b-0e01-475f-a639-553cad9f3ed6.jpg) |
+| 17 | 2026-12-14 | [梅紫色针织衫时尚三联照](cases/cms-0725762e/README.md) | Brand & product visuals | [@imMivra](https://x.com/imMivra) | [Post](https://x.com/imMivra/status/2130604493524115940) · [R2](https://awesome.raphael.app/materials/9e5fdf55-3d8c-40c5-96ba-f2aca87ef8a8.jpg) |
+| 18 | 2026-12-14 | [雪人与几何印记的双拼海报](cases/cms-34d3c87e/README.md) | Posters & typography | [@harboriis](https://x.com/harboriis) | [Post](https://x.com/harboriis/status/2130268217159651476) · [R2](https://awesome.raphael.app/materials/b9a13087-fc9f-484e-8103-65ca99fad17e.jpg) |
+| 19 | 2026-12-14 | [四个艰难年代的黑白线描字标](cases/cms-29c8c400/README.md) | SVG & design assets | [@Gdgtify](https://x.com/Gdgtify) | [Post](https://x.com/Gdgtify/status/2130985880764743781) · [R2](https://awesome.raphael.app/materials/9d61ebdf-8da4-49e7-b86d-f2a15a6a7d91.jpg) |
+| 20 | 2026-12-14 | [伦敦塔桥现代主义旅行海报](cases/cms-61dbae67/README.md) | Posters & typography | [@Ziha_ai](https://x.com/Ziha_ai) | [Post](https://x.com/Ziha_ai/status/2131729953397834055) · [R2](https://awesome.raphael.app/materials/8d9dfa50-c977-48fd-8eb8-ee95d82e3d9d.jpg) |
 
-Showing the latest 20 of 640 synced CMS items. Browse the [complete paginated archive](docs/ALL_CASES.md) or raw JSON in [`content/cms-materials.json`](content/cms-materials.json).
+Showing the latest 20 of 659 synced CMS items. Browse the [complete paginated archive](docs/ALL_CASES.md) or raw JSON in [`content/cms-materials.json`](content/cms-materials.json).
 
 <a id="using"></a>
 
