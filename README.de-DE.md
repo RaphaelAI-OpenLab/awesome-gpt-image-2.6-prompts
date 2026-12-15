@@ -58,7 +58,7 @@ Die kostenlose Bilderzeugung nutzt den Basismodus. Die erforderlichen Credits un
 
 ## 🏷️ Nach Kategorie durchstöbern
 
-[Alle (794)](README.md#all-cases) · [Poster & Typografie (307)](README.md#category-posters-typography) · [Figuren & Konsistenz (181)](README.md#category-characters-consistency) · [GIF & Animation (94)](README.md#category-gif-animation) · [Marken- & Produktvisualisierungen (92)](README.md#category-brand-products) · [SVG & Designressourcen (65)](README.md#category-svg-design-assets) · [Infografiken (23)](README.md#category-infographics) · [Markierungen & gezielte Bearbeitungen (17)](README.md#category-markup-edits) · [Innenräume & Architektur (15)](README.md#category-interiors-architecture)
+[Alle (799)](README.md#all-cases) · [Poster & Typografie (307)](README.md#category-posters-typography) · [Figuren & Konsistenz (185)](README.md#category-characters-consistency) · [GIF & Animation (94)](README.md#category-gif-animation) · [Marken- & Produktvisualisierungen (93)](README.md#category-brand-products) · [SVG & Designressourcen (65)](README.md#category-svg-design-assets) · [Infografiken (23)](README.md#category-infographics) · [Markierungen & gezielte Bearbeitungen (17)](README.md#category-markup-edits) · [Innenräume & Architektur (15)](README.md#category-interiors-architecture)
 
 <a id="contents"></a>
 
@@ -154,12 +154,12 @@ curl https://api.openai.com/v1/images/generations \
 
 | **Kennzahl** | **Anzahl** |
 | --- | --- |
-| 📝 Prompts insgesamt | **792** |
+| 📝 Prompts insgesamt | **797** |
 | ⭐ Ausgewählt | **12** |
-| 🗂️ Materialien im CMS | **665** |
-| 🔄 Zuletzt aktualisiert | **2026-12-15 UTC 04:01:54** |
+| 🗂️ Materialien im CMS | **670** |
+| 🔄 Zuletzt aktualisiert | **2026-12-15 UTC 05:07:35** |
 
-<!-- cms-stats 665 2026-12-15T04:01:54Z -->
+<!-- cms-stats 670 2026-12-15T05:07:35Z -->
 
 <a id="featured"></a>
 
@@ -537,28 +537,28 @@ Videovorschauen zeigen das erste Standbild; öffne die verlinkte Datei für die 
 
 ## 📋 Alle Beispiele
 
-Diese lokalisierte Ausgabe enthält die übersetzte Übersicht, den API-Schnellstart, aktuelle Statistiken und alle vorgestellten Beispiele. Um unübersetzte englische Prompts nicht 14-fach zu duplizieren, nutze unten das vollständige Kategorienverzeichnis aller 794 Beispiele oder öffne die lokalisierte Web-Galerie.
+Diese lokalisierte Ausgabe enthält die übersetzte Übersicht, den API-Schnellstart, aktuelle Statistiken und alle vorgestellten Beispiele. Um unübersetzte englische Prompts nicht 14-fach zu duplizieren, nutze unten das vollständige Kategorienverzeichnis aller 799 Beispiele oder öffne die lokalisierte Web-Galerie.
 
 | Kategorie | Beispiele | Beispiele ansehen |
 | --- | ---: | --- |
 | Poster & Typografie | **307** | [Auf Englisch lesen](README.md#category-posters-typography) |
-| Figuren & Konsistenz | **181** | [Auf Englisch lesen](README.md#category-characters-consistency) |
+| Figuren & Konsistenz | **185** | [Auf Englisch lesen](README.md#category-characters-consistency) |
 | GIF & Animation | **94** | [Auf Englisch lesen](README.md#category-gif-animation) |
-| Marken- & Produktvisualisierungen | **92** | [Auf Englisch lesen](README.md#category-brand-products) |
+| Marken- & Produktvisualisierungen | **93** | [Auf Englisch lesen](README.md#category-brand-products) |
 | SVG & Designressourcen | **65** | [Auf Englisch lesen](README.md#category-svg-design-assets) |
 | Infografiken | **23** | [Auf Englisch lesen](README.md#category-infographics) |
 | Markierungen & gezielte Bearbeitungen | **17** | [Auf Englisch lesen](README.md#category-markup-edits) |
 | Innenräume & Architektur | **15** | [Auf Englisch lesen](README.md#category-interiors-architecture) |
 
-**[👉 Vollständige Sammlung auf Englisch ansehen (alle 794 Beispiele) →](README.md#all-cases)**
+**[👉 Vollständige Sammlung auf Englisch ansehen (alle 799 Beispiele) →](README.md#all-cases)**
 
 [Lokalisierte Raphael-Web-Galerie öffnen ↗](https://raphael.app/de/gpt-image-2-6-prompts?utm_source=github&utm_medium=repository&utm_campaign=gpt_image_2_6_launch&utm_content=localized_all_cases&utm_term=de-DE)
 
 <a id="cms-latest"></a>
 
-## 🆕 Kürzlich hinzugefügt (665)
+## 🆕 Kürzlich hinzugefügt (670)
 
-[Kürzlich hinzugefügt (665) →](README.md#cms-latest)
+[Kürzlich hinzugefügt (670) →](README.md#cms-latest)
 
 <a id="using"></a>
 
