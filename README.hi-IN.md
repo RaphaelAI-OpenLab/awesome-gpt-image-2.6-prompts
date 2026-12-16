@@ -58,7 +58,7 @@
 
 ## 🏷️ श्रेणी के अनुसार देखें
 
-[सभी (799)](README.md#all-cases) · [पोस्टर और टाइपोग्राफ़ी (307)](README.md#category-posters-typography) · [पात्र और एकरूपता (185)](README.md#category-characters-consistency) · [GIF और ऐनिमेशन (94)](README.md#category-gif-animation) · [ब्रांड और उत्पाद के दृश्य (93)](README.md#category-brand-products) · [SVG और डिज़ाइन संसाधन (65)](README.md#category-svg-design-assets) · [इन्फ़ोग्राफ़िक्स (23)](README.md#category-infographics) · [चिह्नांकन और लक्षित संपादन (17)](README.md#category-markup-edits) · [आंतरिक सज्जा और वास्तुकला (15)](README.md#category-interiors-architecture)
+[सभी (835)](README.md#all-cases) · [पोस्टर और टाइपोग्राफ़ी (307)](README.md#category-posters-typography) · [पात्र और एकरूपता (198)](README.md#category-characters-consistency) · [ब्रांड और उत्पाद के दृश्य (114)](README.md#category-brand-products) · [GIF और ऐनिमेशन (94)](README.md#category-gif-animation) · [SVG और डिज़ाइन संसाधन (65)](README.md#category-svg-design-assets) · [इन्फ़ोग्राफ़िक्स (23)](README.md#category-infographics) · [आंतरिक सज्जा और वास्तुकला (17)](README.md#category-interiors-architecture) · [चिह्नांकन और लक्षित संपादन (17)](README.md#category-markup-edits)
 
 <a id="contents"></a>
 
@@ -154,12 +154,12 @@ curl https://api.openai.com/v1/images/generations \
 
 | **मानदंड** | **संख्या** |
 | --- | --- |
-| 📝 कुल प्रॉम्प्ट | **797** |
+| 📝 कुल प्रॉम्प्ट | **833** |
 | ⭐ चुनिंदा | **12** |
-| 🗂️ CMS सामग्री की संख्या | **670** |
-| 🔄 अंतिम अपडेट | **2026-12-15 UTC 05:07:35** |
+| 🗂️ CMS सामग्री की संख्या | **706** |
+| 🔄 अंतिम अपडेट | **2026-12-16 UTC 03:44:08** |
 
-<!-- cms-stats 670 2026-12-15T05:07:35Z -->
+<!-- cms-stats 706 2026-12-16T03:44:08Z -->
 
 <a id="featured"></a>
 
@@ -537,28 +537,28 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 
 ## 📋 सभी उदाहरण
 
-इस स्थानीयकृत संस्करण में अनुवादित परिचय, API क्विकस्टार्ट, लाइव आँकड़े और सभी चुनिंदा उदाहरण शामिल हैं। 14 फ़ाइलों में अनूदित न हुए अंग्रेज़ी प्रॉम्प्ट की पुनरावृत्ति से बचने के लिए नीचे श्रेणी के अनुसार सभी 799 उदाहरण देखें या स्थानीयकृत वेब गैलरी खोलें।
+इस स्थानीयकृत संस्करण में अनुवादित परिचय, API क्विकस्टार्ट, लाइव आँकड़े और सभी चुनिंदा उदाहरण शामिल हैं। 14 फ़ाइलों में अनूदित न हुए अंग्रेज़ी प्रॉम्प्ट की पुनरावृत्ति से बचने के लिए नीचे श्रेणी के अनुसार सभी 835 उदाहरण देखें या स्थानीयकृत वेब गैलरी खोलें।
 
 | श्रेणी | उदाहरण | उदाहरण देखें |
 | --- | ---: | --- |
 | पोस्टर और टाइपोग्राफ़ी | **307** | [अंग्रेज़ी में पढ़ें](README.md#category-posters-typography) |
-| पात्र और एकरूपता | **185** | [अंग्रेज़ी में पढ़ें](README.md#category-characters-consistency) |
+| पात्र और एकरूपता | **198** | [अंग्रेज़ी में पढ़ें](README.md#category-characters-consistency) |
+| ब्रांड और उत्पाद के दृश्य | **114** | [अंग्रेज़ी में पढ़ें](README.md#category-brand-products) |
 | GIF और ऐनिमेशन | **94** | [अंग्रेज़ी में पढ़ें](README.md#category-gif-animation) |
-| ब्रांड और उत्पाद के दृश्य | **93** | [अंग्रेज़ी में पढ़ें](README.md#category-brand-products) |
 | SVG और डिज़ाइन संसाधन | **65** | [अंग्रेज़ी में पढ़ें](README.md#category-svg-design-assets) |
 | इन्फ़ोग्राफ़िक्स | **23** | [अंग्रेज़ी में पढ़ें](README.md#category-infographics) |
+| आंतरिक सज्जा और वास्तुकला | **17** | [अंग्रेज़ी में पढ़ें](README.md#category-interiors-architecture) |
 | चिह्नांकन और लक्षित संपादन | **17** | [अंग्रेज़ी में पढ़ें](README.md#category-markup-edits) |
-| आंतरिक सज्जा और वास्तुकला | **15** | [अंग्रेज़ी में पढ़ें](README.md#category-interiors-architecture) |
 
-**[👉 अंग्रेज़ी में पूरा संग्रह देखें (सभी 799 उदाहरण) →](README.md#all-cases)**
+**[👉 अंग्रेज़ी में पूरा संग्रह देखें (सभी 835 उदाहरण) →](README.md#all-cases)**
 
 [Raphael हिंदी वेब गैलरी खोलें ↗](https://raphael.app/hi/gpt-image-2-6-prompts?utm_source=github&utm_medium=repository&utm_campaign=gpt_image_2_6_launch&utm_content=localized_all_cases&utm_term=hi-IN)
 
 <a id="cms-latest"></a>
 
-## 🆕 हाल में जोड़े गए (670)
+## 🆕 हाल में जोड़े गए (706)
 
-[हाल में जोड़े गए (670) →](README.md#cms-latest)
+[हाल में जोड़े गए (706) →](README.md#cms-latest)
 
 <a id="using"></a>
 
