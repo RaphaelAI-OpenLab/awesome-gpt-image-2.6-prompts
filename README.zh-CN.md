@@ -25,7 +25,7 @@
 
 | 去重案例总数 | CMS 同步记录 | 最后同步（UTC） | 最后同步（北京时间） | 完整索引 |
 | ---: | ---: | --- | --- | --- |
-| **835** | **706** | `2026-12-16 03:44:08` | `2026-12-16 11:44:08` | [浏览全部 835 个案例 →](docs/ALL_CASES.zh-CN.md) |
+| **842** | **713** | `2026-12-16 15:24:14` | `2026-12-16 23:24:14` | [浏览全部 842 个案例 →](docs/ALL_CASES.zh-CN.md) |
 
 ---
 
@@ -58,7 +58,7 @@
 
 ## 🏷️ 按分类浏览
 
-[全部 (835)](#all-cases) · [海报与文字排版 (307)](#category-posters-typography) · [角色与一致性 (198)](#category-characters-consistency) · [品牌与商品 (114)](#category-brand-products) · [GIF 与动画 (94)](#category-gif-animation) · [SVG 与设计素材 (65)](#category-svg-design-assets) · [信息图 (23)](#category-infographics) · [室内与建筑 (17)](#category-interiors-architecture) · [标注与局部编辑 (17)](#category-markup-edits)
+[全部 (842)](#all-cases) · [海报与文字排版 (311)](#category-posters-typography) · [角色与一致性 (198)](#category-characters-consistency) · [品牌与商品 (117)](#category-brand-products) · [GIF 与动画 (94)](#category-gif-animation) · [SVG 与设计素材 (65)](#category-svg-design-assets) · [信息图 (23)](#category-infographics) · [室内与建筑 (17)](#category-interiors-architecture) · [标注与局部编辑 (17)](#category-markup-edits)
 
 <a id="contents"></a>
 
@@ -154,14 +154,14 @@ curl https://api.openai.com/v1/images/generations \
 
 | **指标** | **数量** |
 | --- | --- |
-| 📝 提示词总数 | **833** |
+| 📝 提示词总数 | **840** |
 | ⭐ 精选 | **12** |
-| 🗂️ CMS 素材总数 | **706** |
-| 🔄 最后更新 | **2026年12月16日星期三 UTC 03:44:08** |
-| 📚 去重案例总数 | **835**（158 精选 + 677 CMS 新增；29 条与精选同源合并） |
-| 📂 完整分页目录 | [全部 835 个案例（分页直出，&lt;=96 KB）](docs/ALL_CASES.zh-CN.md) · [按分类目录](#all-cases) |
+| 🗂️ CMS 素材总数 | **713** |
+| 🔄 最后更新 | **2026年12月16日星期三 UTC 15:24:14** |
+| 📚 去重案例总数 | **842**（158 精选 + 684 CMS 新增；29 条与精选同源合并） |
+| 📂 完整分页目录 | [全部 842 个案例（分页直出，&lt;=96 KB）](docs/ALL_CASES.zh-CN.md) · [按分类目录](#all-cases) |
 
-<!-- cms-stats 706 2026-12-16T03:44:08Z -->
+<!-- cms-stats 713 2026-12-16T15:24:14Z -->
 
 <a id="featured"></a>
 
@@ -543,8 +543,8 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 
 | 分类 | 精选 | CMS 新增 | 合计 | 分类目录 |
 | --- | ---: | ---: | ---: | --- |
-| <a id="category-brand-products"></a>品牌与商品 | 8 | 106 | **114** | [查看分类 →](categories/brand-products.zh-CN.md) |
-| <a id="category-posters-typography"></a>海报与文字排版 | 9 | 298 | **307** | [查看分类 →](categories/posters-typography.zh-CN.md) |
+| <a id="category-brand-products"></a>品牌与商品 | 8 | 109 | **117** | [查看分类 →](categories/brand-products.zh-CN.md) |
+| <a id="category-posters-typography"></a>海报与文字排版 | 9 | 302 | **311** | [查看分类 →](categories/posters-typography.zh-CN.md) |
 | <a id="category-infographics"></a>信息图 | 8 | 15 | **23** | [查看分类 →](categories/infographics.zh-CN.md) |
 | <a id="category-interiors-architecture"></a>室内与建筑 | 3 | 14 | **17** | [查看分类 →](categories/interiors-architecture.zh-CN.md) |
 | <a id="category-characters-consistency"></a>角色与一致性 | 26 | 172 | **198** | [查看分类 →](categories/characters-consistency.zh-CN.md) |
@@ -552,7 +552,7 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 | <a id="category-svg-design-assets"></a>SVG 与设计素材 | 4 | 61 | **65** | [查看分类 →](categories/svg-design-assets.zh-CN.md) |
 | <a id="category-gif-animation"></a>GIF 与动画 | 89 | 5 | **94** | [查看分类 →](categories/gif-animation.zh-CN.md) |
 
-**[👉 浏览全部 835 个去重案例（完整分页目录）→](docs/ALL_CASES.zh-CN.md)**
+**[👉 浏览全部 842 个去重案例（完整分页目录）→](docs/ALL_CASES.zh-CN.md)**
 
 <a id="collection"></a>
 
@@ -562,49 +562,49 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 
 <a id="cms-latest"></a>
 
-## 🆕 最近收录 (706)
+## 🆕 最近收录 (713)
 
 由 GitHub Actions 从 Directus CMS 自动拉取至 `content/cms-materials.json`。图片均使用第一方 R2 外链加载不撑爆仓库，每条素材都在 `cases/cms-*/` 生成独立详情页。
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-09a3ab29/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/06899439-12dd-4b94-955c-df0aba5da8e9.jpg" alt="闪光灯下跃起的虎斑猫（Nano Banana 3）" width="360" /></a><br /><strong><a href="cases/cms-09a3ab29/README.zh-CN.md">闪光灯下跃起的虎斑猫（Nano Banana 3）</a></strong><br /><sub>室内与建筑 · 2026-12-16 · @VibeEverything</sub><br /><sub>A candid direct-flash snapshot taken at very close range with an ultra-wide lens, looking slightly upward toward the ceiling of a small r…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-e451453f/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/51997717-ba86-4b77-b468-00702fee6dd1.jpg" alt="立体纸雕戏台｜花木兰" width="360" /></a><br /><strong><a href="cases/cms-e451453f/README.zh-CN.md">立体纸雕戏台｜花木兰</a></strong><br /><sub>角色与一致性 · 2026-12-15 · @DeepBlueX0</sub><br /><sub>中國梨園文化 × Paper Peepshow 透視紙劇場 × 戲曲虛擬空間具象化。  每張獨立選取一部中國傳統戲曲劇目及其具有代表性的表演場面。  創作一件具有真實物理縱深的立體紙雕戲台，成年戲曲人物以精細手繪紙雕呈現，保留符合劇目的行當、妝容、戲服與表演姿態。  將舞台…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-d3650934/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/4055cca1-56c3-4d98-85e1-07b5c4e16164.jpg" alt="酒红针织与棕皮夹克的 Y2K 三联画" width="360" /></a><br /><strong><a href="cases/cms-d3650934/README.zh-CN.md">酒红针织与棕皮夹克的 Y2K 三联画</a></strong><br /><sub>品牌与商品 · 2026-12-16 · @john_my07</sub><br /><sub>Create an ultra-realistic, high-definition vertical 9:16 three-panel Y2K-inspired fashion editorial collage featuring an exceptionally be…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-f673ff7e/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/7992062d-c69d-4a5e-9de6-2705fd558a57.jpg" alt="黄底花丛时装纸雕海报" width="360" /></a><br /><strong><a href="cases/cms-f673ff7e/README.zh-CN.md">黄底花丛时装纸雕海报</a></strong><br /><sub>海报与文字排版 · 2026-12-16 · @Just_sharon7</sub><br /><sub>Create a premium 3:4 vertical split-panel editorial art poster featuring [HERO SUBJECT], using [PRIMARY COLOR], [SECONDARY COLOR] and [AC…</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-c4abb32f/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/f7707545-d8b8-4db7-83a7-c8743fa32eeb.jpg" alt="立体纸雕戏台｜白蛇传·断桥" width="360" /></a><br /><strong><a href="cases/cms-c4abb32f/README.zh-CN.md">立体纸雕戏台｜白蛇传·断桥</a></strong><br /><sub>角色与一致性 · 2026-12-15 · @DeepBlueX0</sub><br /><sub>中國梨園文化 × Paper Peepshow 透視紙劇場 × 戲曲虛擬空間具象化。  每張獨立選取一部中國傳統戲曲劇目及其具有代表性的表演場面。  創作一件具有真實物理縱深的立體紙雕戲台，成年戲曲人物以精細手繪紙雕呈現，保留符合劇目的行當、妝容、戲服與表演姿態。  將舞台…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-bfec40e4/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/a6b6c0e2-1212-4f45-a2b4-93fddbd62d9d.jpg" alt="立体纸雕戏台｜牡丹亭·游园惊梦" width="360" /></a><br /><strong><a href="cases/cms-bfec40e4/README.zh-CN.md">立体纸雕戏台｜牡丹亭·游园惊梦</a></strong><br /><sub>角色与一致性 · 2026-12-15 · @DeepBlueX0</sub><br /><sub>中國梨園文化 × Paper Peepshow 透視紙劇場 × 戲曲虛擬空間具象化。  每張獨立選取一部中國傳統戲曲劇目及其具有代表性的表演場面。  創作一件具有真實物理縱深的立體紙雕戲台，成年戲曲人物以精細手繪紙雕呈現，保留符合劇目的行當、妝容、戲服與表演姿態。  將舞台…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-af2e1953/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/8191df58-3800-4c78-bd90-eb8becac372c.jpg" alt="闪光灯下举起小狗的人像" width="360" /></a><br /><strong><a href="cases/cms-af2e1953/README.zh-CN.md">闪光灯下举起小狗的人像</a></strong><br /><sub>品牌与商品 · 2026-12-16 · @Satori_btc</sub><br /><sub>A candid 35mm film direct-flash snapshot taken at very close range with an ultra-wide lens, looking slightly upward in a cozy, lived-in a…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-807bd476/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/2a0a39f4-7199-4d94-9a08-b4435eaa6e14.jpg" alt="薄荷绿花篮踏板车纸雕海报" width="360" /></a><br /><strong><a href="cases/cms-807bd476/README.zh-CN.md">薄荷绿花篮踏板车纸雕海报</a></strong><br /><sub>海报与文字排版 · 2026-12-16 · @Just_sharon7</sub><br /><sub>Create a premium 3:4 vertical split-panel editorial art poster featuring [HERO SUBJECT], using [PRIMARY COLOR], [SECONDARY COLOR] and [AC…</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-aaa0c15d/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/99394dca-dd67-41f4-a42c-a70c58df4827.jpg" alt="立体纸雕戏台｜贵妃醉酒" width="360" /></a><br /><strong><a href="cases/cms-aaa0c15d/README.zh-CN.md">立体纸雕戏台｜贵妃醉酒</a></strong><br /><sub>角色与一致性 · 2026-12-15 · @DeepBlueX0</sub><br /><sub>中國梨園文化 × Paper Peepshow 透視紙劇場 × 戲曲虛擬空間具象化。  每張獨立選取一部中國傳統戲曲劇目及其具有代表性的表演場面。  創作一件具有真實物理縱深的立體紙雕戲台，成年戲曲人物以精細手繪紙雕呈現，保留符合劇目的行當、妝容、戲服與表演姿態。  將舞台…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-ef6fb6a8/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/72904541-de97-40b0-bb73-22de3b8da419.jpg" alt="立体纸雕戏台｜霸王别姬" width="360" /></a><br /><strong><a href="cases/cms-ef6fb6a8/README.zh-CN.md">立体纸雕戏台｜霸王别姬</a></strong><br /><sub>角色与一致性 · 2026-12-15 · @DeepBlueX0</sub><br /><sub>中國梨園文化 × Paper Peepshow 透視紙劇場 × 戲曲虛擬空間具象化。  每張獨立選取一部中國傳統戲曲劇目及其具有代表性的表演場面。  創作一件具有真實物理縱深的立體紙雕戲台，成年戲曲人物以精細手繪紙雕呈現，保留符合劇目的行當、妝容、戲服與表演姿態。  將舞台…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-043c3b0d/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/154210f8-5d52-4fff-8225-daedf845966f.jpg" alt="红衣与花径纸雕海报" width="360" /></a><br /><strong><a href="cases/cms-043c3b0d/README.zh-CN.md">红衣与花径纸雕海报</a></strong><br /><sub>海报与文字排版 · 2026-12-16 · @Just_sharon7</sub><br /><sub>Create a premium 3:4 vertical split-panel editorial art poster featuring [HERO SUBJECT], using [PRIMARY COLOR], [SECONDARY COLOR] and [AC…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-f7d1da0a/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/7cfa3803-9949-44fd-a54a-8261d5f60640.jpg" alt="书堆旁的橘猫纸雕海报" width="360" /></a><br /><strong><a href="cases/cms-f7d1da0a/README.zh-CN.md">书堆旁的橘猫纸雕海报</a></strong><br /><sub>海报与文字排版 · 2026-12-16 · @Just_sharon7</sub><br /><sub>Create a premium 3:4 vertical split-panel editorial art poster featuring [HERO SUBJECT], using [PRIMARY COLOR], [SECONDARY COLOR] and [AC…</sub></td>
 </tr>
 </table>
 
 | # | 收录日期 | 案例 | 分类 | 作者 | 原始来源 |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-16 | [闪光灯下跃起的虎斑猫（Nano Banana 3）](cases/cms-09a3ab29/README.zh-CN.md) | 室内与建筑 | [@VibeEverything](https://x.com/VibeEverything) | [原帖](https://x.com/VibeEverything/status/2132040258556694547) · [R2](https://awesome.raphael.app/materials/06899439-12dd-4b94-955c-df0aba5da8e9.jpg) |
-| 2 | 2026-12-15 | [立体纸雕戏台｜花木兰](cases/cms-e451453f/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2132743200632950895) · [R2](https://awesome.raphael.app/materials/51997717-ba86-4b77-b468-00702fee6dd1.jpg) |
-| 3 | 2026-12-15 | [立体纸雕戏台｜白蛇传·断桥](cases/cms-c4abb32f/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2132743200632950895) · [R2](https://awesome.raphael.app/materials/f7707545-d8b8-4db7-83a7-c8743fa32eeb.jpg) |
-| 4 | 2026-12-15 | [立体纸雕戏台｜牡丹亭·游园惊梦](cases/cms-bfec40e4/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2132743200632950895) · [R2](https://awesome.raphael.app/materials/a6b6c0e2-1212-4f45-a2b4-93fddbd62d9d.jpg) |
-| 5 | 2026-12-15 | [立体纸雕戏台｜贵妃醉酒](cases/cms-aaa0c15d/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2132743200632950895) · [R2](https://awesome.raphael.app/materials/99394dca-dd67-41f4-a42c-a70c58df4827.jpg) |
-| 6 | 2026-12-15 | [立体纸雕戏台｜霸王别姬](cases/cms-ef6fb6a8/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2132743200632950895) · [R2](https://awesome.raphael.app/materials/72904541-de97-40b0-bb73-22de3b8da419.jpg) |
-| 7 | 2026-12-15 | [立体纸雕戏台｜梁祝·十八相送](cases/cms-4d2fa7a5/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2132743200632950895) · [R2](https://awesome.raphael.app/materials/ec3645f3-0ff9-458a-a42c-8515ef9bd7e3.jpg) |
-| 8 | 2026-12-15 | [热带网球场上的浅粉裙换色](cases/cms-6c430733/README.zh-CN.md) | 品牌与商品 | [@filipugc](https://x.com/filipugc) | [原帖](https://x.com/filipugc/status/2130136904914096455) · [R2](https://awesome.raphael.app/materials/1ad54c84-b2bf-4a96-9362-e9c8483d4fc4.jpg) |
-| 9 | 2026-12-15 | [闪光灯下的短发女子与跃起的虎斑猫](cases/cms-b38f610e/README.zh-CN.md) | 室内与建筑 | [@VibeEverything](https://x.com/VibeEverything) | [原帖](https://x.com/VibeEverything/status/2132040258556694547) · [R2](https://awesome.raphael.app/materials/f5f57328-560e-4190-9063-0c64310f4279.jpg) |
-| 10 | 2026-12-15 | [传统皮影戏｜舞台对峙](cases/cms-07079ed0/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2122167710326898859) · [R2](https://awesome.raphael.app/materials/074b580e-a671-4839-8ab9-13f6b7ed21ed.jpg) |
-| 11 | 2026-12-15 | [传统皮影戏｜三人同台](cases/cms-687bdaf6/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2122167710326898859) · [R2](https://awesome.raphael.app/materials/773be700-f7c7-487f-bf92-34cc55de22c5.jpg) |
-| 12 | 2026-12-15 | [传统皮影戏｜格纹少年与粉衣少女](cases/cms-63a1e705/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2122167710326898859) · [R2](https://awesome.raphael.app/materials/1007b928-95ff-4d66-a4db-20e1d72a3bcf.jpg) |
-| 13 | 2026-12-15 | [传统皮影戏｜红衣少女与月杖](cases/cms-fc3b0a17/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2122167710326898859) · [R2](https://awesome.raphael.app/materials/eacaf2b6-e693-427c-9b68-5b43772164bd.jpg) |
-| 14 | 2026-12-15 | [传统皮影戏｜短发持刀人物](cases/cms-81695ecc/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2122167710326898859) · [R2](https://awesome.raphael.app/materials/54782235-08a8-4cbb-8ec8-0b8d6b7bbc59.jpg) |
-| 15 | 2026-12-15 | [传统皮影戏｜青色双马尾](cases/cms-0c13925d/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2122167710326898859) · [R2](https://awesome.raphael.app/materials/748b8134-aa8d-4fb0-83c9-99687b485553.jpg) |
-| 16 | 2026-12-15 | [传统皮影戏｜金发少女与月杖](cases/cms-e65108a8/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2122167710326898859) · [R2](https://awesome.raphael.app/materials/8625ed67-7b30-4505-9fa1-5eebceaee802.jpg) |
-| 17 | 2026-12-15 | [中国传统色卡｜墨色](cases/cms-4b85d7f8/README.zh-CN.md) | 品牌与商品 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2121884156808642797) · [R2](https://awesome.raphael.app/materials/74efb1db-d093-414e-ad6e-a41f63d96fcd.jpg) |
-| 18 | 2026-12-15 | [中国传统色卡｜德化白](cases/cms-57556fa0/README.zh-CN.md) | 品牌与商品 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2121884156808642797) · [R2](https://awesome.raphael.app/materials/e8ca9a30-9e0e-4b1d-96d1-11030c4919df.jpg) |
-| 19 | 2026-12-15 | [中国传统色卡｜栗色](cases/cms-d0f80471/README.zh-CN.md) | 品牌与商品 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2121884156808642797) · [R2](https://awesome.raphael.app/materials/5c7e5178-8ac8-4078-b6d2-f2279f2b4800.jpg) |
-| 20 | 2026-12-15 | [中国传统色卡｜赭石](cases/cms-c60749fd/README.zh-CN.md) | 品牌与商品 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2121884156808642797) · [R2](https://awesome.raphael.app/materials/3a9783b7-25f5-4f03-a1fd-08062694b432.jpg) |
+| 1 | 2026-12-16 | [酒红针织与棕皮夹克的 Y2K 三联画](cases/cms-d3650934/README.zh-CN.md) | 品牌与商品 | [@john_my07](https://x.com/john_my07) | [原帖](https://x.com/john_my07/status/2132835570527395973) · [R2](https://awesome.raphael.app/materials/4055cca1-56c3-4d98-85e1-07b5c4e16164.jpg) |
+| 2 | 2026-12-16 | [黄底花丛时装纸雕海报](cases/cms-f673ff7e/README.zh-CN.md) | 海报与文字排版 | [@Just_sharon7](https://x.com/Just_sharon7) | [原帖](https://x.com/Just_sharon7/status/2131602577074577627) · [R2](https://awesome.raphael.app/materials/7992062d-c69d-4a5e-9de6-2705fd558a57.jpg) |
+| 3 | 2026-12-16 | [闪光灯下举起小狗的人像](cases/cms-af2e1953/README.zh-CN.md) | 品牌与商品 | [@Satori_btc](https://x.com/Satori_btc) | [原帖](https://x.com/Satori_btc/status/2132432422084243486) · [R2](https://awesome.raphael.app/materials/8191df58-3800-4c78-bd90-eb8becac372c.jpg) |
+| 4 | 2026-12-16 | [薄荷绿花篮踏板车纸雕海报](cases/cms-807bd476/README.zh-CN.md) | 海报与文字排版 | [@Just_sharon7](https://x.com/Just_sharon7) | [原帖](https://x.com/Just_sharon7/status/2131602577074577627) · [R2](https://awesome.raphael.app/materials/2a0a39f4-7199-4d94-9a08-b4435eaa6e14.jpg) |
+| 5 | 2026-12-16 | [红衣与花径纸雕海报](cases/cms-043c3b0d/README.zh-CN.md) | 海报与文字排版 | [@Just_sharon7](https://x.com/Just_sharon7) | [原帖](https://x.com/Just_sharon7/status/2131602577074577627) · [R2](https://awesome.raphael.app/materials/154210f8-5d52-4fff-8225-daedf845966f.jpg) |
+| 6 | 2026-12-16 | [书堆旁的橘猫纸雕海报](cases/cms-f7d1da0a/README.zh-CN.md) | 海报与文字排版 | [@Just_sharon7](https://x.com/Just_sharon7) | [原帖](https://x.com/Just_sharon7/status/2131602577074577627) · [R2](https://awesome.raphael.app/materials/7cfa3803-9949-44fd-a54a-8261d5f60640.jpg) |
+| 7 | 2026-12-16 | [复古像素风冒险游戏场景](cases/cms-62175fc2/README.zh-CN.md) | 品牌与商品 | [@javilopen](https://x.com/javilopen) | [原帖](https://x.com/javilopen/status/2130805762167644368) · [R2](https://awesome.raphael.app/materials/5e2e2b8c-1612-46de-9d91-38d5636f0e94.jpg) |
+| 8 | 2026-12-16 | [闪光灯下跃起的虎斑猫（Nano Banana 3）](cases/cms-09a3ab29/README.zh-CN.md) | 室内与建筑 | [@VibeEverything](https://x.com/VibeEverything) | [原帖](https://x.com/VibeEverything/status/2132040258556694547) · [R2](https://awesome.raphael.app/materials/06899439-12dd-4b94-955c-df0aba5da8e9.jpg) |
+| 9 | 2026-12-15 | [立体纸雕戏台｜花木兰](cases/cms-e451453f/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2132743200632950895) · [R2](https://awesome.raphael.app/materials/51997717-ba86-4b77-b468-00702fee6dd1.jpg) |
+| 10 | 2026-12-15 | [立体纸雕戏台｜白蛇传·断桥](cases/cms-c4abb32f/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2132743200632950895) · [R2](https://awesome.raphael.app/materials/f7707545-d8b8-4db7-83a7-c8743fa32eeb.jpg) |
+| 11 | 2026-12-15 | [立体纸雕戏台｜牡丹亭·游园惊梦](cases/cms-bfec40e4/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2132743200632950895) · [R2](https://awesome.raphael.app/materials/a6b6c0e2-1212-4f45-a2b4-93fddbd62d9d.jpg) |
+| 12 | 2026-12-15 | [立体纸雕戏台｜贵妃醉酒](cases/cms-aaa0c15d/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2132743200632950895) · [R2](https://awesome.raphael.app/materials/99394dca-dd67-41f4-a42c-a70c58df4827.jpg) |
+| 13 | 2026-12-15 | [立体纸雕戏台｜霸王别姬](cases/cms-ef6fb6a8/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2132743200632950895) · [R2](https://awesome.raphael.app/materials/72904541-de97-40b0-bb73-22de3b8da419.jpg) |
+| 14 | 2026-12-15 | [立体纸雕戏台｜梁祝·十八相送](cases/cms-4d2fa7a5/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2132743200632950895) · [R2](https://awesome.raphael.app/materials/ec3645f3-0ff9-458a-a42c-8515ef9bd7e3.jpg) |
+| 15 | 2026-12-15 | [热带网球场上的浅粉裙换色](cases/cms-6c430733/README.zh-CN.md) | 品牌与商品 | [@filipugc](https://x.com/filipugc) | [原帖](https://x.com/filipugc/status/2130136904914096455) · [R2](https://awesome.raphael.app/materials/1ad54c84-b2bf-4a96-9362-e9c8483d4fc4.jpg) |
+| 16 | 2026-12-15 | [闪光灯下的短发女子与跃起的虎斑猫](cases/cms-b38f610e/README.zh-CN.md) | 室内与建筑 | [@VibeEverything](https://x.com/VibeEverything) | [原帖](https://x.com/VibeEverything/status/2132040258556694547) · [R2](https://awesome.raphael.app/materials/f5f57328-560e-4190-9063-0c64310f4279.jpg) |
+| 17 | 2026-12-15 | [传统皮影戏｜舞台对峙](cases/cms-07079ed0/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2122167710326898859) · [R2](https://awesome.raphael.app/materials/074b580e-a671-4839-8ab9-13f6b7ed21ed.jpg) |
+| 18 | 2026-12-15 | [传统皮影戏｜三人同台](cases/cms-687bdaf6/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2122167710326898859) · [R2](https://awesome.raphael.app/materials/773be700-f7c7-487f-bf92-34cc55de22c5.jpg) |
+| 19 | 2026-12-15 | [传统皮影戏｜格纹少年与粉衣少女](cases/cms-63a1e705/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2122167710326898859) · [R2](https://awesome.raphael.app/materials/1007b928-95ff-4d66-a4db-20e1d72a3bcf.jpg) |
+| 20 | 2026-12-15 | [传统皮影戏｜红衣少女与月杖](cases/cms-fc3b0a17/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2122167710326898859) · [R2](https://awesome.raphael.app/materials/eacaf2b6-e693-427c-9b68-5b43772164bd.jpg) |
 
-上方展示最新 20 / 706 条 CMS 同步素材；完整记录请查看[分页总索引](docs/ALL_CASES.zh-CN.md)或 [`content/cms-materials.json`](content/cms-materials.json)。
+上方展示最新 20 / 713 条 CMS 同步素材；完整记录请查看[分页总索引](docs/ALL_CASES.zh-CN.md)或 [`content/cms-materials.json`](content/cms-materials.json)。
 
 <a id="using"></a>
 
