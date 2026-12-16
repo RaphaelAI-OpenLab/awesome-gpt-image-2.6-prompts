@@ -25,7 +25,7 @@
 
 | Unique cases | CMS synced rows | Last sync (UTC) | Last sync (UTC+8) | Full archive |
 | ---: | ---: | --- | --- | --- |
-| **842** | **713** | `2026-12-16 15:24:14` | `2026-12-16 23:24:14` | [Browse all 842 cases →](docs/ALL_CASES.md) |
+| **844** | **715** | `2026-12-16 23:03:13` | `2026-12-17 07:03:13` | [Browse all 844 cases →](docs/ALL_CASES.md) |
 
 ---
 
@@ -58,7 +58,7 @@ Free generation uses the basic mode. Other models have their own credit and plan
 
 ## 🏷️ Browse by category
 
-[All (842)](#all-cases) · [Posters & typography (311)](#category-posters-typography) · [Characters & consistency (198)](#category-characters-consistency) · [Brand & product visuals (117)](#category-brand-products) · [GIF & animation (94)](#category-gif-animation) · [SVG & design assets (65)](#category-svg-design-assets) · [Infographics (23)](#category-infographics) · [Interiors & architecture (17)](#category-interiors-architecture) · [Markup & targeted edits (17)](#category-markup-edits)
+[All (844)](#all-cases) · [Posters & typography (311)](#category-posters-typography) · [Characters & consistency (199)](#category-characters-consistency) · [Brand & product visuals (118)](#category-brand-products) · [GIF & animation (94)](#category-gif-animation) · [SVG & design assets (65)](#category-svg-design-assets) · [Infographics (23)](#category-infographics) · [Interiors & architecture (17)](#category-interiors-architecture) · [Markup & targeted edits (17)](#category-markup-edits)
 
 <a id="contents"></a>
 
@@ -154,14 +154,14 @@ curl https://api.openai.com/v1/images/generations \
 
 | **Metric** | **Count** |
 | --- | --- |
-| 📝 Total prompts | **840** |
+| 📝 Total prompts | **842** |
 | ⭐ Featured | **12** |
-| 🗂️ CMS materials | **713** |
-| 🔄 Last updated | **2026-12-16 UTC 15:24:14** |
-| 📚 Total unique cases | **842** (158 curated + 684 new CMS; 29 matched curated) |
-| 📂 Complete archive | [All 842 cases (paginated, &lt;=96 KB)](docs/ALL_CASES.md) · [By category](#all-cases) |
+| 🗂️ CMS materials | **715** |
+| 🔄 Last updated | **2026-12-16 UTC 23:03:13** |
+| 📚 Total unique cases | **844** (158 curated + 686 new CMS; 29 matched curated) |
+| 📂 Complete archive | [All 844 cases (paginated, &lt;=96 KB)](docs/ALL_CASES.md) · [By category](#all-cases) |
 
-<!-- cms-stats 713 2026-12-16T15:24:14Z -->
+<!-- cms-stats 715 2026-12-16T23:03:13Z -->
 
 <a id="featured"></a>
 
@@ -543,16 +543,16 @@ To keep GitHub server-side rendering (SSR) fast and prevent GitHub’s 512 KiB R
 
 | Category | Curated | New CMS | Total | Catalog |
 | --- | ---: | ---: | ---: | --- |
-| <a id="category-brand-products"></a>Brand & product visuals | 8 | 109 | **117** | [Open catalog →](categories/brand-products.md) |
+| <a id="category-brand-products"></a>Brand & product visuals | 8 | 110 | **118** | [Open catalog →](categories/brand-products.md) |
 | <a id="category-posters-typography"></a>Posters & typography | 9 | 302 | **311** | [Open catalog →](categories/posters-typography.md) |
 | <a id="category-infographics"></a>Infographics | 8 | 15 | **23** | [Open catalog →](categories/infographics.md) |
 | <a id="category-interiors-architecture"></a>Interiors & architecture | 3 | 14 | **17** | [Open catalog →](categories/interiors-architecture.md) |
-| <a id="category-characters-consistency"></a>Characters & consistency | 26 | 172 | **198** | [Open catalog →](categories/characters-consistency.md) |
+| <a id="category-characters-consistency"></a>Characters & consistency | 26 | 173 | **199** | [Open catalog →](categories/characters-consistency.md) |
 | <a id="category-markup-edits"></a>Markup & targeted edits | 11 | 6 | **17** | [Open catalog →](categories/markup-edits.md) |
 | <a id="category-svg-design-assets"></a>SVG & design assets | 4 | 61 | **65** | [Open catalog →](categories/svg-design-assets.md) |
 | <a id="category-gif-animation"></a>GIF & animation | 89 | 5 | **94** | [Open catalog →](categories/gif-animation.md) |
 
-**[👉 Browse all 842 unique cases (paginated archive) →](docs/ALL_CASES.md)**
+**[👉 Browse all 844 unique cases (paginated archive) →](docs/ALL_CASES.md)**
 
 <a id="collection"></a>
 
@@ -562,11 +562,15 @@ All **15** curated copy-paste prompt recipes are indexed in [docs/FULL_PROMPTS.m
 
 <a id="cms-latest"></a>
 
-## 🆕 Recently added (713)
+## 🆕 Recently added (715)
 
 Automatically synced from Directus CMS (`content/cms-materials.json`). Images load directly from first-party R2 links without bloating Git; every entry has a standalone detail page under `cases/cms-*/`.
 
 <table>
+<tr>
+<td width="50%" valign="top"><a href="cases/cms-faaeb43b/README.md"><img src="https://awesome.raphael.app/materials/d87e43fd-c011-4ac4-adaa-cdaaf705d67e.jpg" alt="古董怀表里的微缩城市" width="360" /></a><br /><strong><a href="cases/cms-faaeb43b/README.md">古董怀表里的微缩城市</a></strong><br /><sub>Brand &amp; product visuals · 2026-12-16 · @RezAIT00</sub><br /><sub>Extreme macro photograph, focus-stacked and razor-sharp, of the open movement of an antique gold pocket watch lying on a green leather wa…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-3b27d703/README.md"><img src="https://awesome.raphael.app/materials/839ccd82-8efc-42a5-a820-6f2de14c6a5e.jpg" alt="异星生物的 35 毫米纪实肖像" width="360" /></a><br /><strong><a href="cases/cms-3b27d703/README.md">异星生物的 35 毫米纪实肖像</a></strong><br /><sub>Characters &amp; consistency · 2026-12-16 · @ozansihay</sub><br /><sub>Full-body photograph of an ugly alien creature standing in its own native world, unposed and candid, as if a photographer stumbled upon i…</sub></td>
+</tr>
 <tr>
 <td width="50%" valign="top"><a href="cases/cms-d3650934/README.md"><img src="https://awesome.raphael.app/materials/4055cca1-56c3-4d98-85e1-07b5c4e16164.jpg" alt="酒红针织与棕皮夹克的 Y2K 三联画" width="360" /></a><br /><strong><a href="cases/cms-d3650934/README.md">酒红针织与棕皮夹克的 Y2K 三联画</a></strong><br /><sub>Brand &amp; product visuals · 2026-12-16 · @john_my07</sub><br /><sub>Create an ultra-realistic, high-definition vertical 9:16 three-panel Y2K-inspired fashion editorial collage featuring an exceptionally be…</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-f673ff7e/README.md"><img src="https://awesome.raphael.app/materials/7992062d-c69d-4a5e-9de6-2705fd558a57.jpg" alt="黄底花丛时装纸雕海报" width="360" /></a><br /><strong><a href="cases/cms-f673ff7e/README.md">黄底花丛时装纸雕海报</a></strong><br /><sub>Posters &amp; typography · 2026-12-16 · @Just_sharon7</sub><br /><sub>Create a premium 3:4 vertical split-panel editorial art poster featuring [HERO SUBJECT], using [PRIMARY COLOR], [SECONDARY COLOR] and [AC…</sub></td>
@@ -575,36 +579,32 @@ Automatically synced from Directus CMS (`content/cms-materials.json`). Images lo
 <td width="50%" valign="top"><a href="cases/cms-af2e1953/README.md"><img src="https://awesome.raphael.app/materials/8191df58-3800-4c78-bd90-eb8becac372c.jpg" alt="闪光灯下举起小狗的人像" width="360" /></a><br /><strong><a href="cases/cms-af2e1953/README.md">闪光灯下举起小狗的人像</a></strong><br /><sub>Brand &amp; product visuals · 2026-12-16 · @Satori_btc</sub><br /><sub>A candid 35mm film direct-flash snapshot taken at very close range with an ultra-wide lens, looking slightly upward in a cozy, lived-in a…</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-807bd476/README.md"><img src="https://awesome.raphael.app/materials/2a0a39f4-7199-4d94-9a08-b4435eaa6e14.jpg" alt="薄荷绿花篮踏板车纸雕海报" width="360" /></a><br /><strong><a href="cases/cms-807bd476/README.md">薄荷绿花篮踏板车纸雕海报</a></strong><br /><sub>Posters &amp; typography · 2026-12-16 · @Just_sharon7</sub><br /><sub>Create a premium 3:4 vertical split-panel editorial art poster featuring [HERO SUBJECT], using [PRIMARY COLOR], [SECONDARY COLOR] and [AC…</sub></td>
 </tr>
-<tr>
-<td width="50%" valign="top"><a href="cases/cms-043c3b0d/README.md"><img src="https://awesome.raphael.app/materials/154210f8-5d52-4fff-8225-daedf845966f.jpg" alt="红衣与花径纸雕海报" width="360" /></a><br /><strong><a href="cases/cms-043c3b0d/README.md">红衣与花径纸雕海报</a></strong><br /><sub>Posters &amp; typography · 2026-12-16 · @Just_sharon7</sub><br /><sub>Create a premium 3:4 vertical split-panel editorial art poster featuring [HERO SUBJECT], using [PRIMARY COLOR], [SECONDARY COLOR] and [AC…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-f7d1da0a/README.md"><img src="https://awesome.raphael.app/materials/7cfa3803-9949-44fd-a54a-8261d5f60640.jpg" alt="书堆旁的橘猫纸雕海报" width="360" /></a><br /><strong><a href="cases/cms-f7d1da0a/README.md">书堆旁的橘猫纸雕海报</a></strong><br /><sub>Posters &amp; typography · 2026-12-16 · @Just_sharon7</sub><br /><sub>Create a premium 3:4 vertical split-panel editorial art poster featuring [HERO SUBJECT], using [PRIMARY COLOR], [SECONDARY COLOR] and [AC…</sub></td>
-</tr>
 </table>
 
 | # | Added | Example | Category | Author | Original source |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-16 | [酒红针织与棕皮夹克的 Y2K 三联画](cases/cms-d3650934/README.md) | Brand & product visuals | [@john_my07](https://x.com/john_my07) | [Post](https://x.com/john_my07/status/2132835570527395973) · [R2](https://awesome.raphael.app/materials/4055cca1-56c3-4d98-85e1-07b5c4e16164.jpg) |
-| 2 | 2026-12-16 | [黄底花丛时装纸雕海报](cases/cms-f673ff7e/README.md) | Posters & typography | [@Just_sharon7](https://x.com/Just_sharon7) | [Post](https://x.com/Just_sharon7/status/2131602577074577627) · [R2](https://awesome.raphael.app/materials/7992062d-c69d-4a5e-9de6-2705fd558a57.jpg) |
-| 3 | 2026-12-16 | [闪光灯下举起小狗的人像](cases/cms-af2e1953/README.md) | Brand & product visuals | [@Satori_btc](https://x.com/Satori_btc) | [Post](https://x.com/Satori_btc/status/2132432422084243486) · [R2](https://awesome.raphael.app/materials/8191df58-3800-4c78-bd90-eb8becac372c.jpg) |
-| 4 | 2026-12-16 | [薄荷绿花篮踏板车纸雕海报](cases/cms-807bd476/README.md) | Posters & typography | [@Just_sharon7](https://x.com/Just_sharon7) | [Post](https://x.com/Just_sharon7/status/2131602577074577627) · [R2](https://awesome.raphael.app/materials/2a0a39f4-7199-4d94-9a08-b4435eaa6e14.jpg) |
-| 5 | 2026-12-16 | [红衣与花径纸雕海报](cases/cms-043c3b0d/README.md) | Posters & typography | [@Just_sharon7](https://x.com/Just_sharon7) | [Post](https://x.com/Just_sharon7/status/2131602577074577627) · [R2](https://awesome.raphael.app/materials/154210f8-5d52-4fff-8225-daedf845966f.jpg) |
-| 6 | 2026-12-16 | [书堆旁的橘猫纸雕海报](cases/cms-f7d1da0a/README.md) | Posters & typography | [@Just_sharon7](https://x.com/Just_sharon7) | [Post](https://x.com/Just_sharon7/status/2131602577074577627) · [R2](https://awesome.raphael.app/materials/7cfa3803-9949-44fd-a54a-8261d5f60640.jpg) |
-| 7 | 2026-12-16 | [复古像素风冒险游戏场景](cases/cms-62175fc2/README.md) | Brand & product visuals | [@javilopen](https://x.com/javilopen) | [Post](https://x.com/javilopen/status/2130805762167644368) · [R2](https://awesome.raphael.app/materials/5e2e2b8c-1612-46de-9d91-38d5636f0e94.jpg) |
-| 8 | 2026-12-16 | [闪光灯下跃起的虎斑猫（Nano Banana 3）](cases/cms-09a3ab29/README.md) | Interiors & architecture | [@VibeEverything](https://x.com/VibeEverything) | [Post](https://x.com/VibeEverything/status/2132040258556694547) · [R2](https://awesome.raphael.app/materials/06899439-12dd-4b94-955c-df0aba5da8e9.jpg) |
-| 9 | 2026-12-15 | [立体纸雕戏台｜花木兰](cases/cms-e451453f/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132743200632950895) · [R2](https://awesome.raphael.app/materials/51997717-ba86-4b77-b468-00702fee6dd1.jpg) |
-| 10 | 2026-12-15 | [立体纸雕戏台｜白蛇传·断桥](cases/cms-c4abb32f/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132743200632950895) · [R2](https://awesome.raphael.app/materials/f7707545-d8b8-4db7-83a7-c8743fa32eeb.jpg) |
-| 11 | 2026-12-15 | [立体纸雕戏台｜牡丹亭·游园惊梦](cases/cms-bfec40e4/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132743200632950895) · [R2](https://awesome.raphael.app/materials/a6b6c0e2-1212-4f45-a2b4-93fddbd62d9d.jpg) |
-| 12 | 2026-12-15 | [立体纸雕戏台｜贵妃醉酒](cases/cms-aaa0c15d/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132743200632950895) · [R2](https://awesome.raphael.app/materials/99394dca-dd67-41f4-a42c-a70c58df4827.jpg) |
-| 13 | 2026-12-15 | [立体纸雕戏台｜霸王别姬](cases/cms-ef6fb6a8/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132743200632950895) · [R2](https://awesome.raphael.app/materials/72904541-de97-40b0-bb73-22de3b8da419.jpg) |
-| 14 | 2026-12-15 | [立体纸雕戏台｜梁祝·十八相送](cases/cms-4d2fa7a5/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132743200632950895) · [R2](https://awesome.raphael.app/materials/ec3645f3-0ff9-458a-a42c-8515ef9bd7e3.jpg) |
-| 15 | 2026-12-15 | [热带网球场上的浅粉裙换色](cases/cms-6c430733/README.md) | Brand & product visuals | [@filipugc](https://x.com/filipugc) | [Post](https://x.com/filipugc/status/2130136904914096455) · [R2](https://awesome.raphael.app/materials/1ad54c84-b2bf-4a96-9362-e9c8483d4fc4.jpg) |
-| 16 | 2026-12-15 | [闪光灯下的短发女子与跃起的虎斑猫](cases/cms-b38f610e/README.md) | Interiors & architecture | [@VibeEverything](https://x.com/VibeEverything) | [Post](https://x.com/VibeEverything/status/2132040258556694547) · [R2](https://awesome.raphael.app/materials/f5f57328-560e-4190-9063-0c64310f4279.jpg) |
-| 17 | 2026-12-15 | [传统皮影戏｜舞台对峙](cases/cms-07079ed0/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2122167710326898859) · [R2](https://awesome.raphael.app/materials/074b580e-a671-4839-8ab9-13f6b7ed21ed.jpg) |
-| 18 | 2026-12-15 | [传统皮影戏｜三人同台](cases/cms-687bdaf6/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2122167710326898859) · [R2](https://awesome.raphael.app/materials/773be700-f7c7-487f-bf92-34cc55de22c5.jpg) |
-| 19 | 2026-12-15 | [传统皮影戏｜格纹少年与粉衣少女](cases/cms-63a1e705/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2122167710326898859) · [R2](https://awesome.raphael.app/materials/1007b928-95ff-4d66-a4db-20e1d72a3bcf.jpg) |
-| 20 | 2026-12-15 | [传统皮影戏｜红衣少女与月杖](cases/cms-fc3b0a17/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2122167710326898859) · [R2](https://awesome.raphael.app/materials/eacaf2b6-e693-427c-9b68-5b43772164bd.jpg) |
+| 1 | 2026-12-16 | [古董怀表里的微缩城市](cases/cms-faaeb43b/README.md) | Brand & product visuals | [@RezAIT00](https://x.com/RezAIT00) | [Post](https://x.com/RezAIT00/status/2130350139990511650) · [R2](https://awesome.raphael.app/materials/d87e43fd-c011-4ac4-adaa-cdaaf705d67e.jpg) |
+| 2 | 2026-12-16 | [异星生物的 35 毫米纪实肖像](cases/cms-3b27d703/README.md) | Characters & consistency | [@ozansihay](https://x.com/ozansihay) | [Post](https://x.com/ozansihay/status/2125309364755997043) · [R2](https://awesome.raphael.app/materials/839ccd82-8efc-42a5-a820-6f2de14c6a5e.jpg) |
+| 3 | 2026-12-16 | [酒红针织与棕皮夹克的 Y2K 三联画](cases/cms-d3650934/README.md) | Brand & product visuals | [@john_my07](https://x.com/john_my07) | [Post](https://x.com/john_my07/status/2132835570527395973) · [R2](https://awesome.raphael.app/materials/4055cca1-56c3-4d98-85e1-07b5c4e16164.jpg) |
+| 4 | 2026-12-16 | [黄底花丛时装纸雕海报](cases/cms-f673ff7e/README.md) | Posters & typography | [@Just_sharon7](https://x.com/Just_sharon7) | [Post](https://x.com/Just_sharon7/status/2131602577074577627) · [R2](https://awesome.raphael.app/materials/7992062d-c69d-4a5e-9de6-2705fd558a57.jpg) |
+| 5 | 2026-12-16 | [闪光灯下举起小狗的人像](cases/cms-af2e1953/README.md) | Brand & product visuals | [@Satori_btc](https://x.com/Satori_btc) | [Post](https://x.com/Satori_btc/status/2132432422084243486) · [R2](https://awesome.raphael.app/materials/8191df58-3800-4c78-bd90-eb8becac372c.jpg) |
+| 6 | 2026-12-16 | [薄荷绿花篮踏板车纸雕海报](cases/cms-807bd476/README.md) | Posters & typography | [@Just_sharon7](https://x.com/Just_sharon7) | [Post](https://x.com/Just_sharon7/status/2131602577074577627) · [R2](https://awesome.raphael.app/materials/2a0a39f4-7199-4d94-9a08-b4435eaa6e14.jpg) |
+| 7 | 2026-12-16 | [红衣与花径纸雕海报](cases/cms-043c3b0d/README.md) | Posters & typography | [@Just_sharon7](https://x.com/Just_sharon7) | [Post](https://x.com/Just_sharon7/status/2131602577074577627) · [R2](https://awesome.raphael.app/materials/154210f8-5d52-4fff-8225-daedf845966f.jpg) |
+| 8 | 2026-12-16 | [书堆旁的橘猫纸雕海报](cases/cms-f7d1da0a/README.md) | Posters & typography | [@Just_sharon7](https://x.com/Just_sharon7) | [Post](https://x.com/Just_sharon7/status/2131602577074577627) · [R2](https://awesome.raphael.app/materials/7cfa3803-9949-44fd-a54a-8261d5f60640.jpg) |
+| 9 | 2026-12-16 | [复古像素风冒险游戏场景](cases/cms-62175fc2/README.md) | Brand & product visuals | [@javilopen](https://x.com/javilopen) | [Post](https://x.com/javilopen/status/2130805762167644368) · [R2](https://awesome.raphael.app/materials/5e2e2b8c-1612-46de-9d91-38d5636f0e94.jpg) |
+| 10 | 2026-12-16 | [闪光灯下跃起的虎斑猫（Nano Banana 3）](cases/cms-09a3ab29/README.md) | Interiors & architecture | [@VibeEverything](https://x.com/VibeEverything) | [Post](https://x.com/VibeEverything/status/2132040258556694547) · [R2](https://awesome.raphael.app/materials/06899439-12dd-4b94-955c-df0aba5da8e9.jpg) |
+| 11 | 2026-12-15 | [立体纸雕戏台｜花木兰](cases/cms-e451453f/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132743200632950895) · [R2](https://awesome.raphael.app/materials/51997717-ba86-4b77-b468-00702fee6dd1.jpg) |
+| 12 | 2026-12-15 | [立体纸雕戏台｜白蛇传·断桥](cases/cms-c4abb32f/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132743200632950895) · [R2](https://awesome.raphael.app/materials/f7707545-d8b8-4db7-83a7-c8743fa32eeb.jpg) |
+| 13 | 2026-12-15 | [立体纸雕戏台｜牡丹亭·游园惊梦](cases/cms-bfec40e4/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132743200632950895) · [R2](https://awesome.raphael.app/materials/a6b6c0e2-1212-4f45-a2b4-93fddbd62d9d.jpg) |
+| 14 | 2026-12-15 | [立体纸雕戏台｜贵妃醉酒](cases/cms-aaa0c15d/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132743200632950895) · [R2](https://awesome.raphael.app/materials/99394dca-dd67-41f4-a42c-a70c58df4827.jpg) |
+| 15 | 2026-12-15 | [立体纸雕戏台｜霸王别姬](cases/cms-ef6fb6a8/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132743200632950895) · [R2](https://awesome.raphael.app/materials/72904541-de97-40b0-bb73-22de3b8da419.jpg) |
+| 16 | 2026-12-15 | [立体纸雕戏台｜梁祝·十八相送](cases/cms-4d2fa7a5/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132743200632950895) · [R2](https://awesome.raphael.app/materials/ec3645f3-0ff9-458a-a42c-8515ef9bd7e3.jpg) |
+| 17 | 2026-12-15 | [热带网球场上的浅粉裙换色](cases/cms-6c430733/README.md) | Brand & product visuals | [@filipugc](https://x.com/filipugc) | [Post](https://x.com/filipugc/status/2130136904914096455) · [R2](https://awesome.raphael.app/materials/1ad54c84-b2bf-4a96-9362-e9c8483d4fc4.jpg) |
+| 18 | 2026-12-15 | [闪光灯下的短发女子与跃起的虎斑猫](cases/cms-b38f610e/README.md) | Interiors & architecture | [@VibeEverything](https://x.com/VibeEverything) | [Post](https://x.com/VibeEverything/status/2132040258556694547) · [R2](https://awesome.raphael.app/materials/f5f57328-560e-4190-9063-0c64310f4279.jpg) |
+| 19 | 2026-12-15 | [传统皮影戏｜舞台对峙](cases/cms-07079ed0/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2122167710326898859) · [R2](https://awesome.raphael.app/materials/074b580e-a671-4839-8ab9-13f6b7ed21ed.jpg) |
+| 20 | 2026-12-15 | [传统皮影戏｜三人同台](cases/cms-687bdaf6/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2122167710326898859) · [R2](https://awesome.raphael.app/materials/773be700-f7c7-487f-bf92-34cc55de22c5.jpg) |
 
-Showing the latest 20 of 713 synced CMS items. Browse the [complete paginated archive](docs/ALL_CASES.md) or raw JSON in [`content/cms-materials.json`](content/cms-materials.json).
+Showing the latest 20 of 715 synced CMS items. Browse the [complete paginated archive](docs/ALL_CASES.md) or raw JSON in [`content/cms-materials.json`](content/cms-materials.json).
 
 <a id="using"></a>
 
