@@ -4,7 +4,7 @@
 
 [← Back to README](../README.md) · [All cases](../docs/ALL_CASES.md) · [简体中文](infographics.zh-CN.md)
 
-Total: **24** (8 curated + 16 new CMS) · Last sync: `2026-12-17 15:05:05 UTC` / `2026-12-17 23:05:05 UTC+8`
+Total: **24** (8 curated + 16 new CMS) · Last sync: `2026-12-17 20:34:05 UTC` / `2026-12-18 04:34:05 UTC+8`
 
 | # | Added / Type | Example | Author | Prompt | Original source |
 | ---: | --- | --- | --- | --- | --- |

@@ -4,7 +4,7 @@
 
 [← 返回首页 README](../README.zh-CN.md) · [全部案例索引](../docs/ALL_CASES.zh-CN.md) · [English](posters-typography.md)
 
-本分类合计：**312**（9 精选 + 303 CMS 新增） · 最后同步：`2026-12-17 15:05:05 UTC` / `2026-12-17 23:05:05 UTC+8`
+本分类合计：**312**（9 精选 + 303 CMS 新增） · 最后同步：`2026-12-17 20:34:05 UTC` / `2026-12-18 04:34:05 UTC+8`
 
 [← 上一页](posters-typography-page-2.zh-CN.md) · 第 3 / 4 页 · [下一页 →](posters-typography-page-4.zh-CN.md)
 
