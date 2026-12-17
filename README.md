@@ -25,7 +25,7 @@
 
 | Unique cases | CMS synced rows | Last sync (UTC) | Last sync (UTC+8) | Full archive |
 | ---: | ---: | --- | --- | --- |
-| **851** | **722** | `2026-12-17 05:52:05` | `2026-12-17 13:52:05` | [Browse all 851 cases →](docs/ALL_CASES.md) |
+| **864** | **735** | `2026-12-17 15:05:05` | `2026-12-17 23:05:05` | [Browse all 864 cases →](docs/ALL_CASES.md) |
 
 ---
 
@@ -58,7 +58,7 @@ Free generation uses the basic mode. Other models have their own credit and plan
 
 ## 🏷️ Browse by category
 
-[All (851)](#all-cases) · [Posters & typography (311)](#category-posters-typography) · [Characters & consistency (199)](#category-characters-consistency) · [Brand & product visuals (121)](#category-brand-products) · [GIF & animation (94)](#category-gif-animation) · [SVG & design assets (65)](#category-svg-design-assets) · [Infographics (23)](#category-infographics) · [Interiors & architecture (21)](#category-interiors-architecture) · [Markup & targeted edits (17)](#category-markup-edits)
+[All (864)](#all-cases) · [Posters & typography (312)](#category-posters-typography) · [Characters & consistency (201)](#category-characters-consistency) · [Brand & product visuals (129)](#category-brand-products) · [GIF & animation (95)](#category-gif-animation) · [SVG & design assets (65)](#category-svg-design-assets) · [Infographics (24)](#category-infographics) · [Interiors & architecture (21)](#category-interiors-architecture) · [Markup & targeted edits (17)](#category-markup-edits)
 
 <a id="contents"></a>
 
@@ -154,14 +154,14 @@ curl https://api.openai.com/v1/images/generations \
 
 | **Metric** | **Count** |
 | --- | --- |
-| 📝 Total prompts | **849** |
+| 📝 Total prompts | **862** |
 | ⭐ Featured | **12** |
-| 🗂️ CMS materials | **722** |
-| 🔄 Last updated | **2026-12-17 UTC 05:52:05** |
-| 📚 Total unique cases | **851** (158 curated + 693 new CMS; 29 matched curated) |
-| 📂 Complete archive | [All 851 cases (paginated, &lt;=96 KB)](docs/ALL_CASES.md) · [By category](#all-cases) |
+| 🗂️ CMS materials | **735** |
+| 🔄 Last updated | **2026-12-17 UTC 15:05:05** |
+| 📚 Total unique cases | **864** (158 curated + 706 new CMS; 29 matched curated) |
+| 📂 Complete archive | [All 864 cases (paginated, &lt;=96 KB)](docs/ALL_CASES.md) · [By category](#all-cases) |
 
-<!-- cms-stats 722 2026-12-17T05:52:05Z -->
+<!-- cms-stats 735 2026-12-17T15:05:05Z -->
 
 <a id="featured"></a>
 
@@ -543,16 +543,16 @@ To keep GitHub server-side rendering (SSR) fast and prevent GitHub’s 512 KiB R
 
 | Category | Curated | New CMS | Total | Catalog |
 | --- | ---: | ---: | ---: | --- |
-| <a id="category-brand-products"></a>Brand & product visuals | 8 | 113 | **121** | [Open catalog →](categories/brand-products.md) |
-| <a id="category-posters-typography"></a>Posters & typography | 9 | 302 | **311** | [Open catalog →](categories/posters-typography.md) |
-| <a id="category-infographics"></a>Infographics | 8 | 15 | **23** | [Open catalog →](categories/infographics.md) |
+| <a id="category-brand-products"></a>Brand & product visuals | 8 | 121 | **129** | [Open catalog →](categories/brand-products.md) |
+| <a id="category-posters-typography"></a>Posters & typography | 9 | 303 | **312** | [Open catalog →](categories/posters-typography.md) |
+| <a id="category-infographics"></a>Infographics | 8 | 16 | **24** | [Open catalog →](categories/infographics.md) |
 | <a id="category-interiors-architecture"></a>Interiors & architecture | 3 | 18 | **21** | [Open catalog →](categories/interiors-architecture.md) |
-| <a id="category-characters-consistency"></a>Characters & consistency | 26 | 173 | **199** | [Open catalog →](categories/characters-consistency.md) |
+| <a id="category-characters-consistency"></a>Characters & consistency | 26 | 175 | **201** | [Open catalog →](categories/characters-consistency.md) |
 | <a id="category-markup-edits"></a>Markup & targeted edits | 11 | 6 | **17** | [Open catalog →](categories/markup-edits.md) |
 | <a id="category-svg-design-assets"></a>SVG & design assets | 4 | 61 | **65** | [Open catalog →](categories/svg-design-assets.md) |
-| <a id="category-gif-animation"></a>GIF & animation | 89 | 5 | **94** | [Open catalog →](categories/gif-animation.md) |
+| <a id="category-gif-animation"></a>GIF & animation | 89 | 6 | **95** | [Open catalog →](categories/gif-animation.md) |
 
-**[👉 Browse all 851 unique cases (paginated archive) →](docs/ALL_CASES.md)**
+**[👉 Browse all 864 unique cases (paginated archive) →](docs/ALL_CASES.md)**
 
 <a id="collection"></a>
 
@@ -562,49 +562,49 @@ All **15** curated copy-paste prompt recipes are indexed in [docs/FULL_PROMPTS.m
 
 <a id="cms-latest"></a>
 
-## 🆕 Recently added (722)
+## 🆕 Recently added (735)
 
 Automatically synced from Directus CMS (`content/cms-materials.json`). Images load directly from first-party R2 links without bloating Git; every entry has a standalone detail page under `cases/cms-*/`.
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-a0ec76c5/README.md"><img src="https://awesome.raphael.app/materials/3091a039-2ead-4455-8c35-e1453cde595b.jpg" alt="达芬奇风格的像素图书馆夜景" width="360" /></a><br /><strong><a href="cases/cms-a0ec76c5/README.md">达芬奇风格的像素图书馆夜景</a></strong><br /><sub>Brand &amp; product visuals · 2026-12-17 · @javilopen</sub><br /><sub>Exactly the same pixel art, dithering, and style than &lt;&lt;&lt;img1&gt;&gt;&gt; Different colors At night, incredible illumination. No characters. A EGA…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-bcb80e60/README.md"><img src="https://awesome.raphael.app/materials/6b062cee-13d4-4545-a146-e8f508329dba.jpg" alt="丛林遗迹考古现场的像素插画" width="360" /></a><br /><strong><a href="cases/cms-bcb80e60/README.md">丛林遗迹考古现场的像素插画</a></strong><br /><sub>Brand &amp; product visuals · 2026-12-17 · @javilopen</sub><br /><sub>Exactly the same pixel art, dithering, and style than &lt;&lt;&lt;img1&gt;&gt; But different colors. A EGA, 16 colors palette, pixel-perfect retro dithe…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-adee6f4d/README.md"><img src="https://awesome.raphael.app/materials/3c044118-809d-40b3-a24a-5b8452c2d95e.jpg" alt="四款电子产品的黑白工程图解" width="360" /></a><br /><strong><a href="cases/cms-adee6f4d/README.md">四款电子产品的黑白工程图解</a></strong><br /><sub>Infographics · 2026-12-17 · @EvoLinkAi</sub><br /><sub>Create one square monochrome technical infographic on a pure white background, divided into an even 2×2 grid with balanced negative space…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-6a6bdbda/README.md"><img src="https://awesome.raphael.app/materials/a989962f-992b-4c8a-bc84-ebbe4a1dd935.jpg" alt="粉色盐沼上的悬浮金属球" width="360" /></a><br /><strong><a href="cases/cms-6a6bdbda/README.md">粉色盐沼上的悬浮金属球</a></strong><br /><sub>Brand &amp; product visuals · 2026-12-17 · @Hlivliver</sub><br /><sub>12.Surrealist cinematic wide-angle photograph set across a vast pale-pink cracked salt flat at twilight beneath a cloudless pastel-lavend…</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-7ff105b4/README.md"><img src="https://awesome.raphael.app/materials/083f38cc-73f5-4474-9505-819caee3f45a.jpg" alt="复古像素风的空教堂" width="360" /></a><br /><strong><a href="cases/cms-7ff105b4/README.md">复古像素风的空教堂</a></strong><br /><sub>Brand &amp; product visuals · 2026-12-17 · @javilopen</sub><br /><sub>Exactly the same pixel art, dithering, and style than &lt;&lt;&lt;img1&gt;&gt;&gt; But different colors. A EGA, 16 colors palette, pixel-perfect retro dith…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-466b73b0/README.md"><img src="https://awesome.raphael.app/materials/afabf9e5-9ef7-45a7-97b8-ba5d13c461da.jpg" alt="闪光灯下的短发女子与跃起的虎斑猫（Ideogram 4.6）" width="360" /></a><br /><strong><a href="cases/cms-466b73b0/README.md">闪光灯下的短发女子与跃起的虎斑猫（Ideogram 4.6）</a></strong><br /><sub>Interiors &amp; architecture · 2026-12-17 · @VibeEverything</sub><br /><sub>A candid direct-flash snapshot taken at very close range with an ultra-wide lens, looking slightly upward toward the ceiling of a small r…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-7fa5e38a/README.md"><img src="https://awesome.raphael.app/materials/1b41407e-1db6-421e-82bd-a169b5879029.jpg" alt="博物馆中庭的悬空丝带雕塑" width="360" /></a><br /><strong><a href="cases/cms-7fa5e38a/README.md">博物馆中庭的悬空丝带雕塑</a></strong><br /><sub>Brand &amp; product visuals · 2026-12-17 · @Hlivliver</sub><br /><sub>11.Architectural fine-art photograph inside a soaring minimalist pale-limestone museum atrium. Suspended from the ceiling is a sweeping k…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-7a24567f/README.md"><img src="https://awesome.raphael.app/materials/1ecc0b24-5847-49c4-8a22-90d74059bcea.jpg" alt="飞溅液体中的悬浮香水瓶" width="360" /></a><br /><strong><a href="cases/cms-7a24567f/README.md">飞溅液体中的悬浮香水瓶</a></strong><br /><sub>Brand &amp; product visuals · 2026-12-17 · @Hlivliver</sub><br /><sub>10.High-speed commercial luxury still-life photograph captured with a 1/8000s strobe flash against a seamless matte warm bone-white cyclo…</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-368e7a07/README.md"><img src="https://awesome.raphael.app/materials/6e4967ed-c8a9-4161-a341-b4f3249b850c.jpg" alt="闪光灯下的短发女子与跃起的虎斑猫（MiniMax H3 Image）" width="360" /></a><br /><strong><a href="cases/cms-368e7a07/README.md">闪光灯下的短发女子与跃起的虎斑猫（MiniMax H3 Image）</a></strong><br /><sub>Interiors &amp; architecture · 2026-12-17 · @VibeEverything</sub><br /><sub>A candid direct-flash snapshot taken at very close range with an ultra-wide lens, looking slightly upward toward the ceiling of a small r…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-1071cc34/README.md"><img src="https://awesome.raphael.app/materials/9b25bcc3-b42f-4d16-b119-989eca44975b.jpg" alt="闪光灯下的短发女子与跃起的虎斑猫（Kling Image 4.0）" width="360" /></a><br /><strong><a href="cases/cms-1071cc34/README.md">闪光灯下的短发女子与跃起的虎斑猫（Kling Image 4.0）</a></strong><br /><sub>Interiors &amp; architecture · 2026-12-17 · @VibeEverything</sub><br /><sub>A candid direct-flash snapshot taken at very close range with an ultra-wide lens, looking slightly upward toward the ceiling of a small r…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-c52fa0af/README.md"><img src="https://awesome.raphael.app/materials/2f73db10-557b-433a-a5e5-0d4d6684a8e5.jpg" alt="《形与光》瑞士风格展览海报" width="360" /></a><br /><strong><a href="cases/cms-c52fa0af/README.md">《形与光》瑞士风格展览海报</a></strong><br /><sub>Posters &amp; typography · 2026-12-17 · @Hlivliver</sub><br /><sub>8.Overhead flat-lay studio photograph of a minimalist Swiss exhibition poster on heavy uncoated warm-white cotton paper. Bold black grote…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-909a2815/README.md"><img src="https://awesome.raphael.app/materials/e35714d2-0213-4a22-948d-ee8c0bf03c98.jpg" alt="跃起的舞者与瑞士现代主义拼贴" width="360" /></a><br /><strong><a href="cases/cms-909a2815/README.md">跃起的舞者与瑞士现代主义拼贴</a></strong><br /><sub>Characters &amp; consistency · 2026-12-17 · @Hlivliver</sub><br /><sub>9.Contemporary mixed-media editorial artwork blending vintage monochrome photography with Swiss modernist collage and risograph print aes…</sub></td>
 </tr>
 </table>
 
 | # | Added | Example | Category | Author | Original source |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-17 | [达芬奇风格的像素图书馆夜景](cases/cms-a0ec76c5/README.md) | Brand & product visuals | [@javilopen](https://x.com/javilopen) | [Post](https://x.com/javilopen/status/2130979978086916595) · [R2](https://awesome.raphael.app/materials/3091a039-2ead-4455-8c35-e1453cde595b.jpg) |
-| 2 | 2026-12-17 | [丛林遗迹考古现场的像素插画](cases/cms-bcb80e60/README.md) | Brand & product visuals | [@javilopen](https://x.com/javilopen) | [Post](https://x.com/javilopen/status/2130978833486499879) · [R2](https://awesome.raphael.app/materials/6b062cee-13d4-4545-a146-e8f508329dba.jpg) |
-| 3 | 2026-12-17 | [复古像素风的空教堂](cases/cms-7ff105b4/README.md) | Brand & product visuals | [@javilopen](https://x.com/javilopen) | [Post](https://x.com/javilopen/status/2130974831050891358) · [R2](https://awesome.raphael.app/materials/083f38cc-73f5-4474-9505-819caee3f45a.jpg) |
-| 4 | 2026-12-17 | [闪光灯下的短发女子与跃起的虎斑猫（Ideogram 4.6）](cases/cms-466b73b0/README.md) | Interiors & architecture | [@VibeEverything](https://x.com/VibeEverything) | [Post](https://x.com/VibeEverything/status/2132040258556694547) · [R2](https://awesome.raphael.app/materials/afabf9e5-9ef7-45a7-97b8-ba5d13c461da.jpg) |
-| 5 | 2026-12-17 | [闪光灯下的短发女子与跃起的虎斑猫（MiniMax H3 Image）](cases/cms-368e7a07/README.md) | Interiors & architecture | [@VibeEverything](https://x.com/VibeEverything) | [Post](https://x.com/VibeEverything/status/2132040258556694547) · [R2](https://awesome.raphael.app/materials/6e4967ed-c8a9-4161-a341-b4f3249b850c.jpg) |
-| 6 | 2026-12-17 | [闪光灯下的短发女子与跃起的虎斑猫（Kling Image 4.0）](cases/cms-1071cc34/README.md) | Interiors & architecture | [@VibeEverything](https://x.com/VibeEverything) | [Post](https://x.com/VibeEverything/status/2132040258556694547) · [R2](https://awesome.raphael.app/materials/9b25bcc3-b42f-4d16-b119-989eca44975b.jpg) |
-| 7 | 2026-12-17 | [闪光灯下的短发女子与跃起的虎斑猫（Seedream 5.0 Pro）](cases/cms-6718f105/README.md) | Interiors & architecture | [@VibeEverything](https://x.com/VibeEverything) | [Post](https://x.com/VibeEverything/status/2132040258556694547) · [R2](https://awesome.raphael.app/materials/bc75de65-0af6-4af1-b7ea-e6542aaa0ff5.jpg) |
-| 8 | 2026-12-16 | [古董怀表里的微缩城市](cases/cms-faaeb43b/README.md) | Brand & product visuals | [@RezAIT00](https://x.com/RezAIT00) | [Post](https://x.com/RezAIT00/status/2130350139990511650) · [R2](https://awesome.raphael.app/materials/d87e43fd-c011-4ac4-adaa-cdaaf705d67e.jpg) |
-| 9 | 2026-12-16 | [异星生物的 35 毫米纪实肖像](cases/cms-3b27d703/README.md) | Characters & consistency | [@ozansihay](https://x.com/ozansihay) | [Post](https://x.com/ozansihay/status/2125309364755997043) · [R2](https://awesome.raphael.app/materials/839ccd82-8efc-42a5-a820-6f2de14c6a5e.jpg) |
-| 10 | 2026-12-16 | [酒红针织与棕皮夹克的 Y2K 三联画](cases/cms-d3650934/README.md) | Brand & product visuals | [@john_my07](https://x.com/john_my07) | [Post](https://x.com/john_my07/status/2132835570527395973) · [R2](https://awesome.raphael.app/materials/4055cca1-56c3-4d98-85e1-07b5c4e16164.jpg) |
-| 11 | 2026-12-16 | [黄底花丛时装纸雕海报](cases/cms-f673ff7e/README.md) | Posters & typography | [@Just_sharon7](https://x.com/Just_sharon7) | [Post](https://x.com/Just_sharon7/status/2131602577074577627) · [R2](https://awesome.raphael.app/materials/7992062d-c69d-4a5e-9de6-2705fd558a57.jpg) |
-| 12 | 2026-12-16 | [闪光灯下举起小狗的人像](cases/cms-af2e1953/README.md) | Brand & product visuals | [@Satori_btc](https://x.com/Satori_btc) | [Post](https://x.com/Satori_btc/status/2132432422084243486) · [R2](https://awesome.raphael.app/materials/8191df58-3800-4c78-bd90-eb8becac372c.jpg) |
-| 13 | 2026-12-16 | [薄荷绿花篮踏板车纸雕海报](cases/cms-807bd476/README.md) | Posters & typography | [@Just_sharon7](https://x.com/Just_sharon7) | [Post](https://x.com/Just_sharon7/status/2131602577074577627) · [R2](https://awesome.raphael.app/materials/2a0a39f4-7199-4d94-9a08-b4435eaa6e14.jpg) |
-| 14 | 2026-12-16 | [红衣与花径纸雕海报](cases/cms-043c3b0d/README.md) | Posters & typography | [@Just_sharon7](https://x.com/Just_sharon7) | [Post](https://x.com/Just_sharon7/status/2131602577074577627) · [R2](https://awesome.raphael.app/materials/154210f8-5d52-4fff-8225-daedf845966f.jpg) |
-| 15 | 2026-12-16 | [书堆旁的橘猫纸雕海报](cases/cms-f7d1da0a/README.md) | Posters & typography | [@Just_sharon7](https://x.com/Just_sharon7) | [Post](https://x.com/Just_sharon7/status/2131602577074577627) · [R2](https://awesome.raphael.app/materials/7cfa3803-9949-44fd-a54a-8261d5f60640.jpg) |
-| 16 | 2026-12-16 | [复古像素风冒险游戏场景](cases/cms-62175fc2/README.md) | Brand & product visuals | [@javilopen](https://x.com/javilopen) | [Post](https://x.com/javilopen/status/2130805762167644368) · [R2](https://awesome.raphael.app/materials/5e2e2b8c-1612-46de-9d91-38d5636f0e94.jpg) |
-| 17 | 2026-12-16 | [闪光灯下跃起的虎斑猫（Nano Banana 3）](cases/cms-09a3ab29/README.md) | Interiors & architecture | [@VibeEverything](https://x.com/VibeEverything) | [Post](https://x.com/VibeEverything/status/2132040258556694547) · [R2](https://awesome.raphael.app/materials/06899439-12dd-4b94-955c-df0aba5da8e9.jpg) |
-| 18 | 2026-12-15 | [立体纸雕戏台｜花木兰](cases/cms-e451453f/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132743200632950895) · [R2](https://awesome.raphael.app/materials/51997717-ba86-4b77-b468-00702fee6dd1.jpg) |
-| 19 | 2026-12-15 | [立体纸雕戏台｜白蛇传·断桥](cases/cms-c4abb32f/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132743200632950895) · [R2](https://awesome.raphael.app/materials/f7707545-d8b8-4db7-83a7-c8743fa32eeb.jpg) |
-| 20 | 2026-12-15 | [立体纸雕戏台｜牡丹亭·游园惊梦](cases/cms-bfec40e4/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132743200632950895) · [R2](https://awesome.raphael.app/materials/a6b6c0e2-1212-4f45-a2b4-93fddbd62d9d.jpg) |
+| 1 | 2026-12-17 | [四款电子产品的黑白工程图解](cases/cms-adee6f4d/README.md) | Infographics | [@EvoLinkAi](https://x.com/EvoLinkAi) | [Post](https://x.com/EvoLinkAi/status/2118961650279571840) · [R2](https://awesome.raphael.app/materials/3c044118-809d-40b3-a24a-5b8452c2d95e.jpg) |
+| 2 | 2026-12-17 | [粉色盐沼上的悬浮金属球](cases/cms-6a6bdbda/README.md) | Brand & product visuals | [@Hlivliver](https://x.com/Hlivliver) | [Post](https://x.com/Hlivliver/status/2130939138467913828) · [R2](https://awesome.raphael.app/materials/a989962f-992b-4c8a-bc84-ebbe4a1dd935.jpg) |
+| 3 | 2026-12-17 | [博物馆中庭的悬空丝带雕塑](cases/cms-7fa5e38a/README.md) | Brand & product visuals | [@Hlivliver](https://x.com/Hlivliver) | [Post](https://x.com/Hlivliver/status/2130939138467913828) · [R2](https://awesome.raphael.app/materials/1b41407e-1db6-421e-82bd-a169b5879029.jpg) |
+| 4 | 2026-12-17 | [飞溅液体中的悬浮香水瓶](cases/cms-7a24567f/README.md) | Brand & product visuals | [@Hlivliver](https://x.com/Hlivliver) | [Post](https://x.com/Hlivliver/status/2130939138467913828) · [R2](https://awesome.raphael.app/materials/1ecc0b24-5847-49c4-8a22-90d74059bcea.jpg) |
+| 5 | 2026-12-17 | [《形与光》瑞士风格展览海报](cases/cms-c52fa0af/README.md) | Posters & typography | [@Hlivliver](https://x.com/Hlivliver) | [Post](https://x.com/Hlivliver/status/2130939138467913828) · [R2](https://awesome.raphael.app/materials/2f73db10-557b-433a-a5e5-0d4d6684a8e5.jpg) |
+| 6 | 2026-12-17 | [跃起的舞者与瑞士现代主义拼贴](cases/cms-909a2815/README.md) | Characters & consistency | [@Hlivliver](https://x.com/Hlivliver) | [Post](https://x.com/Hlivliver/status/2130939138467913828) · [R2](https://awesome.raphael.app/materials/e35714d2-0213-4a22-948d-ee8c0bf03c98.jpg) |
+| 7 | 2026-12-17 | [暮色东京五层町屋剖面图](cases/cms-d4c0eea5/README.md) | Brand & product visuals | [@Hlivliver](https://x.com/Hlivliver) | [Post](https://x.com/Hlivliver/status/2130939138467913828) · [R2](https://awesome.raphael.app/materials/fc9c1659-d39d-4d6a-a0b7-186c9ed0beaf.jpg) |
+| 8 | 2026-12-17 | [海边铁路道口的胶片人像](cases/cms-81033ded/README.md) | Characters & consistency | [@Hlivliver](https://x.com/Hlivliver) | [Post](https://x.com/Hlivliver/status/2130939138467913828) · [R2](https://awesome.raphael.app/materials/458e503b-b193-48cf-84c3-6843866b0186.jpg) |
+| 9 | 2026-12-17 | [日式北欧风茶室与黑胶吧](cases/cms-67b03482/README.md) | Brand & product visuals | [@Hlivliver](https://x.com/Hlivliver) | [Post](https://x.com/Hlivliver/status/2130939138467913828) · [R2](https://awesome.raphael.app/materials/862fa19d-b9d5-4abb-9c03-1f0c0791230b.jpg) |
+| 10 | 2026-12-17 | [晨雾峡谷里的巨型水坝](cases/cms-f5404236/README.md) | Brand & product visuals | [@Hlivliver](https://x.com/Hlivliver) | [Post](https://x.com/Hlivliver/status/2130939138467913828) · [R2](https://awesome.raphael.app/materials/f37f7655-b534-4054-86ad-e35719d79531.jpg) |
+| 11 | 2026-12-17 | [清水混凝土庭院里的先锋时装](cases/cms-b64c07f0/README.md) | GIF & animation | [@Hlivliver](https://x.com/Hlivliver) | [Post](https://x.com/Hlivliver/status/2130939138467913828) · [R2](https://awesome.raphael.app/materials/f666f3bc-a6ca-4bda-ae2c-d5149e666584.jpg) |
+| 12 | 2026-12-17 | [东京雨夜洗衣店外的女子与三花猫](cases/cms-a1a44e98/README.md) | Brand & product visuals | [@Hlivliver](https://x.com/Hlivliver) | [Post](https://x.com/Hlivliver/status/2130939138467913828) · [R2](https://awesome.raphael.app/materials/d87d864d-4bbf-4b2b-bc79-50225b613eb0.jpg) |
+| 13 | 2026-12-17 | [霓虹美式餐厅里的卡通角色](cases/cms-331b1dc5/README.md) | Brand & product visuals | [@Hlivliver](https://x.com/Hlivliver) | [Post](https://x.com/Hlivliver/status/2130939138467913828) · [R2](https://awesome.raphael.app/materials/e200a834-1dc0-4ad6-97f9-21bebd0b8d19.jpg) |
+| 14 | 2026-12-17 | [达芬奇风格的像素图书馆夜景](cases/cms-a0ec76c5/README.md) | Brand & product visuals | [@javilopen](https://x.com/javilopen) | [Post](https://x.com/javilopen/status/2130979978086916595) · [R2](https://awesome.raphael.app/materials/3091a039-2ead-4455-8c35-e1453cde595b.jpg) |
+| 15 | 2026-12-17 | [丛林遗迹考古现场的像素插画](cases/cms-bcb80e60/README.md) | Brand & product visuals | [@javilopen](https://x.com/javilopen) | [Post](https://x.com/javilopen/status/2130978833486499879) · [R2](https://awesome.raphael.app/materials/6b062cee-13d4-4545-a146-e8f508329dba.jpg) |
+| 16 | 2026-12-17 | [复古像素风的空教堂](cases/cms-7ff105b4/README.md) | Brand & product visuals | [@javilopen](https://x.com/javilopen) | [Post](https://x.com/javilopen/status/2130974831050891358) · [R2](https://awesome.raphael.app/materials/083f38cc-73f5-4474-9505-819caee3f45a.jpg) |
+| 17 | 2026-12-17 | [闪光灯下的短发女子与跃起的虎斑猫（Ideogram 4.6）](cases/cms-466b73b0/README.md) | Interiors & architecture | [@VibeEverything](https://x.com/VibeEverything) | [Post](https://x.com/VibeEverything/status/2132040258556694547) · [R2](https://awesome.raphael.app/materials/afabf9e5-9ef7-45a7-97b8-ba5d13c461da.jpg) |
+| 18 | 2026-12-17 | [闪光灯下的短发女子与跃起的虎斑猫（MiniMax H3 Image）](cases/cms-368e7a07/README.md) | Interiors & architecture | [@VibeEverything](https://x.com/VibeEverything) | [Post](https://x.com/VibeEverything/status/2132040258556694547) · [R2](https://awesome.raphael.app/materials/6e4967ed-c8a9-4161-a341-b4f3249b850c.jpg) |
+| 19 | 2026-12-17 | [闪光灯下的短发女子与跃起的虎斑猫（Kling Image 4.0）](cases/cms-1071cc34/README.md) | Interiors & architecture | [@VibeEverything](https://x.com/VibeEverything) | [Post](https://x.com/VibeEverything/status/2132040258556694547) · [R2](https://awesome.raphael.app/materials/9b25bcc3-b42f-4d16-b119-989eca44975b.jpg) |
+| 20 | 2026-12-17 | [闪光灯下的短发女子与跃起的虎斑猫（Seedream 5.0 Pro）](cases/cms-6718f105/README.md) | Interiors & architecture | [@VibeEverything](https://x.com/VibeEverything) | [Post](https://x.com/VibeEverything/status/2132040258556694547) · [R2](https://awesome.raphael.app/materials/bc75de65-0af6-4af1-b7ea-e6542aaa0ff5.jpg) |
 
-Showing the latest 20 of 722 synced CMS items. Browse the [complete paginated archive](docs/ALL_CASES.md) or raw JSON in [`content/cms-materials.json`](content/cms-materials.json).
+Showing the latest 20 of 735 synced CMS items. Browse the [complete paginated archive](docs/ALL_CASES.md) or raw JSON in [`content/cms-materials.json`](content/cms-materials.json).
 
 <a id="using"></a>
 

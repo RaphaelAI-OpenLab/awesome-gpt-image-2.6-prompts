@@ -58,7 +58,7 @@ La generazione gratuita usa la modalità di base. I crediti e i piani richiesti 
 
 ## 🏷️ Sfoglia per categoria
 
-[Tutti (851)](README.md#all-cases) · [Poster e tipografia (311)](README.md#category-posters-typography) · [Personaggi e coerenza (199)](README.md#category-characters-consistency) · [Immagini per marchi e prodotti (121)](README.md#category-brand-products) · [GIF e animazione (94)](README.md#category-gif-animation) · [SVG e risorse grafiche (65)](README.md#category-svg-design-assets) · [Infografiche (23)](README.md#category-infographics) · [Interni e architettura (21)](README.md#category-interiors-architecture) · [Annotazioni e modifiche mirate (17)](README.md#category-markup-edits)
+[Tutti (864)](README.md#all-cases) · [Poster e tipografia (312)](README.md#category-posters-typography) · [Personaggi e coerenza (201)](README.md#category-characters-consistency) · [Immagini per marchi e prodotti (129)](README.md#category-brand-products) · [GIF e animazione (95)](README.md#category-gif-animation) · [SVG e risorse grafiche (65)](README.md#category-svg-design-assets) · [Infografiche (24)](README.md#category-infographics) · [Interni e architettura (21)](README.md#category-interiors-architecture) · [Annotazioni e modifiche mirate (17)](README.md#category-markup-edits)
 
 <a id="contents"></a>
 
@@ -154,12 +154,12 @@ curl https://api.openai.com/v1/images/generations \
 
 | **Indicatore** | **Quantità** |
 | --- | --- |
-| 📝 Prompt totali | **849** |
+| 📝 Prompt totali | **862** |
 | ⭐ In evidenza | **12** |
-| 🗂️ Risorse nel CMS | **722** |
-| 🔄 Ultimo aggiornamento | **2026-12-17 UTC 05:52:05** |
+| 🗂️ Risorse nel CMS | **735** |
+| 🔄 Ultimo aggiornamento | **2026-12-17 UTC 15:05:05** |
 
-<!-- cms-stats 722 2026-12-17T05:52:05Z -->
+<!-- cms-stats 735 2026-12-17T15:05:05Z -->
 
 <a id="featured"></a>
 
@@ -537,28 +537,28 @@ Le anteprime video mostrano il primo fotogramma; apri il file collegato per vede
 
 ## 📋 Tutti i casi
 
-Questa edizione localizzata include la panoramica tradotta, la guida rapida API, le statistiche live e tutti i casi in evidenza. Per evitare di duplicare prompt inglesi non tradotti in 14 file, esplora l'indice completo di 851 casi per categoria qui sotto oppure apri la galleria web localizzata.
+Questa edizione localizzata include la panoramica tradotta, la guida rapida API, le statistiche live e tutti i casi in evidenza. Per evitare di duplicare prompt inglesi non tradotti in 14 file, esplora l'indice completo di 864 casi per categoria qui sotto oppure apri la galleria web localizzata.
 
 | Categoria | Casi | Esplora esempi |
 | --- | ---: | --- |
-| Poster e tipografia | **311** | [Leggi in inglese](README.md#category-posters-typography) |
-| Personaggi e coerenza | **199** | [Leggi in inglese](README.md#category-characters-consistency) |
-| Immagini per marchi e prodotti | **121** | [Leggi in inglese](README.md#category-brand-products) |
-| GIF e animazione | **94** | [Leggi in inglese](README.md#category-gif-animation) |
+| Poster e tipografia | **312** | [Leggi in inglese](README.md#category-posters-typography) |
+| Personaggi e coerenza | **201** | [Leggi in inglese](README.md#category-characters-consistency) |
+| Immagini per marchi e prodotti | **129** | [Leggi in inglese](README.md#category-brand-products) |
+| GIF e animazione | **95** | [Leggi in inglese](README.md#category-gif-animation) |
 | SVG e risorse grafiche | **65** | [Leggi in inglese](README.md#category-svg-design-assets) |
-| Infografiche | **23** | [Leggi in inglese](README.md#category-infographics) |
+| Infografiche | **24** | [Leggi in inglese](README.md#category-infographics) |
 | Interni e architettura | **21** | [Leggi in inglese](README.md#category-interiors-architecture) |
 | Annotazioni e modifiche mirate | **17** | [Leggi in inglese](README.md#category-markup-edits) |
 
-**[👉 Visualizza la raccolta completa in inglese (tutti i 851 casi) →](README.md#all-cases)**
+**[👉 Visualizza la raccolta completa in inglese (tutti i 864 casi) →](README.md#all-cases)**
 
 [Apri la galleria web Raphael in italiano ↗](https://raphael.app/it/gpt-image-2-6-prompts?utm_source=github&utm_medium=repository&utm_campaign=gpt_image_2_6_launch&utm_content=localized_all_cases&utm_term=it-IT)
 
 <a id="cms-latest"></a>
 
-## 🆕 Aggiunti di recente (722)
+## 🆕 Aggiunti di recente (735)
 
-[Aggiunti di recente (722) →](README.md#cms-latest)
+[Aggiunti di recente (735) →](README.md#cms-latest)
 
 <a id="using"></a>
 
