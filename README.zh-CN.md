@@ -25,7 +25,7 @@
 
 | 去重案例总数 | CMS 同步记录 | 最后同步（UTC） | 最后同步（北京时间） | 完整索引 |
 | ---: | ---: | --- | --- | --- |
-| **885** | **756** | `2026-12-17 20:34:05` | `2026-12-18 04:34:05` | [浏览全部 885 个案例 →](docs/ALL_CASES.zh-CN.md) |
+| **894** | **765** | `2026-12-18 05:22:45` | `2026-12-18 13:22:45` | [浏览全部 894 个案例 →](docs/ALL_CASES.zh-CN.md) |
 
 ---
 
@@ -58,7 +58,7 @@
 
 ## 🏷️ 按分类浏览
 
-[全部 (885)](#all-cases) · [海报与文字排版 (312)](#category-posters-typography) · [角色与一致性 (209)](#category-characters-consistency) · [品牌与商品 (142)](#category-brand-products) · [GIF 与动画 (95)](#category-gif-animation) · [SVG 与设计素材 (65)](#category-svg-design-assets) · [信息图 (24)](#category-infographics) · [室内与建筑 (21)](#category-interiors-architecture) · [标注与局部编辑 (17)](#category-markup-edits)
+[全部 (894)](#all-cases) · [海报与文字排版 (320)](#category-posters-typography) · [角色与一致性 (210)](#category-characters-consistency) · [品牌与商品 (142)](#category-brand-products) · [GIF 与动画 (95)](#category-gif-animation) · [SVG 与设计素材 (65)](#category-svg-design-assets) · [信息图 (24)](#category-infographics) · [室内与建筑 (21)](#category-interiors-architecture) · [标注与局部编辑 (17)](#category-markup-edits)
 
 <a id="contents"></a>
 
@@ -154,14 +154,14 @@ curl https://api.openai.com/v1/images/generations \
 
 | **指标** | **数量** |
 | --- | --- |
-| 📝 提示词总数 | **883** |
+| 📝 提示词总数 | **892** |
 | ⭐ 精选 | **12** |
-| 🗂️ CMS 素材总数 | **756** |
-| 🔄 最后更新 | **2026年12月17日星期四 UTC 20:34:05** |
-| 📚 去重案例总数 | **885**（158 精选 + 727 CMS 新增；29 条与精选同源合并） |
-| 📂 完整分页目录 | [全部 885 个案例（分页直出，&lt;=96 KB）](docs/ALL_CASES.zh-CN.md) · [按分类目录](#all-cases) |
+| 🗂️ CMS 素材总数 | **765** |
+| 🔄 最后更新 | **2026年12月18日星期五 UTC 05:22:45** |
+| 📚 去重案例总数 | **894**（158 精选 + 736 CMS 新增；29 条与精选同源合并） |
+| 📂 完整分页目录 | [全部 894 个案例（分页直出，&lt;=96 KB）](docs/ALL_CASES.zh-CN.md) · [按分类目录](#all-cases) |
 
-<!-- cms-stats 756 2026-12-17T20:34:05Z -->
+<!-- cms-stats 765 2026-12-18T05:22:45Z -->
 
 <a id="featured"></a>
 
@@ -544,15 +544,15 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 | 分类 | 精选 | CMS 新增 | 合计 | 分类目录 |
 | --- | ---: | ---: | ---: | --- |
 | <a id="category-brand-products"></a>品牌与商品 | 8 | 134 | **142** | [查看分类 →](categories/brand-products.zh-CN.md) |
-| <a id="category-posters-typography"></a>海报与文字排版 | 9 | 303 | **312** | [查看分类 →](categories/posters-typography.zh-CN.md) |
+| <a id="category-posters-typography"></a>海报与文字排版 | 9 | 311 | **320** | [查看分类 →](categories/posters-typography.zh-CN.md) |
 | <a id="category-infographics"></a>信息图 | 8 | 16 | **24** | [查看分类 →](categories/infographics.zh-CN.md) |
 | <a id="category-interiors-architecture"></a>室内与建筑 | 3 | 18 | **21** | [查看分类 →](categories/interiors-architecture.zh-CN.md) |
-| <a id="category-characters-consistency"></a>角色与一致性 | 26 | 183 | **209** | [查看分类 →](categories/characters-consistency.zh-CN.md) |
+| <a id="category-characters-consistency"></a>角色与一致性 | 26 | 184 | **210** | [查看分类 →](categories/characters-consistency.zh-CN.md) |
 | <a id="category-markup-edits"></a>标注与局部编辑 | 11 | 6 | **17** | [查看分类 →](categories/markup-edits.zh-CN.md) |
 | <a id="category-svg-design-assets"></a>SVG 与设计素材 | 4 | 61 | **65** | [查看分类 →](categories/svg-design-assets.zh-CN.md) |
 | <a id="category-gif-animation"></a>GIF 与动画 | 89 | 6 | **95** | [查看分类 →](categories/gif-animation.zh-CN.md) |
 
-**[👉 浏览全部 885 个去重案例（完整分页目录）→](docs/ALL_CASES.zh-CN.md)**
+**[👉 浏览全部 894 个去重案例（完整分页目录）→](docs/ALL_CASES.zh-CN.md)**
 
 <a id="collection"></a>
 
@@ -562,49 +562,49 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 
 <a id="cms-latest"></a>
 
-## 🆕 最近收录 (756)
+## 🆕 最近收录 (765)
 
 由 GitHub Actions 从 Directus CMS 自动拉取至 `content/cms-materials.json`。图片均使用第一方 R2 外链加载不撑爆仓库，每条素材都在 `cases/cms-*/` 生成独立详情页。
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-392216d4/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/7a41c43e-d1ed-47ed-89cc-cd65d72acff9.jpg" alt="VALA 赛博朋克角色设定图" width="360" /></a><br /><strong><a href="cases/cms-392216d4/README.zh-CN.md">VALA 赛博朋克角色设定图</a></strong><br /><sub>品牌与商品 · 2026-12-17 · @itsPixieVerse</sub><br /><sub>Create a premium CHARACTER CONCEPT ART SHEET in a 16:9 widescreen layout on a pure white background. THE ATTACHED REFERENCE IMAGE DEFINES…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-afcac9cf/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/0c71a092-8780-416f-83d3-9bf39429ec7b.jpg" alt="聚光灯下的流水钢琴" width="360" /></a><br /><strong><a href="cases/cms-afcac9cf/README.zh-CN.md">聚光灯下的流水钢琴</a></strong><br /><sub>品牌与商品 · 2026-12-17 · @0xileri</sub><br /><sub>A grand piano made entirely of clear flowing water, holding its shape, on a dark concert stage under a spotlight, a pianist in a tuxedo p…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-0506fe6e/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/5d93ea87-4d97-4d61-9940-0e9b293ff993.jpg" alt="米白棉纱短开襟" width="360" /></a><br /><strong><a href="cases/cms-0506fe6e/README.zh-CN.md">米白棉纱短开襟</a></strong><br /><sub>海报与文字排版 · 2026-12-18 · @DeepBlueX0</sub><br /><sub>成年東亞女性 × 多樣化寬鬆超短款睡衣 × 極簡剪裁 × 廓形反差 × iPhone 抓拍 × Minimalist Editorial Typography。  每張獨立隨機設計不同款式的睡衣，上裝採用極短衣長，下擺接近胸下線，完整包覆胸部，大幅展現腰腹線條。衣身保持寬鬆…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-009d660e/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/ff81eedc-a9f8-4441-9920-f5a35f113be4.jpg" alt="鼠尾草绿落肩短眠衣" width="360" /></a><br /><strong><a href="cases/cms-009d660e/README.zh-CN.md">鼠尾草绿落肩短眠衣</a></strong><br /><sub>海报与文字排版 · 2026-12-18 · @DeepBlueX0</sub><br /><sub>成年東亞女性 × 多樣化寬鬆超短款睡衣 × 極簡剪裁 × 廓形反差 × iPhone 抓拍 × Minimalist Editorial Typography。  每張獨立隨機設計不同款式的睡衣，上裝採用極短衣長，下擺接近胸下線，完整包覆胸部，大幅展現腰腹線條。衣身保持寬鬆…</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-abaebe75/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/94772e8b-a552-4b5f-8e7b-1c886684e8d3.jpg" alt="涩谷十字路口的随身雨云" width="360" /></a><br /><strong><a href="cases/cms-abaebe75/README.zh-CN.md">涩谷十字路口的随身雨云</a></strong><br /><sub>品牌与商品 · 2026-12-17 · @0xileri</sub><br /><sub>A busy Tokyo scramble crosswalk at night in neon light, seen from above, where every pedestrian is holding a small grey rain cloud on a h…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-7964da43/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/80dda029-c15c-4bf8-92da-09395f1a5dd3.jpg" alt="在太空边缘钓鱼的宇航员" width="360" /></a><br /><strong><a href="cases/cms-7964da43/README.zh-CN.md">在太空边缘钓鱼的宇航员</a></strong><br /><sub>角色与一致性 · 2026-12-17 · @0xileri</sub><br /><sub>An astronaut in a white spacesuit sitting on the grassy edge of a small floating island, casually fishing, the fishing line dropping down…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-81fba7a8/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/babcfeca-f98f-4511-8431-05687ffb15ae.jpg" alt="海蓝弧垂短眠衣" width="360" /></a><br /><strong><a href="cases/cms-81fba7a8/README.zh-CN.md">海蓝弧垂短眠衣</a></strong><br /><sub>海报与文字排版 · 2026-12-18 · @DeepBlueX0</sub><br /><sub>成年東亞女性 × 多樣化寬鬆超短款睡衣 × 極簡剪裁 × 廓形反差 × iPhone 抓拍 × Minimalist Editorial Typography。  每張獨立隨機設計不同款式的睡衣，上裝採用極短衣長，下擺接近胸下線，完整包覆胸部，大幅展現腰腹線條。衣身保持寬鬆…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-f4455b42/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/99ee48d3-4c72-40e5-bebc-bd1d3d5de57f.jpg" alt="酒红方领短背心" width="360" /></a><br /><strong><a href="cases/cms-f4455b42/README.zh-CN.md">酒红方领短背心</a></strong><br /><sub>海报与文字排版 · 2026-12-18 · @DeepBlueX0</sub><br /><sub>成年東亞女性 × 多樣化寬鬆超短款睡衣 × 極簡剪裁 × 廓形反差 × iPhone 抓拍 × Minimalist Editorial Typography。  每張獨立隨機設計不同款式的睡衣，上裝採用極短衣長，下擺接近胸下線，完整包覆胸部，大幅展現腰腹線條。衣身保持寬鬆…</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-fd83de74/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/49206904-ffe4-47e8-afd2-8e01c38b0bed.jpg" alt="卡帕多西亚上空的水母热气球" width="360" /></a><br /><strong><a href="cases/cms-fd83de74/README.zh-CN.md">卡帕多西亚上空的水母热气球</a></strong><br /><sub>品牌与商品 · 2026-12-17 · @0xileri</sub><br /><sub>A hot air balloon whose envelope is a gigantic glowing translucent jellyfish, its long tentacles trailing down around a wicker basket wit…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-96df2400/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/3b8280ce-239a-4991-9711-f180e6f956c0.jpg" alt="有狮子影子的小狗" width="360" /></a><br /><strong><a href="cases/cms-96df2400/README.zh-CN.md">有狮子影子的小狗</a></strong><br /><sub>品牌与商品 · 2026-12-17 · @0xileri</sub><br /><sub>A small scruffy street dog standing on a sunlit cobblestone alley in late afternoon, its long shadow on the wall behind it clearly the si…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-5c79fdc2/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/bdd97b85-3d79-417a-81ae-620e4a7d4513.jpg" alt="粉色兔兔短版睡衣" width="360" /></a><br /><strong><a href="cases/cms-5c79fdc2/README.zh-CN.md">粉色兔兔短版睡衣</a></strong><br /><sub>海报与文字排版 · 2026-12-18 · @DeepBlueX0</sub><br /><sub>成年東亞女性 × 多樣化寬鬆超短款睡衣 × 極簡剪裁 × 廓形反差 × iPhone 抓拍 × Minimalist Editorial Typography。  每張獨立隨機設計不同款式的睡衣，上裝採用極短衣長，下擺接近胸下線，完整包覆胸部，大幅展現腰腹線條。衣身保持寬鬆…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-41bf680a/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/10fd9822-98d4-4153-bb99-c963517e2a71.jpg" alt="蓝色猫咪印花短版睡衣" width="360" /></a><br /><strong><a href="cases/cms-41bf680a/README.zh-CN.md">蓝色猫咪印花短版睡衣</a></strong><br /><sub>海报与文字排版 · 2026-12-18 · @DeepBlueX0</sub><br /><sub>成年東亞女性 × 多樣化寬鬆超短款睡衣 × 極簡剪裁 × 廓形反差 × iPhone 抓拍 × Minimalist Editorial Typography。  每張獨立隨機設計不同款式的睡衣，上裝採用極短衣長，下擺接近胸下線，完整包覆胸部，大幅展現腰腹線條。衣身保持寬鬆…</sub></td>
 </tr>
 </table>
 
 | # | 收录日期 | 案例 | 分类 | 作者 | 原始来源 |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-17 | [VALA 赛博朋克角色设定图](cases/cms-392216d4/README.zh-CN.md) | 品牌与商品 | [@itsPixieVerse](https://x.com/itsPixieVerse) | [原帖](https://x.com/itsPixieVerse/status/2118978209832435758) · [R2](https://awesome.raphael.app/materials/7a41c43e-d1ed-47ed-89cc-cd65d72acff9.jpg) |
-| 2 | 2026-12-17 | [聚光灯下的流水钢琴](cases/cms-afcac9cf/README.zh-CN.md) | 品牌与商品 | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/0c71a092-8780-416f-83d3-9bf39429ec7b.jpg) |
-| 3 | 2026-12-17 | [涩谷十字路口的随身雨云](cases/cms-abaebe75/README.zh-CN.md) | 品牌与商品 | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/94772e8b-a552-4b5f-8e7b-1c886684e8d3.jpg) |
-| 4 | 2026-12-17 | [在太空边缘钓鱼的宇航员](cases/cms-7964da43/README.zh-CN.md) | 角色与一致性 | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/80dda029-c15c-4bf8-92da-09395f1a5dd3.jpg) |
-| 5 | 2026-12-17 | [卡帕多西亚上空的水母热气球](cases/cms-fd83de74/README.zh-CN.md) | 品牌与商品 | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/49206904-ffe4-47e8-afd2-8e01c38b0bed.jpg) |
-| 6 | 2026-12-17 | [有狮子影子的小狗](cases/cms-96df2400/README.zh-CN.md) | 品牌与商品 | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/3b8280ce-239a-4991-9711-f180e6f956c0.jpg) |
-| 7 | 2026-12-17 | [白瓷茶杯里的雷暴](cases/cms-536aa818/README.zh-CN.md) | 品牌与商品 | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/7657a7ea-7486-4fd0-bcb2-7980c250127f.jpg) |
-| 8 | 2026-12-17 | [朝向第二个太阳的向日葵](cases/cms-f4fc944c/README.zh-CN.md) | 品牌与商品 | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/20fa688b-04e0-4a2a-949f-5105281ee7ad.jpg) |
-| 9 | 2026-12-17 | [在冻结的海浪里滑冰](cases/cms-60fd0e6f/README.zh-CN.md) | 角色与一致性 | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/a0803949-6137-41bd-a476-617113fe13f6.jpg) |
-| 10 | 2026-12-17 | [图书馆里成群飞舞的书](cases/cms-59147180/README.zh-CN.md) | 角色与一致性 | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/fb65303e-2a0a-49cd-8488-49a74dd940bd.jpg) |
-| 11 | 2026-12-17 | [驶出博物馆油画的蒸汽火车](cases/cms-154fc5a2/README.zh-CN.md) | 角色与一致性 | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/5a6fd2f8-7e32-419c-882e-2afd82f188ac.jpg) |
-| 12 | 2026-12-17 | [新月尖上的秋千](cases/cms-b0510783/README.zh-CN.md) | 角色与一致性 | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/6e4f7e87-2abb-4dc6-a65b-f3f0df0f419e.jpg) |
-| 13 | 2026-12-17 | [肥皂泡里的热带雨林](cases/cms-bfa70413/README.zh-CN.md) | 品牌与商品 | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/510a2da2-559b-4011-b6ec-37fc61236c37.jpg) |
-| 14 | 2026-12-17 | [暮色中的巨型火柴森林](cases/cms-63146deb/README.zh-CN.md) | 角色与一致性 | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/43af9f12-f1b5-4654-bb89-fd1ea352acef.jpg) |
-| 15 | 2026-12-17 | [融化怀表铺成的沙漠](cases/cms-34b4df94/README.zh-CN.md) | 品牌与商品 | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/5cd6be22-dba5-4993-9295-b17afaf3eabc.jpg) |
-| 16 | 2026-12-17 | [漂浮在巨龟背上的城市](cases/cms-38b03618/README.zh-CN.md) | 品牌与商品 | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/c61e55ac-219c-46ba-9282-2963ecac07d8.jpg) |
-| 17 | 2026-12-17 | [渔夫与彩绘玻璃鱼](cases/cms-3d95d4a6/README.zh-CN.md) | 品牌与商品 | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/b5cccf7b-241b-4c63-a142-c90672ff2e3f.jpg) |
-| 18 | 2026-12-17 | [哥特教堂里的闪电楼梯](cases/cms-90f239e3/README.zh-CN.md) | 品牌与商品 | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/7a8d52aa-2c7c-4af4-be3e-7678e8f08954.jpg) |
-| 19 | 2026-12-17 | [逆流而上的瀑布](cases/cms-f76fc393/README.zh-CN.md) | 角色与一致性 | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/295e36df-0c35-4f90-9648-104fc6279812.jpg) |
-| 20 | 2026-12-17 | [游过曼哈顿上空的蓝鲸](cases/cms-9f2e822c/README.zh-CN.md) | 品牌与商品 | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/790de58e-e926-46c6-82cf-33acf33b68ab.jpg) |
+| 1 | 2026-12-18 | [米白棉纱短开襟](cases/cms-0506fe6e/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129185520194662419) · [R2](https://awesome.raphael.app/materials/5d93ea87-4d97-4d61-9940-0e9b293ff993.jpg) |
+| 2 | 2026-12-18 | [鼠尾草绿落肩短眠衣](cases/cms-009d660e/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129185520194662419) · [R2](https://awesome.raphael.app/materials/ff81eedc-a9f8-4441-9920-f5a35f113be4.jpg) |
+| 3 | 2026-12-18 | [海蓝弧垂短眠衣](cases/cms-81fba7a8/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129185520194662419) · [R2](https://awesome.raphael.app/materials/babcfeca-f98f-4511-8431-05687ffb15ae.jpg) |
+| 4 | 2026-12-18 | [酒红方领短背心](cases/cms-f4455b42/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129185520194662419) · [R2](https://awesome.raphael.app/materials/99ee48d3-4c72-40e5-bebc-bd1d3d5de57f.jpg) |
+| 5 | 2026-12-18 | [粉色兔兔短版睡衣](cases/cms-5c79fdc2/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129185520194662419) · [R2](https://awesome.raphael.app/materials/bdd97b85-3d79-417a-81ae-620e4a7d4513.jpg) |
+| 6 | 2026-12-18 | [蓝色猫咪印花短版睡衣](cases/cms-41bf680a/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129185520194662419) · [R2](https://awesome.raphael.app/materials/10fd9822-98d4-4153-bb99-c963517e2a71.jpg) |
+| 7 | 2026-12-18 | [粉心饰扣短版睡衣](cases/cms-5d56c4ee/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129185520194662419) · [R2](https://awesome.raphael.app/materials/900fb67f-60ee-4025-a301-bc26e6d39c5a.jpg) |
+| 8 | 2026-12-18 | [雾蓝短版睡衣套装](cases/cms-53f7195d/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129185520194662419) · [R2](https://awesome.raphael.app/materials/c38d6328-2d63-41b3-aa45-e25fa265c5c6.jpg) |
+| 9 | 2026-12-18 | [紫冠女子与圆弧阴影的没骨水墨肖像](cases/cms-b875e7cc/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2128126395348091059) · [R2](https://awesome.raphael.app/materials/2a55e0f4-9b56-4edd-a497-ca9c756dc136.jpg) |
+| 10 | 2026-12-17 | [VALA 赛博朋克角色设定图](cases/cms-392216d4/README.zh-CN.md) | 品牌与商品 | [@itsPixieVerse](https://x.com/itsPixieVerse) | [原帖](https://x.com/itsPixieVerse/status/2118978209832435758) · [R2](https://awesome.raphael.app/materials/7a41c43e-d1ed-47ed-89cc-cd65d72acff9.jpg) |
+| 11 | 2026-12-17 | [聚光灯下的流水钢琴](cases/cms-afcac9cf/README.zh-CN.md) | 品牌与商品 | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/0c71a092-8780-416f-83d3-9bf39429ec7b.jpg) |
+| 12 | 2026-12-17 | [涩谷十字路口的随身雨云](cases/cms-abaebe75/README.zh-CN.md) | 品牌与商品 | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/94772e8b-a552-4b5f-8e7b-1c886684e8d3.jpg) |
+| 13 | 2026-12-17 | [在太空边缘钓鱼的宇航员](cases/cms-7964da43/README.zh-CN.md) | 角色与一致性 | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/80dda029-c15c-4bf8-92da-09395f1a5dd3.jpg) |
+| 14 | 2026-12-17 | [卡帕多西亚上空的水母热气球](cases/cms-fd83de74/README.zh-CN.md) | 品牌与商品 | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/49206904-ffe4-47e8-afd2-8e01c38b0bed.jpg) |
+| 15 | 2026-12-17 | [有狮子影子的小狗](cases/cms-96df2400/README.zh-CN.md) | 品牌与商品 | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/3b8280ce-239a-4991-9711-f180e6f956c0.jpg) |
+| 16 | 2026-12-17 | [白瓷茶杯里的雷暴](cases/cms-536aa818/README.zh-CN.md) | 品牌与商品 | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/7657a7ea-7486-4fd0-bcb2-7980c250127f.jpg) |
+| 17 | 2026-12-17 | [朝向第二个太阳的向日葵](cases/cms-f4fc944c/README.zh-CN.md) | 品牌与商品 | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/20fa688b-04e0-4a2a-949f-5105281ee7ad.jpg) |
+| 18 | 2026-12-17 | [在冻结的海浪里滑冰](cases/cms-60fd0e6f/README.zh-CN.md) | 角色与一致性 | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/a0803949-6137-41bd-a476-617113fe13f6.jpg) |
+| 19 | 2026-12-17 | [图书馆里成群飞舞的书](cases/cms-59147180/README.zh-CN.md) | 角色与一致性 | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/fb65303e-2a0a-49cd-8488-49a74dd940bd.jpg) |
+| 20 | 2026-12-17 | [驶出博物馆油画的蒸汽火车](cases/cms-154fc5a2/README.zh-CN.md) | 角色与一致性 | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/5a6fd2f8-7e32-419c-882e-2afd82f188ac.jpg) |
 
-上方展示最新 20 / 756 条 CMS 同步素材；完整记录请查看[分页总索引](docs/ALL_CASES.zh-CN.md)或 [`content/cms-materials.json`](content/cms-materials.json)。
+上方展示最新 20 / 765 条 CMS 同步素材；完整记录请查看[分页总索引](docs/ALL_CASES.zh-CN.md)或 [`content/cms-materials.json`](content/cms-materials.json)。
 
 <a id="using"></a>
 
