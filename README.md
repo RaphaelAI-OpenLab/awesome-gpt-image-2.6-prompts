@@ -25,7 +25,7 @@
 
 | Unique cases | CMS synced rows | Last sync (UTC) | Last sync (UTC+8) | Full archive |
 | ---: | ---: | --- | --- | --- |
-| **894** | **765** | `2026-12-18 05:22:45` | `2026-12-18 13:22:45` | [Browse all 894 cases →](docs/ALL_CASES.md) |
+| **911** | **782** | `2026-12-18 15:00:47` | `2026-12-18 23:00:47` | [Browse all 911 cases →](docs/ALL_CASES.md) |
 
 ---
 
@@ -58,7 +58,7 @@ Free generation uses the basic mode. Other models have their own credit and plan
 
 ## 🏷️ Browse by category
 
-[All (894)](#all-cases) · [Posters & typography (320)](#category-posters-typography) · [Characters & consistency (210)](#category-characters-consistency) · [Brand & product visuals (142)](#category-brand-products) · [GIF & animation (95)](#category-gif-animation) · [SVG & design assets (65)](#category-svg-design-assets) · [Infographics (24)](#category-infographics) · [Interiors & architecture (21)](#category-interiors-architecture) · [Markup & targeted edits (17)](#category-markup-edits)
+[All (911)](#all-cases) · [Posters & typography (330)](#category-posters-typography) · [Characters & consistency (217)](#category-characters-consistency) · [Brand & product visuals (142)](#category-brand-products) · [GIF & animation (95)](#category-gif-animation) · [SVG & design assets (65)](#category-svg-design-assets) · [Infographics (24)](#category-infographics) · [Interiors & architecture (21)](#category-interiors-architecture) · [Markup & targeted edits (17)](#category-markup-edits)
 
 <a id="contents"></a>
 
@@ -154,14 +154,14 @@ curl https://api.openai.com/v1/images/generations \
 
 | **Metric** | **Count** |
 | --- | --- |
-| 📝 Total prompts | **892** |
+| 📝 Total prompts | **909** |
 | ⭐ Featured | **12** |
-| 🗂️ CMS materials | **765** |
-| 🔄 Last updated | **2026-12-18 UTC 05:22:45** |
-| 📚 Total unique cases | **894** (158 curated + 736 new CMS; 29 matched curated) |
-| 📂 Complete archive | [All 894 cases (paginated, &lt;=96 KB)](docs/ALL_CASES.md) · [By category](#all-cases) |
+| 🗂️ CMS materials | **782** |
+| 🔄 Last updated | **2026-12-18 UTC 15:00:47** |
+| 📚 Total unique cases | **911** (158 curated + 753 new CMS; 29 matched curated) |
+| 📂 Complete archive | [All 911 cases (paginated, &lt;=96 KB)](docs/ALL_CASES.md) · [By category](#all-cases) |
 
-<!-- cms-stats 765 2026-12-18T05:22:45Z -->
+<!-- cms-stats 782 2026-12-18T15:00:47Z -->
 
 <a id="featured"></a>
 
@@ -544,15 +544,15 @@ To keep GitHub server-side rendering (SSR) fast and prevent GitHub’s 512 KiB R
 | Category | Curated | New CMS | Total | Catalog |
 | --- | ---: | ---: | ---: | --- |
 | <a id="category-brand-products"></a>Brand & product visuals | 8 | 134 | **142** | [Open catalog →](categories/brand-products.md) |
-| <a id="category-posters-typography"></a>Posters & typography | 9 | 311 | **320** | [Open catalog →](categories/posters-typography.md) |
+| <a id="category-posters-typography"></a>Posters & typography | 9 | 321 | **330** | [Open catalog →](categories/posters-typography.md) |
 | <a id="category-infographics"></a>Infographics | 8 | 16 | **24** | [Open catalog →](categories/infographics.md) |
 | <a id="category-interiors-architecture"></a>Interiors & architecture | 3 | 18 | **21** | [Open catalog →](categories/interiors-architecture.md) |
-| <a id="category-characters-consistency"></a>Characters & consistency | 26 | 184 | **210** | [Open catalog →](categories/characters-consistency.md) |
+| <a id="category-characters-consistency"></a>Characters & consistency | 26 | 191 | **217** | [Open catalog →](categories/characters-consistency.md) |
 | <a id="category-markup-edits"></a>Markup & targeted edits | 11 | 6 | **17** | [Open catalog →](categories/markup-edits.md) |
 | <a id="category-svg-design-assets"></a>SVG & design assets | 4 | 61 | **65** | [Open catalog →](categories/svg-design-assets.md) |
 | <a id="category-gif-animation"></a>GIF & animation | 89 | 6 | **95** | [Open catalog →](categories/gif-animation.md) |
 
-**[👉 Browse all 894 unique cases (paginated archive) →](docs/ALL_CASES.md)**
+**[👉 Browse all 911 unique cases (paginated archive) →](docs/ALL_CASES.md)**
 
 <a id="collection"></a>
 
@@ -562,49 +562,49 @@ All **15** curated copy-paste prompt recipes are indexed in [docs/FULL_PROMPTS.m
 
 <a id="cms-latest"></a>
 
-## 🆕 Recently added (765)
+## 🆕 Recently added (782)
 
 Automatically synced from Directus CMS (`content/cms-materials.json`). Images load directly from first-party R2 links without bloating Git; every entry has a standalone detail page under `cases/cms-*/`.
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-0506fe6e/README.md"><img src="https://awesome.raphael.app/materials/5d93ea87-4d97-4d61-9940-0e9b293ff993.jpg" alt="米白棉纱短开襟" width="360" /></a><br /><strong><a href="cases/cms-0506fe6e/README.md">米白棉纱短开襟</a></strong><br /><sub>Posters &amp; typography · 2026-12-18 · @DeepBlueX0</sub><br /><sub>成年東亞女性 × 多樣化寬鬆超短款睡衣 × 極簡剪裁 × 廓形反差 × iPhone 抓拍 × Minimalist Editorial Typography。  每張獨立隨機設計不同款式的睡衣，上裝採用極短衣長，下擺接近胸下線，完整包覆胸部，大幅展現腰腹線條。衣身保持寬鬆…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-009d660e/README.md"><img src="https://awesome.raphael.app/materials/ff81eedc-a9f8-4441-9920-f5a35f113be4.jpg" alt="鼠尾草绿落肩短眠衣" width="360" /></a><br /><strong><a href="cases/cms-009d660e/README.md">鼠尾草绿落肩短眠衣</a></strong><br /><sub>Posters &amp; typography · 2026-12-18 · @DeepBlueX0</sub><br /><sub>成年東亞女性 × 多樣化寬鬆超短款睡衣 × 極簡剪裁 × 廓形反差 × iPhone 抓拍 × Minimalist Editorial Typography。  每張獨立隨機設計不同款式的睡衣，上裝採用極短衣長，下擺接近胸下線，完整包覆胸部，大幅展現腰腹線條。衣身保持寬鬆…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-6dd3bdc6/README.md"><img src="https://awesome.raphael.app/materials/a9be24cc-97fd-4723-b782-4714a4604638.jpg" alt="云海天宫与悬空石桥" width="360" /></a><br /><strong><a href="cases/cms-6dd3bdc6/README.md">云海天宫与悬空石桥</a></strong><br /><sub>Characters &amp; consistency · 2026-12-18 · @DeepBlueX0</sub><br /><sub>東方神話天宮巨構 × Photorealistic Architectural Photography 照片級寫實建築攝影 × IMAX Cinematography 大畫幅電影攝影 × Physically Based Lighting 物理寫實光照。  攝影師身處雲海上…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-67026e68/README.md"><img src="https://awesome.raphael.app/materials/7e91337b-32fc-4748-8b39-b291bd8e83aa.jpg" alt="深灰底红衣紫发女子绕线肖像" width="360" /></a><br /><strong><a href="cases/cms-67026e68/README.md">深灰底红衣紫发女子绕线肖像</a></strong><br /><sub>Posters &amp; typography · 2026-12-18 · @DeepBlueX0</sub><br /><sub>動漫遊戲女性角色 × String Art × 直線包絡曲線 × 數學肖像。  每張獨立隨機抽取一位不同的熱門成年動漫遊戲女性角色，保留最具辨識度的髮型、五官神態、服裝輪廓與標誌性配件。  將角色重構為精緻的實體繞線藝術作品，沿人物的關鍵輪廓設置細小釘陣，纖細彩線在不同釘點…</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-81fba7a8/README.md"><img src="https://awesome.raphael.app/materials/babcfeca-f98f-4511-8431-05687ffb15ae.jpg" alt="海蓝弧垂短眠衣" width="360" /></a><br /><strong><a href="cases/cms-81fba7a8/README.md">海蓝弧垂短眠衣</a></strong><br /><sub>Posters &amp; typography · 2026-12-18 · @DeepBlueX0</sub><br /><sub>成年東亞女性 × 多樣化寬鬆超短款睡衣 × 極簡剪裁 × 廓形反差 × iPhone 抓拍 × Minimalist Editorial Typography。  每張獨立隨機設計不同款式的睡衣，上裝採用極短衣長，下擺接近胸下線，完整包覆胸部，大幅展現腰腹線條。衣身保持寬鬆…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-f4455b42/README.md"><img src="https://awesome.raphael.app/materials/99ee48d3-4c72-40e5-bebc-bd1d3d5de57f.jpg" alt="酒红方领短背心" width="360" /></a><br /><strong><a href="cases/cms-f4455b42/README.md">酒红方领短背心</a></strong><br /><sub>Posters &amp; typography · 2026-12-18 · @DeepBlueX0</sub><br /><sub>成年東亞女性 × 多樣化寬鬆超短款睡衣 × 極簡剪裁 × 廓形反差 × iPhone 抓拍 × Minimalist Editorial Typography。  每張獨立隨機設計不同款式的睡衣，上裝採用極短衣長，下擺接近胸下線，完整包覆胸部，大幅展現腰腹線條。衣身保持寬鬆…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-3e5621ef/README.md"><img src="https://awesome.raphael.app/materials/76ad18a7-c2d1-48ef-9e11-c64e311a68ba.jpg" alt="青蓝底银发眼镜女子绕线肖像" width="360" /></a><br /><strong><a href="cases/cms-3e5621ef/README.md">青蓝底银发眼镜女子绕线肖像</a></strong><br /><sub>Posters &amp; typography · 2026-12-18 · @DeepBlueX0</sub><br /><sub>動漫遊戲女性角色 × String Art × 直線包絡曲線 × 數學肖像。  每張獨立隨機抽取一位不同的熱門成年動漫遊戲女性角色，保留最具辨識度的髮型、五官神態、服裝輪廓與標誌性配件。  將角色重構為精緻的實體繞線藝術作品，沿人物的關鍵輪廓設置細小釘陣，纖細彩線在不同釘點…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-2ab00207/README.md"><img src="https://awesome.raphael.app/materials/1fc2cdbc-ef44-488d-8ab1-7da183bf463c.jpg" alt="木纹底紫发女子绕线肖像" width="360" /></a><br /><strong><a href="cases/cms-2ab00207/README.md">木纹底紫发女子绕线肖像</a></strong><br /><sub>Posters &amp; typography · 2026-12-18 · @DeepBlueX0</sub><br /><sub>動漫遊戲女性角色 × String Art × 直線包絡曲線 × 數學肖像。  每張獨立隨機抽取一位不同的熱門成年動漫遊戲女性角色，保留最具辨識度的髮型、五官神態、服裝輪廓與標誌性配件。  將角色重構為精緻的實體繞線藝術作品，沿人物的關鍵輪廓設置細小釘陣，纖細彩線在不同釘點…</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-5c79fdc2/README.md"><img src="https://awesome.raphael.app/materials/bdd97b85-3d79-417a-81ae-620e4a7d4513.jpg" alt="粉色兔兔短版睡衣" width="360" /></a><br /><strong><a href="cases/cms-5c79fdc2/README.md">粉色兔兔短版睡衣</a></strong><br /><sub>Posters &amp; typography · 2026-12-18 · @DeepBlueX0</sub><br /><sub>成年東亞女性 × 多樣化寬鬆超短款睡衣 × 極簡剪裁 × 廓形反差 × iPhone 抓拍 × Minimalist Editorial Typography。  每張獨立隨機設計不同款式的睡衣，上裝採用極短衣長，下擺接近胸下線，完整包覆胸部，大幅展現腰腹線條。衣身保持寬鬆…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-41bf680a/README.md"><img src="https://awesome.raphael.app/materials/10fd9822-98d4-4153-bb99-c963517e2a71.jpg" alt="蓝色猫咪印花短版睡衣" width="360" /></a><br /><strong><a href="cases/cms-41bf680a/README.md">蓝色猫咪印花短版睡衣</a></strong><br /><sub>Posters &amp; typography · 2026-12-18 · @DeepBlueX0</sub><br /><sub>成年東亞女性 × 多樣化寬鬆超短款睡衣 × 極簡剪裁 × 廓形反差 × iPhone 抓拍 × Minimalist Editorial Typography。  每張獨立隨機設計不同款式的睡衣，上裝採用極短衣長，下擺接近胸下線，完整包覆胸部，大幅展現腰腹線條。衣身保持寬鬆…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-7ff4e470/README.md"><img src="https://awesome.raphael.app/materials/0dc445fa-94ea-4443-b320-49d7f8e3afc0.jpg" alt="墨绿底金发女子绕线肖像" width="360" /></a><br /><strong><a href="cases/cms-7ff4e470/README.md">墨绿底金发女子绕线肖像</a></strong><br /><sub>Posters &amp; typography · 2026-12-18 · @DeepBlueX0</sub><br /><sub>動漫遊戲女性角色 × String Art × 直線包絡曲線 × 數學肖像。  每張獨立隨機抽取一位不同的熱門成年動漫遊戲女性角色，保留最具辨識度的髮型、五官神態、服裝輪廓與標誌性配件。  將角色重構為精緻的實體繞線藝術作品，沿人物的關鍵輪廓設置細小釘陣，纖細彩線在不同釘點…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-5464ce13/README.md"><img src="https://awesome.raphael.app/materials/f2eb16ff-f9ad-4f35-b39b-69fd52d30dd0.jpg" alt="红底金耳环女子绕线肖像" width="360" /></a><br /><strong><a href="cases/cms-5464ce13/README.md">红底金耳环女子绕线肖像</a></strong><br /><sub>Posters &amp; typography · 2026-12-18 · @DeepBlueX0</sub><br /><sub>動漫遊戲女性角色 × String Art × 直線包絡曲線 × 數學肖像。  每張獨立隨機抽取一位不同的熱門成年動漫遊戲女性角色，保留最具辨識度的髮型、五官神態、服裝輪廓與標誌性配件。  將角色重構為精緻的實體繞線藝術作品，沿人物的關鍵輪廓設置細小釘陣，纖細彩線在不同釘點…</sub></td>
 </tr>
 </table>
 
 | # | Added | Example | Category | Author | Original source |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-18 | [米白棉纱短开襟](cases/cms-0506fe6e/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129185520194662419) · [R2](https://awesome.raphael.app/materials/5d93ea87-4d97-4d61-9940-0e9b293ff993.jpg) |
-| 2 | 2026-12-18 | [鼠尾草绿落肩短眠衣](cases/cms-009d660e/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129185520194662419) · [R2](https://awesome.raphael.app/materials/ff81eedc-a9f8-4441-9920-f5a35f113be4.jpg) |
-| 3 | 2026-12-18 | [海蓝弧垂短眠衣](cases/cms-81fba7a8/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129185520194662419) · [R2](https://awesome.raphael.app/materials/babcfeca-f98f-4511-8431-05687ffb15ae.jpg) |
-| 4 | 2026-12-18 | [酒红方领短背心](cases/cms-f4455b42/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129185520194662419) · [R2](https://awesome.raphael.app/materials/99ee48d3-4c72-40e5-bebc-bd1d3d5de57f.jpg) |
-| 5 | 2026-12-18 | [粉色兔兔短版睡衣](cases/cms-5c79fdc2/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129185520194662419) · [R2](https://awesome.raphael.app/materials/bdd97b85-3d79-417a-81ae-620e4a7d4513.jpg) |
-| 6 | 2026-12-18 | [蓝色猫咪印花短版睡衣](cases/cms-41bf680a/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129185520194662419) · [R2](https://awesome.raphael.app/materials/10fd9822-98d4-4153-bb99-c963517e2a71.jpg) |
-| 7 | 2026-12-18 | [粉心饰扣短版睡衣](cases/cms-5d56c4ee/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129185520194662419) · [R2](https://awesome.raphael.app/materials/900fb67f-60ee-4025-a301-bc26e6d39c5a.jpg) |
-| 8 | 2026-12-18 | [雾蓝短版睡衣套装](cases/cms-53f7195d/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129185520194662419) · [R2](https://awesome.raphael.app/materials/c38d6328-2d63-41b3-aa45-e25fa265c5c6.jpg) |
-| 9 | 2026-12-18 | [紫冠女子与圆弧阴影的没骨水墨肖像](cases/cms-b875e7cc/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2128126395348091059) · [R2](https://awesome.raphael.app/materials/2a55e0f4-9b56-4edd-a497-ca9c756dc136.jpg) |
-| 10 | 2026-12-17 | [VALA 赛博朋克角色设定图](cases/cms-392216d4/README.md) | Brand & product visuals | [@itsPixieVerse](https://x.com/itsPixieVerse) | [Post](https://x.com/itsPixieVerse/status/2118978209832435758) · [R2](https://awesome.raphael.app/materials/7a41c43e-d1ed-47ed-89cc-cd65d72acff9.jpg) |
-| 11 | 2026-12-17 | [聚光灯下的流水钢琴](cases/cms-afcac9cf/README.md) | Brand & product visuals | [@0xileri](https://x.com/0xileri) | [Post](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/0c71a092-8780-416f-83d3-9bf39429ec7b.jpg) |
-| 12 | 2026-12-17 | [涩谷十字路口的随身雨云](cases/cms-abaebe75/README.md) | Brand & product visuals | [@0xileri](https://x.com/0xileri) | [Post](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/94772e8b-a552-4b5f-8e7b-1c886684e8d3.jpg) |
-| 13 | 2026-12-17 | [在太空边缘钓鱼的宇航员](cases/cms-7964da43/README.md) | Characters & consistency | [@0xileri](https://x.com/0xileri) | [Post](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/80dda029-c15c-4bf8-92da-09395f1a5dd3.jpg) |
-| 14 | 2026-12-17 | [卡帕多西亚上空的水母热气球](cases/cms-fd83de74/README.md) | Brand & product visuals | [@0xileri](https://x.com/0xileri) | [Post](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/49206904-ffe4-47e8-afd2-8e01c38b0bed.jpg) |
-| 15 | 2026-12-17 | [有狮子影子的小狗](cases/cms-96df2400/README.md) | Brand & product visuals | [@0xileri](https://x.com/0xileri) | [Post](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/3b8280ce-239a-4991-9711-f180e6f956c0.jpg) |
-| 16 | 2026-12-17 | [白瓷茶杯里的雷暴](cases/cms-536aa818/README.md) | Brand & product visuals | [@0xileri](https://x.com/0xileri) | [Post](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/7657a7ea-7486-4fd0-bcb2-7980c250127f.jpg) |
-| 17 | 2026-12-17 | [朝向第二个太阳的向日葵](cases/cms-f4fc944c/README.md) | Brand & product visuals | [@0xileri](https://x.com/0xileri) | [Post](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/20fa688b-04e0-4a2a-949f-5105281ee7ad.jpg) |
-| 18 | 2026-12-17 | [在冻结的海浪里滑冰](cases/cms-60fd0e6f/README.md) | Characters & consistency | [@0xileri](https://x.com/0xileri) | [Post](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/a0803949-6137-41bd-a476-617113fe13f6.jpg) |
-| 19 | 2026-12-17 | [图书馆里成群飞舞的书](cases/cms-59147180/README.md) | Characters & consistency | [@0xileri](https://x.com/0xileri) | [Post](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/fb65303e-2a0a-49cd-8488-49a74dd940bd.jpg) |
-| 20 | 2026-12-17 | [驶出博物馆油画的蒸汽火车](cases/cms-154fc5a2/README.md) | Characters & consistency | [@0xileri](https://x.com/0xileri) | [Post](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/5a6fd2f8-7e32-419c-882e-2afd82f188ac.jpg) |
+| 1 | 2026-12-18 | [云海天宫与悬空石桥](cases/cms-6dd3bdc6/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2133852278964760666) · [R2](https://awesome.raphael.app/materials/a9be24cc-97fd-4723-b782-4714a4604638.jpg) |
+| 2 | 2026-12-18 | [深灰底红衣紫发女子绕线肖像](cases/cms-67026e68/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2127419437469008153) · [R2](https://awesome.raphael.app/materials/7e91337b-32fc-4748-8b39-b291bd8e83aa.jpg) |
+| 3 | 2026-12-18 | [青蓝底银发眼镜女子绕线肖像](cases/cms-3e5621ef/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2127419437469008153) · [R2](https://awesome.raphael.app/materials/76ad18a7-c2d1-48ef-9e11-c64e311a68ba.jpg) |
+| 4 | 2026-12-18 | [木纹底紫发女子绕线肖像](cases/cms-2ab00207/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2127419437469008153) · [R2](https://awesome.raphael.app/materials/1fc2cdbc-ef44-488d-8ab1-7da183bf463c.jpg) |
+| 5 | 2026-12-18 | [墨绿底金发女子绕线肖像](cases/cms-7ff4e470/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2127419437469008153) · [R2](https://awesome.raphael.app/materials/0dc445fa-94ea-4443-b320-49d7f8e3afc0.jpg) |
+| 6 | 2026-12-18 | [红底金耳环女子绕线肖像](cases/cms-5464ce13/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2127419437469008153) · [R2](https://awesome.raphael.app/materials/f2eb16ff-f9ad-4f35-b39b-69fd52d30dd0.jpg) |
+| 7 | 2026-12-18 | [木纹底红发女子绕线肖像](cases/cms-d35333ce/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2127419437469008153) · [R2](https://awesome.raphael.app/materials/8ee03634-3a78-4a14-a4c4-914c8a67dd0a.jpg) |
+| 8 | 2026-12-18 | [紫红底黑框眼镜女子绕线肖像](cases/cms-c2ec3567/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2127419437469008153) · [R2](https://awesome.raphael.app/materials/88c72ee9-fee6-4ae8-8c11-06d482523ab9.jpg) |
+| 9 | 2026-12-18 | [暗褐底金发女子绕线肖像](cases/cms-c96330b8/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2127419437469008153) · [R2](https://awesome.raphael.app/materials/c6a10a2c-5839-482f-9fec-094267d0e5d0.jpg) |
+| 10 | 2026-12-18 | [深蓝底短发女子绕线肖像](cases/cms-fff109ef/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2127419437469008153) · [R2](https://awesome.raphael.app/materials/59079589-52b2-4d2d-8ffd-bcd382c3dcd9.jpg) |
+| 11 | 2026-12-18 | [酒红底金发女子绕线肖像](cases/cms-adb5ff04/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2127419437469008153) · [R2](https://awesome.raphael.app/materials/f6c96f2a-27e7-4c73-8afa-db2a76172561.jpg) |
+| 12 | 2026-12-18 | [绿发女子与蓝蝶的水墨](cases/cms-65f9892f/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2128046900716995040) · [R2](https://awesome.raphael.app/materials/7632771b-15cc-4dc6-9870-601217d868e4.jpg) |
+| 13 | 2026-12-18 | [花枝下的粉衣女子水墨](cases/cms-9f3b93d6/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2128046900716995040) · [R2](https://awesome.raphael.app/materials/90c3310c-68f5-4740-9d42-88458d9df2c6.jpg) |
+| 14 | 2026-12-18 | [紫发女子的红金水墨肖像](cases/cms-6f4b1648/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2128046900716995040) · [R2](https://awesome.raphael.app/materials/9beffe8a-0aca-4d1f-ac56-903d941d132a.jpg) |
+| 15 | 2026-12-18 | [白发眼罩女子的黑灰水墨](cases/cms-5d2dc81b/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2128046900716995040) · [R2](https://awesome.raphael.app/materials/38fa4bc7-0219-4cfd-9b2d-73cb218d3a0c.jpg) |
+| 16 | 2026-12-18 | [紫发女飞行员的没骨水墨](cases/cms-f94baa5c/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2128046900716995040) · [R2](https://awesome.raphael.app/materials/d49ffa6f-6860-416c-84f5-1299885883cf.jpg) |
+| 17 | 2026-12-18 | [绯衣女子与紫蛇的没骨水墨](cases/cms-3d8fdfa7/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2128046900716995040) · [R2](https://awesome.raphael.app/materials/996cce42-3821-4fb6-9707-f74f5487a52c.jpg) |
+| 18 | 2026-12-18 | [米白棉纱短开襟](cases/cms-0506fe6e/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129185520194662419) · [R2](https://awesome.raphael.app/materials/5d93ea87-4d97-4d61-9940-0e9b293ff993.jpg) |
+| 19 | 2026-12-18 | [鼠尾草绿落肩短眠衣](cases/cms-009d660e/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129185520194662419) · [R2](https://awesome.raphael.app/materials/ff81eedc-a9f8-4441-9920-f5a35f113be4.jpg) |
+| 20 | 2026-12-18 | [海蓝弧垂短眠衣](cases/cms-81fba7a8/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2129185520194662419) · [R2](https://awesome.raphael.app/materials/babcfeca-f98f-4511-8431-05687ffb15ae.jpg) |
 
-Showing the latest 20 of 765 synced CMS items. Browse the [complete paginated archive](docs/ALL_CASES.md) or raw JSON in [`content/cms-materials.json`](content/cms-materials.json).
+Showing the latest 20 of 782 synced CMS items. Browse the [complete paginated archive](docs/ALL_CASES.md) or raw JSON in [`content/cms-materials.json`](content/cms-materials.json).
 
 <a id="using"></a>
 
