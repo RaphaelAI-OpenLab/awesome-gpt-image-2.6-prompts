@@ -25,7 +25,7 @@
 
 | 去重案例总数 | CMS 同步记录 | 最后同步（UTC） | 最后同步（北京时间） | 完整索引 |
 | ---: | ---: | --- | --- | --- |
-| **921** | **792** | `2026-12-18 20:31:41` | `2026-12-19 04:31:41` | [浏览全部 921 个案例 →](docs/ALL_CASES.zh-CN.md) |
+| **926** | **797** | `2026-12-19 05:12:00` | `2026-12-19 13:12:00` | [浏览全部 926 个案例 →](docs/ALL_CASES.zh-CN.md) |
 
 ---
 
@@ -58,7 +58,7 @@
 
 ## 🏷️ 按分类浏览
 
-[全部 (921)](#all-cases) · [海报与文字排版 (330)](#category-posters-typography) · [角色与一致性 (227)](#category-characters-consistency) · [品牌与商品 (142)](#category-brand-products) · [GIF 与动画 (95)](#category-gif-animation) · [SVG 与设计素材 (65)](#category-svg-design-assets) · [信息图 (24)](#category-infographics) · [室内与建筑 (21)](#category-interiors-architecture) · [标注与局部编辑 (17)](#category-markup-edits)
+[全部 (926)](#all-cases) · [海报与文字排版 (335)](#category-posters-typography) · [角色与一致性 (227)](#category-characters-consistency) · [品牌与商品 (142)](#category-brand-products) · [GIF 与动画 (95)](#category-gif-animation) · [SVG 与设计素材 (65)](#category-svg-design-assets) · [信息图 (24)](#category-infographics) · [室内与建筑 (21)](#category-interiors-architecture) · [标注与局部编辑 (17)](#category-markup-edits)
 
 <a id="contents"></a>
 
@@ -154,14 +154,14 @@ curl https://api.openai.com/v1/images/generations \
 
 | **指标** | **数量** |
 | --- | --- |
-| 📝 提示词总数 | **919** |
+| 📝 提示词总数 | **924** |
 | ⭐ 精选 | **12** |
-| 🗂️ CMS 素材总数 | **792** |
-| 🔄 最后更新 | **2026年12月18日星期五 UTC 20:31:41** |
-| 📚 去重案例总数 | **921**（158 精选 + 763 CMS 新增；29 条与精选同源合并） |
-| 📂 完整分页目录 | [全部 921 个案例（分页直出，&lt;=96 KB）](docs/ALL_CASES.zh-CN.md) · [按分类目录](#all-cases) |
+| 🗂️ CMS 素材总数 | **797** |
+| 🔄 最后更新 | **2026年12月19日星期六 UTC 05:12:00** |
+| 📚 去重案例总数 | **926**（158 精选 + 768 CMS 新增；29 条与精选同源合并） |
+| 📂 完整分页目录 | [全部 926 个案例（分页直出，&lt;=96 KB）](docs/ALL_CASES.zh-CN.md) · [按分类目录](#all-cases) |
 
-<!-- cms-stats 792 2026-12-18T20:31:41Z -->
+<!-- cms-stats 797 2026-12-19T05:12:00Z -->
 
 <a id="featured"></a>
 
@@ -544,7 +544,7 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 | 分类 | 精选 | CMS 新增 | 合计 | 分类目录 |
 | --- | ---: | ---: | ---: | --- |
 | <a id="category-brand-products"></a>品牌与商品 | 8 | 134 | **142** | [查看分类 →](categories/brand-products.zh-CN.md) |
-| <a id="category-posters-typography"></a>海报与文字排版 | 9 | 321 | **330** | [查看分类 →](categories/posters-typography.zh-CN.md) |
+| <a id="category-posters-typography"></a>海报与文字排版 | 9 | 326 | **335** | [查看分类 →](categories/posters-typography.zh-CN.md) |
 | <a id="category-infographics"></a>信息图 | 8 | 16 | **24** | [查看分类 →](categories/infographics.zh-CN.md) |
 | <a id="category-interiors-architecture"></a>室内与建筑 | 3 | 18 | **21** | [查看分类 →](categories/interiors-architecture.zh-CN.md) |
 | <a id="category-characters-consistency"></a>角色与一致性 | 26 | 201 | **227** | [查看分类 →](categories/characters-consistency.zh-CN.md) |
@@ -552,7 +552,7 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 | <a id="category-svg-design-assets"></a>SVG 与设计素材 | 4 | 61 | **65** | [查看分类 →](categories/svg-design-assets.zh-CN.md) |
 | <a id="category-gif-animation"></a>GIF 与动画 | 89 | 6 | **95** | [查看分类 →](categories/gif-animation.zh-CN.md) |
 
-**[👉 浏览全部 921 个去重案例（完整分页目录）→](docs/ALL_CASES.zh-CN.md)**
+**[👉 浏览全部 926 个去重案例（完整分页目录）→](docs/ALL_CASES.zh-CN.md)**
 
 <a id="collection"></a>
 
@@ -562,49 +562,49 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 
 <a id="cms-latest"></a>
 
-## 🆕 最近收录 (792)
+## 🆕 最近收录 (797)
 
 由 GitHub Actions 从 Directus CMS 自动拉取至 `content/cms-materials.json`。图片均使用第一方 R2 外链加载不撑爆仓库，每条素材都在 `cases/cms-*/` 生成独立详情页。
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="cases/cms-1a3fbbc1/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/84006bd5-f20d-45fc-88c0-8198e5225f30.jpg" alt="秋日红伞双人复古海报" width="360" /></a><br /><strong><a href="cases/cms-1a3fbbc1/README.zh-CN.md">秋日红伞双人复古海报</a></strong><br /><sub>海报与文字排版 · 2026-12-19 · @Just_sharon7</sub><br /><sub>Fine Line Engraving Print — Edition 1214  Universal Image-to-Poster Prompt  Transform my uploaded reference photograph into a premium 3:4…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-0a6a5e67/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/8d47b90d-546a-4ff2-9e9f-034e1dd25ad4.jpg" alt="海边草帽人像蜡笔海报" width="360" /></a><br /><strong><a href="cases/cms-0a6a5e67/README.zh-CN.md">海边草帽人像蜡笔海报</a></strong><br /><sub>海报与文字排版 · 2026-12-19 · @Just_sharon7</sub><br /><sub>Fine Line Engraving Print — Edition 1214  Universal Image-to-Poster Prompt  Transform my uploaded reference photograph into a premium 3:4…</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="cases/cms-7ff5466a/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/6e730f3b-be36-47a3-819f-ce6604d35524.jpg" alt="金毛叼飞盘的海滩复古海报" width="360" /></a><br /><strong><a href="cases/cms-7ff5466a/README.zh-CN.md">金毛叼飞盘的海滩复古海报</a></strong><br /><sub>海报与文字排版 · 2026-12-19 · @Just_sharon7</sub><br /><sub>Fine Line Engraving Print — Edition 1214  Universal Image-to-Poster Prompt  Transform my uploaded reference photograph into a premium 3:4…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-f88e13f6/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/ab7c7f91-2f50-45ee-abe2-8ee42cc7042d.jpg" alt="深蓝运动泳装真人角色三视图" width="360" /></a><br /><strong><a href="cases/cms-f88e13f6/README.zh-CN.md">深蓝运动泳装真人角色三视图</a></strong><br /><sub>海报与文字排版 · 2026-12-19 · @youci290897</sub><br /><sub>生成一张 16:9 横向高清真人角色设定三视图（photorealistic character reference sheet）。 人物为成年女性，整体保留参考图中的核心视觉特征：黑色长发，双低马尾，轻薄刘海，清秀甜美的面部气质，纤细匀称的体型，温柔自然的微笑，干净清爽的…</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="cases/cms-9e99493e/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/20d419e6-665f-4f1b-a8e1-08205599adde.jpg" alt="红眼短发动漫角色三视图" width="360" /></a><br /><strong><a href="cases/cms-9e99493e/README.zh-CN.md">红眼短发动漫角色三视图</a></strong><br /><sub>海报与文字排版 · 2026-12-19 · @youci290897</sub><br /><sub>生成一张16:9横向高清二次元动漫人物三视图设定板（Anime Character Reference Sheet）。  【人物外貌】  保留小巧鹅蛋脸、柔和圆润的脸颊、细小下巴、鲜红色眼睛、细致睫毛、轻微面颊红晕、小巧鼻子和淡淡的嘴唇。  人物神态安静、略带冷淡与慵懒感，…</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-c087bf76/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/f6ff11de-7f37-4966-9294-1f15410ec6f6.jpg" alt="红衣角色与三角网格投影" width="360" /></a><br /><strong><a href="cases/cms-c087bf76/README.zh-CN.md">红衣角色与三角网格投影</a></strong><br /><sub>角色与一致性 · 2026-12-18 · @DeepBlueX0</sub><br /><sub>熱門二次元女性角色 × 數據投影藝術 × 精緻日系賽璐珞 × Projection Mapping。  每張獨立隨機抽取一位熱門二次元成年女性角色，來自人氣動漫或遊戲作品，同組角色各不相同。保留抽中角色的經典髮型、五官、服裝輪廓、代表色與標誌性配件。  人物採用精緻日系賽璐…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-f2d9b947/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/6d16299b-4453-45bc-b439-d10aa2e934e2.jpg" alt="紫衣角色与环形数据投影" width="360" /></a><br /><strong><a href="cases/cms-f2d9b947/README.zh-CN.md">紫衣角色与环形数据投影</a></strong><br /><sub>角色与一致性 · 2026-12-18 · @DeepBlueX0</sub><br /><sub>熱門二次元女性角色 × 數據投影藝術 × 精緻日系賽璐珞 × Projection Mapping。  每張獨立隨機抽取一位熱門二次元成年女性角色，來自人氣動漫或遊戲作品，同組角色各不相同。保留抽中角色的經典髮型、五官、服裝輪廓、代表色與標誌性配件。  人物採用精緻日系賽璐…</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="cases/cms-d50f039b/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/6abea863-2e3e-48c0-8178-895e5d602f56.jpg" alt="粉发角色与蝴蝶数据投影" width="360" /></a><br /><strong><a href="cases/cms-d50f039b/README.zh-CN.md">粉发角色与蝴蝶数据投影</a></strong><br /><sub>角色与一致性 · 2026-12-18 · @DeepBlueX0</sub><br /><sub>熱門二次元女性角色 × 數據投影藝術 × 精緻日系賽璐珞 × Projection Mapping。  每張獨立隨機抽取一位熱門二次元成年女性角色，來自人氣動漫或遊戲作品，同組角色各不相同。保留抽中角色的經典髮型、五官、服裝輪廓、代表色與標誌性配件。  人物採用精緻日系賽璐…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-9bb466b3/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/8ff08a5e-adf8-4b4a-b615-0def3f480ace.jpg" alt="蓝调公寓里的飞跃剪影" width="360" /></a><br /><strong><a href="cases/cms-9bb466b3/README.zh-CN.md">蓝调公寓里的飞跃剪影</a></strong><br /><sub>角色与一致性 · 2026-12-18 · @DeepBlueX0</sub><br /><sub>知名成年動漫遊戲角色 × 真實住宅夜景 × 純黑剪影 × 視覺雙關。  正面拍攝真實住宅建築夜景，九扇窗戶構成3×3九宮格，關窗亮燈。各房間的光源、色彩、色溫與亮度獨立變化。  生成前隨機抽取具名成年動漫遊戲角色，忠實提取原作最具唯一性的外輪廓特徵。半透明窗簾承接近乎純黑的…</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="cases/cms-767a2812/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/35ce9abb-26e6-4033-baaf-5212c7bfde0e.jpg" alt="夜窗剪影里的乐器与翅膀" width="360" /></a><br /><strong><a href="cases/cms-767a2812/README.zh-CN.md">夜窗剪影里的乐器与翅膀</a></strong><br /><sub>角色与一致性 · 2026-12-18 · @DeepBlueX0</sub><br /><sub>知名成年動漫遊戲角色 × 真實住宅夜景 × 純黑剪影 × 視覺雙關。  正面拍攝真實住宅建築夜景，九扇窗戶構成3×3九宮格，關窗亮燈。各房間的光源、色彩、色溫與亮度獨立變化。  生成前隨機抽取具名成年動漫遊戲角色，忠實提取原作最具唯一性的外輪廓特徵。半透明窗簾承接近乎純黑的…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-c17be71a/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/ced69286-93df-4d2e-b06e-0201a41cc369.jpg" alt="暖灯窗格里的挥剑与镰影" width="360" /></a><br /><strong><a href="cases/cms-c17be71a/README.zh-CN.md">暖灯窗格里的挥剑与镰影</a></strong><br /><sub>角色与一致性 · 2026-12-18 · @DeepBlueX0</sub><br /><sub>知名成年動漫遊戲角色 × 真實住宅夜景 × 純黑剪影 × 視覺雙關。  正面拍攝真實住宅建築夜景，九扇窗戶構成3×3九宮格，關窗亮燈。各房間的光源、色彩、色溫與亮度獨立變化。  生成前隨機抽取具名成年動漫遊戲角色，忠實提取原作最具唯一性的外輪廓特徵。半透明窗簾承接近乎純黑的…</sub></td>
 </tr>
 </table>
 
 | # | 收录日期 | 案例 | 分类 | 作者 | 原始来源 |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-18 | [红衣角色与三角网格投影](cases/cms-c087bf76/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2124306030658191555) · [R2](https://awesome.raphael.app/materials/f6ff11de-7f37-4966-9294-1f15410ec6f6.jpg) |
-| 2 | 2026-12-18 | [紫衣角色与环形数据投影](cases/cms-f2d9b947/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2124306030658191555) · [R2](https://awesome.raphael.app/materials/6d16299b-4453-45bc-b439-d10aa2e934e2.jpg) |
-| 3 | 2026-12-18 | [粉发角色与蝴蝶数据投影](cases/cms-d50f039b/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2124306030658191555) · [R2](https://awesome.raphael.app/materials/6abea863-2e3e-48c0-8178-895e5d602f56.jpg) |
-| 4 | 2026-12-18 | [蓝调公寓里的飞跃剪影](cases/cms-9bb466b3/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2128755936600752455) · [R2](https://awesome.raphael.app/materials/8ff08a5e-adf8-4b4a-b615-0def3f480ace.jpg) |
-| 5 | 2026-12-18 | [夜窗剪影里的乐器与翅膀](cases/cms-767a2812/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2128755936600752455) · [R2](https://awesome.raphael.app/materials/35ce9abb-26e6-4033-baaf-5212c7bfde0e.jpg) |
-| 6 | 2026-12-18 | [暖灯窗格里的挥剑与镰影](cases/cms-c17be71a/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2128755936600752455) · [R2](https://awesome.raphael.app/materials/ced69286-93df-4d2e-b06e-0201a41cc369.jpg) |
-| 7 | 2026-12-18 | [彩窗剪影里的提琴与雨伞](cases/cms-8d7f4839/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2128755936600752455) · [R2](https://awesome.raphael.app/materials/bc6343b6-ca04-4129-b6c3-5223f70d8546.jpg) |
-| 8 | 2026-12-18 | [九扇夜窗里的对舞与火光](cases/cms-bb6af3ae/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2128755936600752455) · [R2](https://awesome.raphael.app/materials/9dceac18-06eb-468c-81ca-b812e6b20f29.jpg) |
-| 9 | 2026-12-18 | [彩窗剪影与月夜爱心](cases/cms-bce6e0b9/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2128755936600752455) · [R2](https://awesome.raphael.app/materials/ec0e7d57-907f-4be2-b1a6-62ec53da72d2.jpg) |
-| 10 | 2026-12-18 | [千禧年光碟与银色穿搭人像](cases/cms-2112f888/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2133818913037361503) · [R2](https://awesome.raphael.app/materials/e61f203d-7c11-4430-9ef9-ee338979909e.jpg) |
-| 11 | 2026-12-18 | [云海天宫与悬空石桥](cases/cms-6dd3bdc6/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2133852278964760666) · [R2](https://awesome.raphael.app/materials/a9be24cc-97fd-4723-b782-4714a4604638.jpg) |
-| 12 | 2026-12-18 | [深灰底红衣紫发女子绕线肖像](cases/cms-67026e68/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127419437469008153) · [R2](https://awesome.raphael.app/materials/7e91337b-32fc-4748-8b39-b291bd8e83aa.jpg) |
-| 13 | 2026-12-18 | [青蓝底银发眼镜女子绕线肖像](cases/cms-3e5621ef/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127419437469008153) · [R2](https://awesome.raphael.app/materials/76ad18a7-c2d1-48ef-9e11-c64e311a68ba.jpg) |
-| 14 | 2026-12-18 | [木纹底紫发女子绕线肖像](cases/cms-2ab00207/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127419437469008153) · [R2](https://awesome.raphael.app/materials/1fc2cdbc-ef44-488d-8ab1-7da183bf463c.jpg) |
-| 15 | 2026-12-18 | [墨绿底金发女子绕线肖像](cases/cms-7ff4e470/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127419437469008153) · [R2](https://awesome.raphael.app/materials/0dc445fa-94ea-4443-b320-49d7f8e3afc0.jpg) |
-| 16 | 2026-12-18 | [红底金耳环女子绕线肖像](cases/cms-5464ce13/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127419437469008153) · [R2](https://awesome.raphael.app/materials/f2eb16ff-f9ad-4f35-b39b-69fd52d30dd0.jpg) |
-| 17 | 2026-12-18 | [木纹底红发女子绕线肖像](cases/cms-d35333ce/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127419437469008153) · [R2](https://awesome.raphael.app/materials/8ee03634-3a78-4a14-a4c4-914c8a67dd0a.jpg) |
-| 18 | 2026-12-18 | [紫红底黑框眼镜女子绕线肖像](cases/cms-c2ec3567/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127419437469008153) · [R2](https://awesome.raphael.app/materials/88c72ee9-fee6-4ae8-8c11-06d482523ab9.jpg) |
-| 19 | 2026-12-18 | [暗褐底金发女子绕线肖像](cases/cms-c96330b8/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127419437469008153) · [R2](https://awesome.raphael.app/materials/c6a10a2c-5839-482f-9fec-094267d0e5d0.jpg) |
-| 20 | 2026-12-18 | [深蓝底短发女子绕线肖像](cases/cms-fff109ef/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127419437469008153) · [R2](https://awesome.raphael.app/materials/59079589-52b2-4d2d-8ffd-bcd382c3dcd9.jpg) |
+| 1 | 2026-12-19 | [秋日红伞双人复古海报](cases/cms-1a3fbbc1/README.zh-CN.md) | 海报与文字排版 | [@Just_sharon7](https://x.com/Just_sharon7) | [原帖](https://x.com/Just_sharon7/status/2132889308520657049) · [R2](https://awesome.raphael.app/materials/84006bd5-f20d-45fc-88c0-8198e5225f30.jpg) |
+| 2 | 2026-12-19 | [海边草帽人像蜡笔海报](cases/cms-0a6a5e67/README.zh-CN.md) | 海报与文字排版 | [@Just_sharon7](https://x.com/Just_sharon7) | [原帖](https://x.com/Just_sharon7/status/2132889308520657049) · [R2](https://awesome.raphael.app/materials/8d47b90d-546a-4ff2-9e9f-034e1dd25ad4.jpg) |
+| 3 | 2026-12-19 | [金毛叼飞盘的海滩复古海报](cases/cms-7ff5466a/README.zh-CN.md) | 海报与文字排版 | [@Just_sharon7](https://x.com/Just_sharon7) | [原帖](https://x.com/Just_sharon7/status/2132889308520657049) · [R2](https://awesome.raphael.app/materials/6e730f3b-be36-47a3-819f-ce6604d35524.jpg) |
+| 4 | 2026-12-19 | [深蓝运动泳装真人角色三视图](cases/cms-f88e13f6/README.zh-CN.md) | 海报与文字排版 | [@youci290897](https://x.com/youci290897) | [原帖](https://x.com/youci290897/status/2118906367369155018) · [R2](https://awesome.raphael.app/materials/ab7c7f91-2f50-45ee-abe2-8ee42cc7042d.jpg) |
+| 5 | 2026-12-19 | [红眼短发动漫角色三视图](cases/cms-9e99493e/README.zh-CN.md) | 海报与文字排版 | [@youci290897](https://x.com/youci290897) | [原帖](https://x.com/youci290897/status/2118931015490314403) · [R2](https://awesome.raphael.app/materials/20d419e6-665f-4f1b-a8e1-08205599adde.jpg) |
+| 6 | 2026-12-18 | [红衣角色与三角网格投影](cases/cms-c087bf76/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2124306030658191555) · [R2](https://awesome.raphael.app/materials/f6ff11de-7f37-4966-9294-1f15410ec6f6.jpg) |
+| 7 | 2026-12-18 | [紫衣角色与环形数据投影](cases/cms-f2d9b947/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2124306030658191555) · [R2](https://awesome.raphael.app/materials/6d16299b-4453-45bc-b439-d10aa2e934e2.jpg) |
+| 8 | 2026-12-18 | [粉发角色与蝴蝶数据投影](cases/cms-d50f039b/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2124306030658191555) · [R2](https://awesome.raphael.app/materials/6abea863-2e3e-48c0-8178-895e5d602f56.jpg) |
+| 9 | 2026-12-18 | [蓝调公寓里的飞跃剪影](cases/cms-9bb466b3/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2128755936600752455) · [R2](https://awesome.raphael.app/materials/8ff08a5e-adf8-4b4a-b615-0def3f480ace.jpg) |
+| 10 | 2026-12-18 | [夜窗剪影里的乐器与翅膀](cases/cms-767a2812/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2128755936600752455) · [R2](https://awesome.raphael.app/materials/35ce9abb-26e6-4033-baaf-5212c7bfde0e.jpg) |
+| 11 | 2026-12-18 | [暖灯窗格里的挥剑与镰影](cases/cms-c17be71a/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2128755936600752455) · [R2](https://awesome.raphael.app/materials/ced69286-93df-4d2e-b06e-0201a41cc369.jpg) |
+| 12 | 2026-12-18 | [彩窗剪影里的提琴与雨伞](cases/cms-8d7f4839/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2128755936600752455) · [R2](https://awesome.raphael.app/materials/bc6343b6-ca04-4129-b6c3-5223f70d8546.jpg) |
+| 13 | 2026-12-18 | [九扇夜窗里的对舞与火光](cases/cms-bb6af3ae/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2128755936600752455) · [R2](https://awesome.raphael.app/materials/9dceac18-06eb-468c-81ca-b812e6b20f29.jpg) |
+| 14 | 2026-12-18 | [彩窗剪影与月夜爱心](cases/cms-bce6e0b9/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2128755936600752455) · [R2](https://awesome.raphael.app/materials/ec0e7d57-907f-4be2-b1a6-62ec53da72d2.jpg) |
+| 15 | 2026-12-18 | [千禧年光碟与银色穿搭人像](cases/cms-2112f888/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2133818913037361503) · [R2](https://awesome.raphael.app/materials/e61f203d-7c11-4430-9ef9-ee338979909e.jpg) |
+| 16 | 2026-12-18 | [云海天宫与悬空石桥](cases/cms-6dd3bdc6/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2133852278964760666) · [R2](https://awesome.raphael.app/materials/a9be24cc-97fd-4723-b782-4714a4604638.jpg) |
+| 17 | 2026-12-18 | [深灰底红衣紫发女子绕线肖像](cases/cms-67026e68/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127419437469008153) · [R2](https://awesome.raphael.app/materials/7e91337b-32fc-4748-8b39-b291bd8e83aa.jpg) |
+| 18 | 2026-12-18 | [青蓝底银发眼镜女子绕线肖像](cases/cms-3e5621ef/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127419437469008153) · [R2](https://awesome.raphael.app/materials/76ad18a7-c2d1-48ef-9e11-c64e311a68ba.jpg) |
+| 19 | 2026-12-18 | [木纹底紫发女子绕线肖像](cases/cms-2ab00207/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127419437469008153) · [R2](https://awesome.raphael.app/materials/1fc2cdbc-ef44-488d-8ab1-7da183bf463c.jpg) |
+| 20 | 2026-12-18 | [墨绿底金发女子绕线肖像](cases/cms-7ff4e470/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127419437469008153) · [R2](https://awesome.raphael.app/materials/0dc445fa-94ea-4443-b320-49d7f8e3afc0.jpg) |
 
-上方展示最新 20 / 792 条 CMS 同步素材；完整记录请查看[分页总索引](docs/ALL_CASES.zh-CN.md)或 [`content/cms-materials.json`](content/cms-materials.json)。
+上方展示最新 20 / 797 条 CMS 同步素材；完整记录请查看[分页总索引](docs/ALL_CASES.zh-CN.md)或 [`content/cms-materials.json`](content/cms-materials.json)。
 
 <a id="using"></a>
 
