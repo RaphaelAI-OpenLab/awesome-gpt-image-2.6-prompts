@@ -58,7 +58,7 @@ Neden web sitesinde oluşturmalısınız?
 
 ## 🏷️ Kategoriye göre göz atın
 
-[Tümü (926)](README.md#all-cases) · [Afişler ve tipografi (335)](README.md#category-posters-typography) · [Karakterler ve tutarlılık (227)](README.md#category-characters-consistency) · [Marka ve ürün görselleri (142)](README.md#category-brand-products) · [GIF ve animasyon (95)](README.md#category-gif-animation) · [SVG ve tasarım varlıkları (65)](README.md#category-svg-design-assets) · [İnfografikler (24)](README.md#category-infographics) · [İç mekân ve mimari (21)](README.md#category-interiors-architecture) · [İşaretleme ve hedefli düzenlemeler (17)](README.md#category-markup-edits)
+[Tümü (945)](README.md#all-cases) · [Afişler ve tipografi (346)](README.md#category-posters-typography) · [Karakterler ve tutarlılık (227)](README.md#category-characters-consistency) · [Marka ve ürün görselleri (142)](README.md#category-brand-products) · [GIF ve animasyon (95)](README.md#category-gif-animation) · [SVG ve tasarım varlıkları (65)](README.md#category-svg-design-assets) · [İnfografikler (32)](README.md#category-infographics) · [İç mekân ve mimari (21)](README.md#category-interiors-architecture) · [İşaretleme ve hedefli düzenlemeler (17)](README.md#category-markup-edits)
 
 <a id="contents"></a>
 
@@ -154,12 +154,12 @@ curl https://api.openai.com/v1/images/generations \
 
 | **Ölçüt** | **Sayı** |
 | --- | --- |
-| 📝 Toplam istem | **924** |
+| 📝 Toplam istem | **943** |
 | ⭐ Öne çıkanlar | **12** |
-| 🗂️ CMS materyal sayısı | **797** |
-| 🔄 Son güncelleme | **2026-12-19 UTC 05:12:00** |
+| 🗂️ CMS materyal sayısı | **816** |
+| 🔄 Son güncelleme | **2026-12-19 UTC 14:11:04** |
 
-<!-- cms-stats 797 2026-12-19T05:12:00Z -->
+<!-- cms-stats 816 2026-12-19T14:11:04Z -->
 
 <a id="featured"></a>
 
@@ -537,28 +537,28 @@ Video önizlemeleri ilk sabit karedir; hareketi görmek için bağlantılı dosy
 
 ## 📋 Tüm örnekler
 
-Bu yerelleştirilmiş sürüm çevrilmiş genel bakışı, API hızlı başlangıcını, canlı istatistikleri ve öne çıkan tüm örnekleri içerir. Çevrilmemiş İngilizce istemlerin 14 dosyada tekrarlanmasını önlemek için aşağıdaki kategorilerden tüm 926 örneğe geçin veya yerelleştirilmiş web galerisini açın.
+Bu yerelleştirilmiş sürüm çevrilmiş genel bakışı, API hızlı başlangıcını, canlı istatistikleri ve öne çıkan tüm örnekleri içerir. Çevrilmemiş İngilizce istemlerin 14 dosyada tekrarlanmasını önlemek için aşağıdaki kategorilerden tüm 945 örneğe geçin veya yerelleştirilmiş web galerisini açın.
 
 | Kategori | Örnek sayısı | Örnekleri incele |
 | --- | ---: | --- |
-| Afişler ve tipografi | **335** | [İngilizce okuyun](README.md#category-posters-typography) |
+| Afişler ve tipografi | **346** | [İngilizce okuyun](README.md#category-posters-typography) |
 | Karakterler ve tutarlılık | **227** | [İngilizce okuyun](README.md#category-characters-consistency) |
 | Marka ve ürün görselleri | **142** | [İngilizce okuyun](README.md#category-brand-products) |
 | GIF ve animasyon | **95** | [İngilizce okuyun](README.md#category-gif-animation) |
 | SVG ve tasarım varlıkları | **65** | [İngilizce okuyun](README.md#category-svg-design-assets) |
-| İnfografikler | **24** | [İngilizce okuyun](README.md#category-infographics) |
+| İnfografikler | **32** | [İngilizce okuyun](README.md#category-infographics) |
 | İç mekân ve mimari | **21** | [İngilizce okuyun](README.md#category-interiors-architecture) |
 | İşaretleme ve hedefli düzenlemeler | **17** | [İngilizce okuyun](README.md#category-markup-edits) |
 
-**[👉 İngilizce tam koleksiyonu görüntüle (tüm 926 örnek) →](README.md#all-cases)**
+**[👉 İngilizce tam koleksiyonu görüntüle (tüm 945 örnek) →](README.md#all-cases)**
 
 [Raphael Türkçe web galerisini aç ↗](https://raphael.app/tr/gpt-image-2-6-prompts?utm_source=github&utm_medium=repository&utm_campaign=gpt_image_2_6_launch&utm_content=localized_all_cases&utm_term=tr-TR)
 
 <a id="cms-latest"></a>
 
-## 🆕 Son eklenenler (797)
+## 🆕 Son eklenenler (816)
 
-[Son eklenenler (797) →](README.md#cms-latest)
+[Son eklenenler (816) →](README.md#cms-latest)
 
 <a id="using"></a>
 

@@ -4,7 +4,7 @@
 
 [← Back to README](../README.md) · [All cases](../docs/ALL_CASES.md) · [简体中文](svg-design-assets.zh-CN.md)
 
-Total: **65** (4 curated + 61 new CMS) · Last sync: `2026-12-19 05:12:00 UTC` / `2026-12-19 13:12:00 UTC+8`
+Total: **65** (4 curated + 61 new CMS) · Last sync: `2026-12-19 14:11:04 UTC` / `2026-12-19 22:11:04 UTC+8`
 
 | # | Added / Type | Example | Author | Prompt | Original source |
 | ---: | --- | --- | --- | --- | --- |
