@@ -25,7 +25,7 @@
 
 | Unique cases | CMS synced rows | Last sync (UTC) | Last sync (UTC+8) | Full archive |
 | ---: | ---: | --- | --- | --- |
-| **945** | **816** | `2026-12-19 14:11:04` | `2026-12-19 22:11:04` | [Browse all 945 cases →](docs/ALL_CASES.md) |
+| **955** | **826** | `2026-12-19 19:50:26` | `2026-12-20 03:50:26` | [Browse all 955 cases →](docs/ALL_CASES.md) |
 
 ---
 
@@ -58,7 +58,7 @@ Free generation uses the basic mode. Other models have their own credit and plan
 
 ## 🏷️ Browse by category
 
-[All (945)](#all-cases) · [Posters & typography (346)](#category-posters-typography) · [Characters & consistency (227)](#category-characters-consistency) · [Brand & product visuals (142)](#category-brand-products) · [GIF & animation (95)](#category-gif-animation) · [SVG & design assets (65)](#category-svg-design-assets) · [Infographics (32)](#category-infographics) · [Interiors & architecture (21)](#category-interiors-architecture) · [Markup & targeted edits (17)](#category-markup-edits)
+[All (955)](#all-cases) · [Posters & typography (346)](#category-posters-typography) · [Characters & consistency (236)](#category-characters-consistency) · [Brand & product visuals (143)](#category-brand-products) · [GIF & animation (95)](#category-gif-animation) · [SVG & design assets (65)](#category-svg-design-assets) · [Infographics (32)](#category-infographics) · [Interiors & architecture (21)](#category-interiors-architecture) · [Markup & targeted edits (17)](#category-markup-edits)
 
 <a id="contents"></a>
 
@@ -154,14 +154,14 @@ curl https://api.openai.com/v1/images/generations \
 
 | **Metric** | **Count** |
 | --- | --- |
-| 📝 Total prompts | **943** |
+| 📝 Total prompts | **953** |
 | ⭐ Featured | **12** |
-| 🗂️ CMS materials | **816** |
-| 🔄 Last updated | **2026-12-19 UTC 14:11:04** |
-| 📚 Total unique cases | **945** (158 curated + 787 new CMS; 29 matched curated) |
-| 📂 Complete archive | [All 945 cases (paginated, &lt;=96 KB)](docs/ALL_CASES.md) · [By category](#all-cases) |
+| 🗂️ CMS materials | **826** |
+| 🔄 Last updated | **2026-12-19 UTC 19:50:26** |
+| 📚 Total unique cases | **955** (158 curated + 797 new CMS; 29 matched curated) |
+| 📂 Complete archive | [All 955 cases (paginated, &lt;=96 KB)](docs/ALL_CASES.md) · [By category](#all-cases) |
 
-<!-- cms-stats 816 2026-12-19T14:11:04Z -->
+<!-- cms-stats 826 2026-12-19T19:50:26Z -->
 
 <a id="featured"></a>
 
@@ -543,16 +543,16 @@ To keep GitHub server-side rendering (SSR) fast and prevent GitHub’s 512 KiB R
 
 | Category | Curated | New CMS | Total | Catalog |
 | --- | ---: | ---: | ---: | --- |
-| <a id="category-brand-products"></a>Brand & product visuals | 8 | 134 | **142** | [Open catalog →](categories/brand-products.md) |
+| <a id="category-brand-products"></a>Brand & product visuals | 8 | 135 | **143** | [Open catalog →](categories/brand-products.md) |
 | <a id="category-posters-typography"></a>Posters & typography | 9 | 337 | **346** | [Open catalog →](categories/posters-typography.md) |
 | <a id="category-infographics"></a>Infographics | 8 | 24 | **32** | [Open catalog →](categories/infographics.md) |
 | <a id="category-interiors-architecture"></a>Interiors & architecture | 3 | 18 | **21** | [Open catalog →](categories/interiors-architecture.md) |
-| <a id="category-characters-consistency"></a>Characters & consistency | 26 | 201 | **227** | [Open catalog →](categories/characters-consistency.md) |
+| <a id="category-characters-consistency"></a>Characters & consistency | 26 | 210 | **236** | [Open catalog →](categories/characters-consistency.md) |
 | <a id="category-markup-edits"></a>Markup & targeted edits | 11 | 6 | **17** | [Open catalog →](categories/markup-edits.md) |
 | <a id="category-svg-design-assets"></a>SVG & design assets | 4 | 61 | **65** | [Open catalog →](categories/svg-design-assets.md) |
 | <a id="category-gif-animation"></a>GIF & animation | 89 | 6 | **95** | [Open catalog →](categories/gif-animation.md) |
 
-**[👉 Browse all 945 unique cases (paginated archive) →](docs/ALL_CASES.md)**
+**[👉 Browse all 955 unique cases (paginated archive) →](docs/ALL_CASES.md)**
 
 <a id="collection"></a>
 
@@ -562,49 +562,49 @@ All **15** curated copy-paste prompt recipes are indexed in [docs/FULL_PROMPTS.m
 
 <a id="cms-latest"></a>
 
-## 🆕 Recently added (816)
+## 🆕 Recently added (826)
 
 Automatically synced from Directus CMS (`content/cms-materials.json`). Images load directly from first-party R2 links without bloating Git; every entry has a standalone detail page under `cases/cms-*/`.
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-5ae0ff13/README.md"><img src="https://awesome.raphael.app/materials/6efaf513-008b-4b6c-9dd3-a5376c806ebb.jpg" alt="罗恩的烟紫透射肖像" width="360" /></a><br /><strong><a href="cases/cms-5ae0ff13/README.md">罗恩的烟紫透射肖像</a></strong><br /><sub>Infographics · 2026-12-19 · @DeepBlueX0</sub><br /><sub>真人化碧藍航線成年女性角色 × 平面 X 射線透射藝術 × 角色專屬數字偽彩色 × 隱秘的生命宇宙。  每張獨立選擇一位《碧藍航線》成年女性角色，同組及此前作品角色均不重複。轉譯為自然可信的真人造型，保留標誌性髮型、髮色、經典服裝、代表配色與關鍵配件；採用成年真人比例、自然…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-821847d7/README.md"><img src="https://awesome.raphael.app/materials/a5abd053-de19-44e7-9602-4273c2fb3abc.jpg" alt="大凤的暖红透射肖像" width="360" /></a><br /><strong><a href="cases/cms-821847d7/README.md">大凤的暖红透射肖像</a></strong><br /><sub>Infographics · 2026-12-19 · @DeepBlueX0</sub><br /><sub>真人化碧藍航線成年女性角色 × 平面 X 射線透射藝術 × 角色專屬數字偽彩色 × 隱秘的生命宇宙。  每張獨立選擇一位《碧藍航線》成年女性角色，同組及此前作品角色均不重複。轉譯為自然可信的真人造型，保留標誌性髮型、髮色、經典服裝、代表配色與關鍵配件；採用成年真人比例、自然…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-eaa858cc/README.md"><img src="https://awesome.raphael.app/materials/b7c98895-49fb-471a-ac1b-5abe9cfc4768.jpg" alt="粉色火烈鸟浮具飞过泳池" width="360" /></a><br /><strong><a href="cases/cms-eaa858cc/README.md">粉色火烈鸟浮具飞过泳池</a></strong><br /><sub>Characters &amp; consistency · 2026-12-19 · @DeepBlueX0</sub><br /><sub>經典動漫遊戲女性角色 × 專屬泳衣設計 × 超能力錯用 × 荒誕度假日常 × iPhone偶然抓拍。  每張隨機抽取一位不同的經典成年動漫遊戲女性角色，轉譯為二十多歲的真人COSER，保留原作標誌性髮型、五官神態、代表配色、關鍵配飾與人物性格。  人物容貌自然精緻，身材高挑…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-bc3c573e/README.md"><img src="https://awesome.raphael.app/materials/c5be62e6-3047-43c1-8d9e-6946f82203de.jpg" alt="泳池边跃起的紫色触手" width="360" /></a><br /><strong><a href="cases/cms-bc3c573e/README.md">泳池边跃起的紫色触手</a></strong><br /><sub>Characters &amp; consistency · 2026-12-19 · @DeepBlueX0</sub><br /><sub>經典動漫遊戲女性角色 × 專屬泳衣設計 × 超能力錯用 × 荒誕度假日常 × iPhone偶然抓拍。  每張隨機抽取一位不同的經典成年動漫遊戲女性角色，轉譯為二十多歲的真人COSER，保留原作標誌性髮型、五官神態、代表配色、關鍵配飾與人物性格。  人物容貌自然精緻，身材高挑…</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-72be726e/README.md"><img src="https://awesome.raphael.app/materials/9f7b429d-61d2-425f-808d-2a4a62d9e8b7.jpg" alt="新泽西的蓝金透射肖像" width="360" /></a><br /><strong><a href="cases/cms-72be726e/README.md">新泽西的蓝金透射肖像</a></strong><br /><sub>Infographics · 2026-12-19 · @DeepBlueX0</sub><br /><sub>真人化碧藍航線成年女性角色 × 平面 X 射線透射藝術 × 角色專屬數字偽彩色 × 隱秘的生命宇宙。  每張獨立選擇一位《碧藍航線》成年女性角色，同組及此前作品角色均不重複。轉譯為自然可信的真人造型，保留標誌性髮型、髮色、經典服裝、代表配色與關鍵配件；採用成年真人比例、自然…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-46427b92/README.md"><img src="https://awesome.raphael.app/materials/12af9d46-5da6-4838-b650-320c0c846940.jpg" alt="光辉的紫雾透射肖像" width="360" /></a><br /><strong><a href="cases/cms-46427b92/README.md">光辉的紫雾透射肖像</a></strong><br /><sub>Infographics · 2026-12-19 · @DeepBlueX0</sub><br /><sub>真人化碧藍航線成年女性角色 × 平面 X 射線透射藝術 × 角色專屬數字偽彩色 × 隱秘的生命宇宙。  每張獨立選擇一位《碧藍航線》成年女性角色，同組及此前作品角色均不重複。轉譯為自然可信的真人造型，保留標誌性髮型、髮色、經典服裝、代表配色與關鍵配件；採用成年真人比例、自然…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-1356b7fb/README.md"><img src="https://awesome.raphael.app/materials/6cac1318-5a05-43cd-b3f4-627898f7fe12.jpg" alt="悬浮饮料的池畔吧台" width="360" /></a><br /><strong><a href="cases/cms-1356b7fb/README.md">悬浮饮料的池畔吧台</a></strong><br /><sub>Characters &amp; consistency · 2026-12-19 · @DeepBlueX0</sub><br /><sub>經典動漫遊戲女性角色 × 專屬泳衣設計 × 超能力錯用 × 荒誕度假日常 × iPhone偶然抓拍。  每張隨機抽取一位不同的經典成年動漫遊戲女性角色，轉譯為二十多歲的真人COSER，保留原作標誌性髮型、五官神態、代表配色、關鍵配飾與人物性格。  人物容貌自然精緻，身材高挑…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-f8ee200f/README.md"><img src="https://awesome.raphael.app/materials/6a14ca37-707c-4a9f-a940-1f4fac908fc0.jpg" alt="池畔的紫光与彩球" width="360" /></a><br /><strong><a href="cases/cms-f8ee200f/README.md">池畔的紫光与彩球</a></strong><br /><sub>Characters &amp; consistency · 2026-12-19 · @DeepBlueX0</sub><br /><sub>經典動漫遊戲女性角色 × 專屬泳衣設計 × 超能力錯用 × 荒誕度假日常 × iPhone偶然抓拍。  每張隨機抽取一位不同的經典成年動漫遊戲女性角色，轉譯為二十多歲的真人COSER，保留原作標誌性髮型、五官神態、代表配色、關鍵配飾與人物性格。  人物容貌自然精緻，身材高挑…</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-a2d2e4ae/README.md"><img src="https://awesome.raphael.app/materials/22afd9bd-ef24-4aca-aa62-cf5fb3c0804e.jpg" alt="企业的靛紫透射肖像" width="360" /></a><br /><strong><a href="cases/cms-a2d2e4ae/README.md">企业的靛紫透射肖像</a></strong><br /><sub>Infographics · 2026-12-19 · @DeepBlueX0</sub><br /><sub>真人化碧藍航線成年女性角色 × 平面 X 射線透射藝術 × 角色專屬數字偽彩色 × 隱秘的生命宇宙。  每張獨立選擇一位《碧藍航線》成年女性角色，同組及此前作品角色均不重複。轉譯為自然可信的真人造型，保留標誌性髮型、髮色、經典服裝、代表配色與關鍵配件；採用成年真人比例、自然…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-28e71d5a/README.md"><img src="https://awesome.raphael.app/materials/4c0cc89e-5f00-4bb5-b56a-aab117d3cbf6.jpg" alt="吾妻的扇影透射肖像" width="360" /></a><br /><strong><a href="cases/cms-28e71d5a/README.md">吾妻的扇影透射肖像</a></strong><br /><sub>Infographics · 2026-12-19 · @DeepBlueX0</sub><br /><sub>真人化碧藍航線成年女性角色 × 平面 X 射線透射藝術 × 角色專屬數字偽彩色 × 隱秘的生命宇宙。  每張獨立選擇一位《碧藍航線》成年女性角色，同組及此前作品角色均不重複。轉譯為自然可信的真人造型，保留標誌性髮型、髮色、經典服裝、代表配色與關鍵配件；採用成年真人比例、自然…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-c719e3bd/README.md"><img src="https://awesome.raphael.app/materials/28c7b599-4e3f-400b-8561-445b68b35576.jpg" alt="海滩上空悬浮的旅行杂物" width="360" /></a><br /><strong><a href="cases/cms-c719e3bd/README.md">海滩上空悬浮的旅行杂物</a></strong><br /><sub>Characters &amp; consistency · 2026-12-19 · @DeepBlueX0</sub><br /><sub>經典動漫遊戲女性角色 × 專屬泳衣設計 × 超能力錯用 × 荒誕度假日常 × iPhone偶然抓拍。  每張隨機抽取一位不同的經典成年動漫遊戲女性角色，轉譯為二十多歲的真人COSER，保留原作標誌性髮型、五官神態、代表配色、關鍵配飾與人物性格。  人物容貌自然精緻，身材高挑…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-a49b4d8b/README.md"><img src="https://awesome.raphael.app/materials/04442317-ec1e-47f8-ab17-3a9c48061744.jpg" alt="红伞集市里的烟火" width="360" /></a><br /><strong><a href="cases/cms-a49b4d8b/README.md">红伞集市里的烟火</a></strong><br /><sub>Characters &amp; consistency · 2026-12-19 · @DeepBlueX0</sub><br /><sub>經典動漫遊戲女性角色 × 專屬泳衣設計 × 超能力錯用 × 荒誕度假日常 × iPhone偶然抓拍。  每張隨機抽取一位不同的經典成年動漫遊戲女性角色，轉譯為二十多歲的真人COSER，保留原作標誌性髮型、五官神態、代表配色、關鍵配飾與人物性格。  人物容貌自然精緻，身材高挑…</sub></td>
 </tr>
 </table>
 
 | # | Added | Example | Category | Author | Original source |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-19 | [罗恩的烟紫透射肖像](cases/cms-5ae0ff13/README.md) | Infographics | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2120557431109620027) · [R2](https://awesome.raphael.app/materials/6efaf513-008b-4b6c-9dd3-a5376c806ebb.jpg) |
-| 2 | 2026-12-19 | [大凤的暖红透射肖像](cases/cms-821847d7/README.md) | Infographics | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2120557431109620027) · [R2](https://awesome.raphael.app/materials/a5abd053-de19-44e7-9602-4273c2fb3abc.jpg) |
-| 3 | 2026-12-19 | [新泽西的蓝金透射肖像](cases/cms-72be726e/README.md) | Infographics | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2120557431109620027) · [R2](https://awesome.raphael.app/materials/9f7b429d-61d2-425f-808d-2a4a62d9e8b7.jpg) |
-| 4 | 2026-12-19 | [光辉的紫雾透射肖像](cases/cms-46427b92/README.md) | Infographics | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2120557431109620027) · [R2](https://awesome.raphael.app/materials/12af9d46-5da6-4838-b650-320c0c846940.jpg) |
-| 5 | 2026-12-19 | [企业的靛紫透射肖像](cases/cms-a2d2e4ae/README.md) | Infographics | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2120557414756106269) · [R2](https://awesome.raphael.app/materials/22afd9bd-ef24-4aca-aa62-cf5fb3c0804e.jpg) |
-| 6 | 2026-12-19 | [吾妻的扇影透射肖像](cases/cms-28e71d5a/README.md) | Infographics | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2120557414756106269) · [R2](https://awesome.raphael.app/materials/4c0cc89e-5f00-4bb5-b56a-aab117d3cbf6.jpg) |
-| 7 | 2026-12-19 | [威尔士亲王的冰蓝透射肖像](cases/cms-c9563c6e/README.md) | Infographics | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2120557414756106269) · [R2](https://awesome.raphael.app/materials/3f285120-4fd8-4324-a2d9-ef1f2d8f638b.jpg) |
-| 8 | 2026-12-19 | [黎塞留的金红透射肖像](cases/cms-79558c1a/README.md) | Infographics | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2120557414756106269) · [R2](https://awesome.raphael.app/materials/2085cf3e-b2e7-42d9-bb5b-a22cf0ca274c.jpg) |
-| 9 | 2026-12-19 | [金色丝带侧脸](cases/cms-3732a8ff/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2133758005485490634) · [R2](https://awesome.raphael.app/materials/9378c992-c246-4ffb-b5e4-bfd278830069.jpg) |
-| 10 | 2026-12-19 | [月洞门里的廊下笑谈](cases/cms-86692408/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2134131506511774071) · [R2](https://awesome.raphael.app/materials/39bf7ea9-bc7a-4295-aeeb-2a09f17f9760.jpg) |
-| 11 | 2026-12-19 | [黑丝带贝优妮塔](cases/cms-d6d4cf83/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2133758005485490634) · [R2](https://awesome.raphael.app/materials/ee979088-dc8d-4ac8-96e1-273b1a038cb2.jpg) |
-| 12 | 2026-12-19 | [扇形花窗后的茶叙](cases/cms-ec8750ae/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2134131506511774071) · [R2](https://awesome.raphael.app/materials/0c8aa9ac-d2f1-4dc3-8cea-6fce80996019.jpg) |
-| 13 | 2026-12-19 | [紫丝带草薙素子](cases/cms-c94dbecc/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2133758005485490634) · [R2](https://awesome.raphael.app/materials/e231ecab-d6b5-4b36-8a61-b578b9a8c171.jpg) |
-| 14 | 2026-12-19 | [花窗里的静坐人影](cases/cms-146cafc3/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2134131506511774071) · [R2](https://awesome.raphael.app/materials/f4db27c5-05d7-4303-8604-3f7c706e4ff4.jpg) |
-| 15 | 2026-12-19 | [酒红丝带艾达·王](cases/cms-cb207678/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2133758005485490634) · [R2](https://awesome.raphael.app/materials/ee5061ac-6c0f-4d80-af77-6317dc7ebd8f.jpg) |
-| 16 | 2026-12-19 | [蓝丝带春丽](cases/cms-c0fe2b50/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2133758005485490634) · [R2](https://awesome.raphael.app/materials/fcdf2855-717d-416c-860d-b297180a3b29.jpg) |
-| 17 | 2026-12-19 | [雨后月洞门](cases/cms-122e8d0b/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2134131506511774071) · [R2](https://awesome.raphael.app/materials/0ea6e22f-894c-4071-800f-a4af3d0f9542.jpg) |
-| 18 | 2026-12-19 | [石阶上的园林背影](cases/cms-b808e7db/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2134131506511774071) · [R2](https://awesome.raphael.app/materials/e0b81ee7-b41f-4d70-a424-ee320110fb1b.jpg) |
-| 19 | 2026-12-19 | [红丝带不知火舞](cases/cms-f5004b38/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2133758005485490634) · [R2](https://awesome.raphael.app/materials/43334338-b04c-4c87-84a0-b4d5858915a2.jpg) |
-| 20 | 2026-12-19 | [秋日红伞双人复古海报](cases/cms-1a3fbbc1/README.md) | Posters & typography | [@Just_sharon7](https://x.com/Just_sharon7) | [Post](https://x.com/Just_sharon7/status/2132889308520657049) · [R2](https://awesome.raphael.app/materials/84006bd5-f20d-45fc-88c0-8198e5225f30.jpg) |
+| 1 | 2026-12-19 | [粉色火烈鸟浮具飞过泳池](cases/cms-eaa858cc/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130130226726547661) · [R2](https://awesome.raphael.app/materials/b7c98895-49fb-471a-ac1b-5abe9cfc4768.jpg) |
+| 2 | 2026-12-19 | [泳池边跃起的紫色触手](cases/cms-bc3c573e/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130130226726547661) · [R2](https://awesome.raphael.app/materials/c5be62e6-3047-43c1-8d9e-6946f82203de.jpg) |
+| 3 | 2026-12-19 | [悬浮饮料的池畔吧台](cases/cms-1356b7fb/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130130226726547661) · [R2](https://awesome.raphael.app/materials/6cac1318-5a05-43cd-b3f4-627898f7fe12.jpg) |
+| 4 | 2026-12-19 | [池畔的紫光与彩球](cases/cms-f8ee200f/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130130226726547661) · [R2](https://awesome.raphael.app/materials/6a14ca37-707c-4a9f-a940-1f4fac908fc0.jpg) |
+| 5 | 2026-12-19 | [海滩上空悬浮的旅行杂物](cases/cms-c719e3bd/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130130226726547661) · [R2](https://awesome.raphael.app/materials/28c7b599-4e3f-400b-8561-445b68b35576.jpg) |
+| 6 | 2026-12-19 | [红伞集市里的烟火](cases/cms-a49b4d8b/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130130226726547661) · [R2](https://awesome.raphael.app/materials/04442317-ec1e-47f8-ab17-3a9c48061744.jpg) |
+| 7 | 2026-12-19 | [乌云下的泳池躺椅](cases/cms-e18bbaac/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130130226726547661) · [R2](https://awesome.raphael.app/materials/b167ff44-6d2c-43a5-b8e9-ad27f4087955.jpg) |
+| 8 | 2026-12-19 | [紫光环绕的泳池抓拍](cases/cms-be7d9323/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130130226726547661) · [R2](https://awesome.raphael.app/materials/671b1994-7177-4856-87aa-3ab359be5911.jpg) |
+| 9 | 2026-12-19 | [海滩集市的粉色泳装抓拍](cases/cms-1bbc181d/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130130226726547661) · [R2](https://awesome.raphael.app/materials/9d33fab4-0572-4011-a9c7-2291ca4d1903.jpg) |
+| 10 | 2026-12-19 | [暖灯下的棒球帽针织人像](cases/cms-49e214df/README.md) | Brand & product visuals | [@johnAGI168](https://x.com/johnAGI168) | [Post](https://x.com/johnAGI168/status/2132807176695509460) · [R2](https://awesome.raphael.app/materials/aa5cb703-10d6-45b8-acd0-3d7120136356.jpg) |
+| 11 | 2026-12-19 | [罗恩的烟紫透射肖像](cases/cms-5ae0ff13/README.md) | Infographics | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2120557431109620027) · [R2](https://awesome.raphael.app/materials/6efaf513-008b-4b6c-9dd3-a5376c806ebb.jpg) |
+| 12 | 2026-12-19 | [大凤的暖红透射肖像](cases/cms-821847d7/README.md) | Infographics | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2120557431109620027) · [R2](https://awesome.raphael.app/materials/a5abd053-de19-44e7-9602-4273c2fb3abc.jpg) |
+| 13 | 2026-12-19 | [新泽西的蓝金透射肖像](cases/cms-72be726e/README.md) | Infographics | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2120557431109620027) · [R2](https://awesome.raphael.app/materials/9f7b429d-61d2-425f-808d-2a4a62d9e8b7.jpg) |
+| 14 | 2026-12-19 | [光辉的紫雾透射肖像](cases/cms-46427b92/README.md) | Infographics | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2120557431109620027) · [R2](https://awesome.raphael.app/materials/12af9d46-5da6-4838-b650-320c0c846940.jpg) |
+| 15 | 2026-12-19 | [企业的靛紫透射肖像](cases/cms-a2d2e4ae/README.md) | Infographics | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2120557414756106269) · [R2](https://awesome.raphael.app/materials/22afd9bd-ef24-4aca-aa62-cf5fb3c0804e.jpg) |
+| 16 | 2026-12-19 | [吾妻的扇影透射肖像](cases/cms-28e71d5a/README.md) | Infographics | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2120557414756106269) · [R2](https://awesome.raphael.app/materials/4c0cc89e-5f00-4bb5-b56a-aab117d3cbf6.jpg) |
+| 17 | 2026-12-19 | [威尔士亲王的冰蓝透射肖像](cases/cms-c9563c6e/README.md) | Infographics | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2120557414756106269) · [R2](https://awesome.raphael.app/materials/3f285120-4fd8-4324-a2d9-ef1f2d8f638b.jpg) |
+| 18 | 2026-12-19 | [黎塞留的金红透射肖像](cases/cms-79558c1a/README.md) | Infographics | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2120557414756106269) · [R2](https://awesome.raphael.app/materials/2085cf3e-b2e7-42d9-bb5b-a22cf0ca274c.jpg) |
+| 19 | 2026-12-19 | [金色丝带侧脸](cases/cms-3732a8ff/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2133758005485490634) · [R2](https://awesome.raphael.app/materials/9378c992-c246-4ffb-b5e4-bfd278830069.jpg) |
+| 20 | 2026-12-19 | [月洞门里的廊下笑谈](cases/cms-86692408/README.md) | Posters & typography | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2134131506511774071) · [R2](https://awesome.raphael.app/materials/39bf7ea9-bc7a-4295-aeeb-2a09f17f9760.jpg) |
 
-Showing the latest 20 of 816 synced CMS items. Browse the [complete paginated archive](docs/ALL_CASES.md) or raw JSON in [`content/cms-materials.json`](content/cms-materials.json).
+Showing the latest 20 of 826 synced CMS items. Browse the [complete paginated archive](docs/ALL_CASES.md) or raw JSON in [`content/cms-materials.json`](content/cms-materials.json).
 
 <a id="using"></a>
 

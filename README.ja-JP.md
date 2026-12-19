@@ -58,7 +58,7 @@ Webサイトで作成するメリットは？
 
 ## 🏷️ カテゴリーから探す
 
-[すべて (945)](README.md#all-cases) · [ポスター・タイポグラフィ (346)](README.md#category-posters-typography) · [キャラクターと一貫性 (227)](README.md#category-characters-consistency) · [ブランド・製品ビジュアル (142)](README.md#category-brand-products) · [GIF・アニメーション (95)](README.md#category-gif-animation) · [SVG・デザイン素材 (65)](README.md#category-svg-design-assets) · [インフォグラフィック (32)](README.md#category-infographics) · [インテリア・建築 (21)](README.md#category-interiors-architecture) · [マークアップ・部分編集 (17)](README.md#category-markup-edits)
+[すべて (955)](README.md#all-cases) · [ポスター・タイポグラフィ (346)](README.md#category-posters-typography) · [キャラクターと一貫性 (236)](README.md#category-characters-consistency) · [ブランド・製品ビジュアル (143)](README.md#category-brand-products) · [GIF・アニメーション (95)](README.md#category-gif-animation) · [SVG・デザイン素材 (65)](README.md#category-svg-design-assets) · [インフォグラフィック (32)](README.md#category-infographics) · [インテリア・建築 (21)](README.md#category-interiors-architecture) · [マークアップ・部分編集 (17)](README.md#category-markup-edits)
 
 <a id="contents"></a>
 
@@ -154,12 +154,12 @@ curl https://api.openai.com/v1/images/generations \
 
 | **指標** | **件数** |
 | --- | --- |
-| 📝 プロンプト総数 | **943** |
+| 📝 プロンプト総数 | **953** |
 | ⭐ 厳選 | **12** |
-| 🗂️ CMS 素材数 | **816** |
-| 🔄 最終更新 | **2026-12-19 UTC 14:11:04** |
+| 🗂️ CMS 素材数 | **826** |
+| 🔄 最終更新 | **2026-12-19 UTC 19:50:26** |
 
-<!-- cms-stats 816 2026-12-19T14:11:04Z -->
+<!-- cms-stats 826 2026-12-19T19:50:26Z -->
 
 <a id="featured"></a>
 
@@ -537,28 +537,28 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 
 ## 📋 すべての事例
 
-この言語版には翻訳済みの概要、API クイックスタート、最新統計、すべての注目作例を収録しています。未翻訳の英語プロンプトの重複を避けるため、全 945 件の一覧は下のカテゴリ別リンクまたは日本語 Web ギャラリーからご覧ください。
+この言語版には翻訳済みの概要、API クイックスタート、最新統計、すべての注目作例を収録しています。未翻訳の英語プロンプトの重複を避けるため、全 955 件の一覧は下のカテゴリ別リンクまたは日本語 Web ギャラリーからご覧ください。
 
 | カテゴリー | 件数 | 作例を見る |
 | --- | ---: | --- |
 | ポスター・タイポグラフィ | **346** | [英語で読む](README.md#category-posters-typography) |
-| キャラクターと一貫性 | **227** | [英語で読む](README.md#category-characters-consistency) |
-| ブランド・製品ビジュアル | **142** | [英語で読む](README.md#category-brand-products) |
+| キャラクターと一貫性 | **236** | [英語で読む](README.md#category-characters-consistency) |
+| ブランド・製品ビジュアル | **143** | [英語で読む](README.md#category-brand-products) |
 | GIF・アニメーション | **95** | [英語で読む](README.md#category-gif-animation) |
 | SVG・デザイン素材 | **65** | [英語で読む](README.md#category-svg-design-assets) |
 | インフォグラフィック | **32** | [英語で読む](README.md#category-infographics) |
 | インテリア・建築 | **21** | [英語で読む](README.md#category-interiors-architecture) |
 | マークアップ・部分編集 | **17** | [英語で読む](README.md#category-markup-edits) |
 
-**[👉 英語版メインページで全 945 件の作例を見る →](README.md#all-cases)**
+**[👉 英語版メインページで全 955 件の作例を見る →](README.md#all-cases)**
 
 [Raphael 日本語 Web ギャラリーを開く ↗](https://raphael.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=repository&utm_campaign=gpt_image_2_6_launch&utm_content=localized_all_cases&utm_term=ja-JP)
 
 <a id="cms-latest"></a>
 
-## 🆕 最近の追加 (816)
+## 🆕 最近の追加 (826)
 
-[最近の追加 (816) →](README.md#cms-latest)
+[最近の追加 (826) →](README.md#cms-latest)
 
 <a id="using"></a>
 
