@@ -25,7 +25,7 @@
 
 | Unique cases | CMS synced rows | Last sync (UTC) | Last sync (UTC+8) | Full archive |
 | ---: | ---: | --- | --- | --- |
-| **971** | **842** | `2026-12-20 14:33:13` | `2026-12-20 22:33:13` | [Browse all 971 cases →](docs/ALL_CASES.md) |
+| **972** | **843** | `2026-12-20 20:04:58` | `2026-12-21 04:04:58` | [Browse all 972 cases →](docs/ALL_CASES.md) |
 
 ---
 
@@ -58,7 +58,7 @@ Free generation uses the basic mode. Other models have their own credit and plan
 
 ## 🏷️ Browse by category
 
-[All (971)](#all-cases) · [Posters & typography (350)](#category-posters-typography) · [Characters & consistency (246)](#category-characters-consistency) · [Brand & product visuals (145)](#category-brand-products) · [GIF & animation (95)](#category-gif-animation) · [SVG & design assets (65)](#category-svg-design-assets) · [Infographics (32)](#category-infographics) · [Interiors & architecture (21)](#category-interiors-architecture) · [Markup & targeted edits (17)](#category-markup-edits)
+[All (972)](#all-cases) · [Posters & typography (350)](#category-posters-typography) · [Characters & consistency (246)](#category-characters-consistency) · [Brand & product visuals (145)](#category-brand-products) · [GIF & animation (95)](#category-gif-animation) · [SVG & design assets (66)](#category-svg-design-assets) · [Infographics (32)](#category-infographics) · [Interiors & architecture (21)](#category-interiors-architecture) · [Markup & targeted edits (17)](#category-markup-edits)
 
 <a id="contents"></a>
 
@@ -154,14 +154,14 @@ curl https://api.openai.com/v1/images/generations \
 
 | **Metric** | **Count** |
 | --- | --- |
-| 📝 Total prompts | **969** |
+| 📝 Total prompts | **970** |
 | ⭐ Featured | **12** |
-| 🗂️ CMS materials | **842** |
-| 🔄 Last updated | **2026-12-20 UTC 14:33:13** |
-| 📚 Total unique cases | **971** (158 curated + 813 new CMS; 29 matched curated) |
-| 📂 Complete archive | [All 971 cases (paginated, &lt;=96 KB)](docs/ALL_CASES.md) · [By category](#all-cases) |
+| 🗂️ CMS materials | **843** |
+| 🔄 Last updated | **2026-12-20 UTC 20:04:58** |
+| 📚 Total unique cases | **972** (158 curated + 814 new CMS; 29 matched curated) |
+| 📂 Complete archive | [All 972 cases (paginated, &lt;=96 KB)](docs/ALL_CASES.md) · [By category](#all-cases) |
 
-<!-- cms-stats 842 2026-12-20T14:33:13Z -->
+<!-- cms-stats 843 2026-12-20T20:04:58Z -->
 
 <a id="featured"></a>
 
@@ -549,10 +549,10 @@ To keep GitHub server-side rendering (SSR) fast and prevent GitHub’s 512 KiB R
 | <a id="category-interiors-architecture"></a>Interiors & architecture | 3 | 18 | **21** | [Open catalog →](categories/interiors-architecture.md) |
 | <a id="category-characters-consistency"></a>Characters & consistency | 26 | 220 | **246** | [Open catalog →](categories/characters-consistency.md) |
 | <a id="category-markup-edits"></a>Markup & targeted edits | 11 | 6 | **17** | [Open catalog →](categories/markup-edits.md) |
-| <a id="category-svg-design-assets"></a>SVG & design assets | 4 | 61 | **65** | [Open catalog →](categories/svg-design-assets.md) |
+| <a id="category-svg-design-assets"></a>SVG & design assets | 4 | 62 | **66** | [Open catalog →](categories/svg-design-assets.md) |
 | <a id="category-gif-animation"></a>GIF & animation | 89 | 6 | **95** | [Open catalog →](categories/gif-animation.md) |
 
-**[👉 Browse all 971 unique cases (paginated archive) →](docs/ALL_CASES.md)**
+**[👉 Browse all 972 unique cases (paginated archive) →](docs/ALL_CASES.md)**
 
 <a id="collection"></a>
 
@@ -562,49 +562,49 @@ All **15** curated copy-paste prompt recipes are indexed in [docs/FULL_PROMPTS.m
 
 <a id="cms-latest"></a>
 
-## 🆕 Recently added (842)
+## 🆕 Recently added (843)
 
 Automatically synced from Directus CMS (`content/cms-materials.json`). Images load directly from first-party R2 links without bloating Git; every entry has a standalone detail page under `cases/cms-*/`.
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="cases/cms-c644d453/README.md"><img src="https://awesome.raphael.app/materials/109da7de-ec12-43c8-8fda-bf348656cfdc.jpg" alt="深灰影棚三栏角色参考图" width="360" /></a><br /><strong><a href="cases/cms-c644d453/README.md">深灰影棚三栏角色参考图</a></strong><br /><sub>SVG &amp; design assets · 2026-12-20 · @VibeEverything</sub><br /><sub>Create one photorealistic 16:9 character reference sheet from two references. REFERENCES Image 1: identity only (face, gender, hair, skin…</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-51738282/README.md"><img src="https://awesome.raphael.app/materials/68b7e6d1-37c6-4074-9457-632f1351b6a9.jpg" alt="金色水面上的翠鸟俯冲（图2）" width="360" /></a><br /><strong><a href="cases/cms-51738282/README.md">金色水面上的翠鸟俯冲（图2）</a></strong><br /><sub>Brand &amp; product visuals · 2026-12-20 · @Bhavani_00007</sub><br /><sub>High-speed wildlife photograph of a vibrant blue and orange common kingfisher diving head-on toward calm water, captured at the exact mil…</sub></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="cases/cms-7e49f88e/README.md"><img src="https://awesome.raphael.app/materials/b9bcf2a5-2679-4a64-b7e8-7d71dfd9a5f0.jpg" alt="金色水面上的翠鸟俯冲（图1）" width="360" /></a><br /><strong><a href="cases/cms-7e49f88e/README.md">金色水面上的翠鸟俯冲（图1）</a></strong><br /><sub>Brand &amp; product visuals · 2026-12-20 · @Bhavani_00007</sub><br /><sub>High-speed wildlife photograph of a vibrant blue and orange common kingfisher diving head-on toward calm water, captured at the exact mil…</sub></td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="cases/cms-fb05e81f/README.md"><img src="https://awesome.raphael.app/materials/7055ba31-4398-4a2f-8b3c-4256490f0865.jpg" alt="雨夜霓虹街头回眸" width="360" /></a><br /><strong><a href="cases/cms-fb05e81f/README.md">雨夜霓虹街头回眸</a></strong><br /><sub>Characters &amp; consistency · 2026-12-20 · @DeepBlueX0</sub><br /><sub>🌧️ 凌晨2点，一个年轻女孩穿白色微透长袖衬衫、黑色高腰长裙，湿发贴在脸颊；她一手拿冰饮🥤，另一只手对着镜头比🫰，歪头露出调皮的😜表情，近距离回头直视镜头，站在繁华城市街口的暴雨中。左侧是7-Eleven便利店，右侧是蜜雪冰城门店，霓虹灯映在湿润的脸上，雨水倒映着街灯，背景…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-f433a4c0/README.md"><img src="https://awesome.raphael.app/materials/0a180d34-b3c0-47a5-a39c-e47c842993af.jpg" alt="雨夜漫游｜街头雨迹" width="360" /></a><br /><strong><a href="cases/cms-f433a4c0/README.md">雨夜漫游｜街头雨迹</a></strong><br /><sub>Posters &amp; typography · 2026-12-20 · @MrLarus</sub><br /><sub>【海报主题】： 【摄影主体与场景】： 【主视觉文案】： 【辅助文字】：根据主题自动创作 【主色调】：默认深钴蓝，可自定义 【点缀色】：默认青柠黄绿色 【画幅比例】：9:16  请根据以上信息，创作一张具有独立文学刊物美学的「诗性手写摄影海报」，将真实摄影、自由表现主义手写字…</sub></td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="cases/cms-f433a4c0/README.md"><img src="https://awesome.raphael.app/materials/0a180d34-b3c0-47a5-a39c-e47c842993af.jpg" alt="雨夜漫游｜街头雨迹" width="360" /></a><br /><strong><a href="cases/cms-f433a4c0/README.md">雨夜漫游｜街头雨迹</a></strong><br /><sub>Posters &amp; typography · 2026-12-20 · @MrLarus</sub><br /><sub>【海报主题】： 【摄影主体与场景】： 【主视觉文案】： 【辅助文字】：根据主题自动创作 【主色调】：默认深钴蓝，可自定义 【点缀色】：默认青柠黄绿色 【画幅比例】：9:16  请根据以上信息，创作一张具有独立文学刊物美学的「诗性手写摄影海报」，将真实摄影、自由表现主义手写字…</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-6af77be7/README.md"><img src="https://awesome.raphael.app/materials/df9d2d63-bd9c-430d-904b-5ed42b17abf7.jpg" alt="无人接听｜深夜来电" width="360" /></a><br /><strong><a href="cases/cms-6af77be7/README.md">无人接听｜深夜来电</a></strong><br /><sub>Posters &amp; typography · 2026-12-20 · @MrLarus</sub><br /><sub>【海报主题】： 【摄影主体与场景】： 【主视觉文案】： 【辅助文字】：根据主题自动创作 【主色调】：默认深钴蓝，可自定义 【点缀色】：默认青柠黄绿色 【画幅比例】：9:16  请根据以上信息，创作一张具有独立文学刊物美学的「诗性手写摄影海报」，将真实摄影、自由表现主义手写字…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-4f8fb7dc/README.md"><img src="https://awesome.raphael.app/materials/a06c9e60-2ec0-4322-9df9-f92471a70abb.jpg" alt="最后一盏灯｜深蓝夜色" width="360" /></a><br /><strong><a href="cases/cms-4f8fb7dc/README.md">最后一盏灯｜深蓝夜色</a></strong><br /><sub>Posters &amp; typography · 2026-12-20 · @MrLarus</sub><br /><sub>【海报主题】： 【摄影主体与场景】： 【主视觉文案】： 【辅助文字】：根据主题自动创作 【主色调】：默认深钴蓝，可自定义 【点缀色】：默认青柠黄绿色 【画幅比例】：9:16  请根据以上信息，创作一张具有独立文学刊物美学的「诗性手写摄影海报」，将真实摄影、自由表现主义手写字…</sub></td>
 </tr>
 </table>
 
 | # | Added | Example | Category | Author | Original source |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-20 | [金色水面上的翠鸟俯冲（图2）](cases/cms-51738282/README.md) | Brand & product visuals | [@Bhavani_00007](https://x.com/Bhavani_00007) | [Post](https://x.com/Bhavani_00007/status/2130347222781091920) · [R2](https://awesome.raphael.app/materials/68b7e6d1-37c6-4074-9457-632f1351b6a9.jpg) |
-| 2 | 2026-12-20 | [金色水面上的翠鸟俯冲（图1）](cases/cms-7e49f88e/README.md) | Brand & product visuals | [@Bhavani_00007](https://x.com/Bhavani_00007) | [Post](https://x.com/Bhavani_00007/status/2130347222781091920) · [R2](https://awesome.raphael.app/materials/b9bcf2a5-2679-4a64-b7e8-7d71dfd9a5f0.jpg) |
-| 3 | 2026-12-20 | [雨夜霓虹街头回眸](cases/cms-fb05e81f/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2118262391301636429) · [R2](https://awesome.raphael.app/materials/7055ba31-4398-4a2f-8b3c-4256490f0865.jpg) |
-| 4 | 2026-12-20 | [雨夜漫游｜街头雨迹](cases/cms-f433a4c0/README.md) | Posters & typography | [@MrLarus](https://x.com/MrLarus) | [Post](https://x.com/MrLarus/status/2131038572237246512) · [R2](https://awesome.raphael.app/materials/0a180d34-b3c0-47a5-a39c-e47c842993af.jpg) |
-| 5 | 2026-12-20 | [无人接听｜深夜来电](cases/cms-6af77be7/README.md) | Posters & typography | [@MrLarus](https://x.com/MrLarus) | [Post](https://x.com/MrLarus/status/2131038572237246512) · [R2](https://awesome.raphael.app/materials/df9d2d63-bd9c-430d-904b-5ed42b17abf7.jpg) |
-| 6 | 2026-12-20 | [最后一盏灯｜深蓝夜色](cases/cms-4f8fb7dc/README.md) | Posters & typography | [@MrLarus](https://x.com/MrLarus) | [Post](https://x.com/MrLarus/status/2131038572237246512) · [R2](https://awesome.raphael.app/materials/a06c9e60-2ec0-4322-9df9-f92471a70abb.jpg) |
-| 7 | 2026-12-20 | [末班车｜车窗流光](cases/cms-0f784d1c/README.md) | Posters & typography | [@MrLarus](https://x.com/MrLarus) | [Post](https://x.com/MrLarus/status/2131038572237246512) · [R2](https://awesome.raphael.app/materials/c68cbcbb-5d1d-4000-ba15-523f4b467e50.jpg) |
-| 8 | 2026-12-20 | [暖光车厢里的夜间人像](cases/cms-6f839353/README.md) | Characters & consistency | [@xiasan532](https://x.com/xiasan532) | [Post](https://x.com/xiasan532/status/2118307702657159331) · [R2](https://awesome.raphael.app/materials/e5d34825-1d1d-4169-8d60-1abc2771cf02.jpg) |
-| 9 | 2026-12-19 | [秋日金色溪畔的黑发肖像](cases/cms-8bd3a23f/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132494760409751655) · [R2](https://awesome.raphael.app/materials/ff13bc4d-d5d8-41bc-ae46-2b64ea65a082.jpg) |
-| 10 | 2026-12-19 | [云影水畔的蓝发少女](cases/cms-b2abba79/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132494760409751655) · [R2](https://awesome.raphael.app/materials/a6b33ac9-3dd7-44f6-a4d8-bd7fc64ea695.jpg) |
-| 11 | 2026-12-19 | [山间花树下的粉发回眸](cases/cms-0dd01822/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132494760409751655) · [R2](https://awesome.raphael.app/materials/8db3c9e6-eab0-4814-a6b4-6dce1e72c84d.jpg) |
-| 12 | 2026-12-19 | [溪水花丛中的粉发少女](cases/cms-05cb78a8/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132494760409751655) · [R2](https://awesome.raphael.app/materials/c8c7c0f9-60e8-4c30-8329-23c60d31f41b.jpg) |
-| 13 | 2026-12-19 | [掠过山野花坡的蓝衣身影](cases/cms-c03b3460/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132494760409751655) · [R2](https://awesome.raphael.app/materials/35122da9-7667-4bd1-a7b7-217ccb8455a2.jpg) |
-| 14 | 2026-12-19 | [绿荫花径中的白裙回眸](cases/cms-0f7c2e25/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132494760409751655) · [R2](https://awesome.raphael.app/materials/c7e51b8c-ec65-444d-af63-655036b13075.jpg) |
-| 15 | 2026-12-19 | [晚霞紫花中的黑发肖像](cases/cms-66a3dd52/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132494760409751655) · [R2](https://awesome.raphael.app/materials/cc55ef58-f786-4837-8896-eeacd5749bd1.jpg) |
-| 16 | 2026-12-19 | [粉花水岸的蓝发少女](cases/cms-cb525f59/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132494760409751655) · [R2](https://awesome.raphael.app/materials/819f9e50-f9d2-4958-a4e6-8ad2ec3bd24c.jpg) |
-| 17 | 2026-12-19 | [粉色火烈鸟浮具飞过泳池](cases/cms-eaa858cc/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130130226726547661) · [R2](https://awesome.raphael.app/materials/b7c98895-49fb-471a-ac1b-5abe9cfc4768.jpg) |
-| 18 | 2026-12-19 | [泳池边跃起的紫色触手](cases/cms-bc3c573e/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130130226726547661) · [R2](https://awesome.raphael.app/materials/c5be62e6-3047-43c1-8d9e-6946f82203de.jpg) |
-| 19 | 2026-12-19 | [悬浮饮料的池畔吧台](cases/cms-1356b7fb/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130130226726547661) · [R2](https://awesome.raphael.app/materials/6cac1318-5a05-43cd-b3f4-627898f7fe12.jpg) |
-| 20 | 2026-12-19 | [池畔的紫光与彩球](cases/cms-f8ee200f/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130130226726547661) · [R2](https://awesome.raphael.app/materials/6a14ca37-707c-4a9f-a940-1f4fac908fc0.jpg) |
+| 1 | 2026-12-20 | [深灰影棚三栏角色参考图](cases/cms-c644d453/README.md) | SVG & design assets | [@VibeEverything](https://x.com/VibeEverything) | [Post](https://x.com/VibeEverything/status/2133179304234398081) · [R2](https://awesome.raphael.app/materials/109da7de-ec12-43c8-8fda-bf348656cfdc.jpg) |
+| 2 | 2026-12-20 | [金色水面上的翠鸟俯冲（图2）](cases/cms-51738282/README.md) | Brand & product visuals | [@Bhavani_00007](https://x.com/Bhavani_00007) | [Post](https://x.com/Bhavani_00007/status/2130347222781091920) · [R2](https://awesome.raphael.app/materials/68b7e6d1-37c6-4074-9457-632f1351b6a9.jpg) |
+| 3 | 2026-12-20 | [金色水面上的翠鸟俯冲（图1）](cases/cms-7e49f88e/README.md) | Brand & product visuals | [@Bhavani_00007](https://x.com/Bhavani_00007) | [Post](https://x.com/Bhavani_00007/status/2130347222781091920) · [R2](https://awesome.raphael.app/materials/b9bcf2a5-2679-4a64-b7e8-7d71dfd9a5f0.jpg) |
+| 4 | 2026-12-20 | [雨夜霓虹街头回眸](cases/cms-fb05e81f/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2118262391301636429) · [R2](https://awesome.raphael.app/materials/7055ba31-4398-4a2f-8b3c-4256490f0865.jpg) |
+| 5 | 2026-12-20 | [雨夜漫游｜街头雨迹](cases/cms-f433a4c0/README.md) | Posters & typography | [@MrLarus](https://x.com/MrLarus) | [Post](https://x.com/MrLarus/status/2131038572237246512) · [R2](https://awesome.raphael.app/materials/0a180d34-b3c0-47a5-a39c-e47c842993af.jpg) |
+| 6 | 2026-12-20 | [无人接听｜深夜来电](cases/cms-6af77be7/README.md) | Posters & typography | [@MrLarus](https://x.com/MrLarus) | [Post](https://x.com/MrLarus/status/2131038572237246512) · [R2](https://awesome.raphael.app/materials/df9d2d63-bd9c-430d-904b-5ed42b17abf7.jpg) |
+| 7 | 2026-12-20 | [最后一盏灯｜深蓝夜色](cases/cms-4f8fb7dc/README.md) | Posters & typography | [@MrLarus](https://x.com/MrLarus) | [Post](https://x.com/MrLarus/status/2131038572237246512) · [R2](https://awesome.raphael.app/materials/a06c9e60-2ec0-4322-9df9-f92471a70abb.jpg) |
+| 8 | 2026-12-20 | [末班车｜车窗流光](cases/cms-0f784d1c/README.md) | Posters & typography | [@MrLarus](https://x.com/MrLarus) | [Post](https://x.com/MrLarus/status/2131038572237246512) · [R2](https://awesome.raphael.app/materials/c68cbcbb-5d1d-4000-ba15-523f4b467e50.jpg) |
+| 9 | 2026-12-20 | [暖光车厢里的夜间人像](cases/cms-6f839353/README.md) | Characters & consistency | [@xiasan532](https://x.com/xiasan532) | [Post](https://x.com/xiasan532/status/2118307702657159331) · [R2](https://awesome.raphael.app/materials/e5d34825-1d1d-4169-8d60-1abc2771cf02.jpg) |
+| 10 | 2026-12-19 | [秋日金色溪畔的黑发肖像](cases/cms-8bd3a23f/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132494760409751655) · [R2](https://awesome.raphael.app/materials/ff13bc4d-d5d8-41bc-ae46-2b64ea65a082.jpg) |
+| 11 | 2026-12-19 | [云影水畔的蓝发少女](cases/cms-b2abba79/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132494760409751655) · [R2](https://awesome.raphael.app/materials/a6b33ac9-3dd7-44f6-a4d8-bd7fc64ea695.jpg) |
+| 12 | 2026-12-19 | [山间花树下的粉发回眸](cases/cms-0dd01822/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132494760409751655) · [R2](https://awesome.raphael.app/materials/8db3c9e6-eab0-4814-a6b4-6dce1e72c84d.jpg) |
+| 13 | 2026-12-19 | [溪水花丛中的粉发少女](cases/cms-05cb78a8/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132494760409751655) · [R2](https://awesome.raphael.app/materials/c8c7c0f9-60e8-4c30-8329-23c60d31f41b.jpg) |
+| 14 | 2026-12-19 | [掠过山野花坡的蓝衣身影](cases/cms-c03b3460/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132494760409751655) · [R2](https://awesome.raphael.app/materials/35122da9-7667-4bd1-a7b7-217ccb8455a2.jpg) |
+| 15 | 2026-12-19 | [绿荫花径中的白裙回眸](cases/cms-0f7c2e25/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132494760409751655) · [R2](https://awesome.raphael.app/materials/c7e51b8c-ec65-444d-af63-655036b13075.jpg) |
+| 16 | 2026-12-19 | [晚霞紫花中的黑发肖像](cases/cms-66a3dd52/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132494760409751655) · [R2](https://awesome.raphael.app/materials/cc55ef58-f786-4837-8896-eeacd5749bd1.jpg) |
+| 17 | 2026-12-19 | [粉花水岸的蓝发少女](cases/cms-cb525f59/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2132494760409751655) · [R2](https://awesome.raphael.app/materials/819f9e50-f9d2-4958-a4e6-8ad2ec3bd24c.jpg) |
+| 18 | 2026-12-19 | [粉色火烈鸟浮具飞过泳池](cases/cms-eaa858cc/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130130226726547661) · [R2](https://awesome.raphael.app/materials/b7c98895-49fb-471a-ac1b-5abe9cfc4768.jpg) |
+| 19 | 2026-12-19 | [泳池边跃起的紫色触手](cases/cms-bc3c573e/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130130226726547661) · [R2](https://awesome.raphael.app/materials/c5be62e6-3047-43c1-8d9e-6946f82203de.jpg) |
+| 20 | 2026-12-19 | [悬浮饮料的池畔吧台](cases/cms-1356b7fb/README.md) | Characters & consistency | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Post](https://x.com/DeepBlueX0/status/2130130226726547661) · [R2](https://awesome.raphael.app/materials/6cac1318-5a05-43cd-b3f4-627898f7fe12.jpg) |
 
-Showing the latest 20 of 842 synced CMS items. Browse the [complete paginated archive](docs/ALL_CASES.md) or raw JSON in [`content/cms-materials.json`](content/cms-materials.json).
+Showing the latest 20 of 843 synced CMS items. Browse the [complete paginated archive](docs/ALL_CASES.md) or raw JSON in [`content/cms-materials.json`](content/cms-materials.json).
 
 <a id="using"></a>
 

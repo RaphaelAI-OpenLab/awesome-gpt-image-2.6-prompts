@@ -4,7 +4,7 @@
 
 [← 返回首页 README](../README.zh-CN.md) · [全部案例索引](../docs/ALL_CASES.zh-CN.md) · [English](characters-consistency.md)
 
-本分类合计：**246**（26 精选 + 220 CMS 新增） · 最后同步：`2026-12-20 14:33:13 UTC` / `2026-12-20 22:33:13 UTC+8`
+本分类合计：**246**（26 精选 + 220 CMS 新增） · 最后同步：`2026-12-20 20:04:58 UTC` / `2026-12-21 04:04:58 UTC+8`
 
 [← 上一页](characters-consistency.zh-CN.md) · 第 2 / 4 页 · [下一页 →](characters-consistency-page-3.zh-CN.md)
 
