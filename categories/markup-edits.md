@@ -4,7 +4,7 @@
 
 [← Back to README](../README.md) · [All cases](../docs/ALL_CASES.md) · [简体中文](markup-edits.zh-CN.md)
 
-Total: **17** (11 curated + 6 new CMS) · Last sync: `2026-12-20 04:59:45 UTC` / `2026-12-20 12:59:45 UTC+8`
+Total: **17** (11 curated + 6 new CMS) · Last sync: `2026-12-20 14:33:13 UTC` / `2026-12-20 22:33:13 UTC+8`
 
 | # | Added / Type | Example | Author | Prompt | Original source |
 | ---: | --- | --- | --- | --- | --- |
