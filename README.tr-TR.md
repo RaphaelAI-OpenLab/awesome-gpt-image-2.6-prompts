@@ -58,7 +58,7 @@ Neden web sitesinde oluşturmalısınız?
 
 ## 🏷️ Kategoriye göre göz atın
 
-[Tümü (983)](README.md#all-cases) · [Afişler ve tipografi (350)](README.md#category-posters-typography) · [Karakterler ve tutarlılık (254)](README.md#category-characters-consistency) · [Marka ve ürün görselleri (148)](README.md#category-brand-products) · [GIF ve animasyon (95)](README.md#category-gif-animation) · [SVG ve tasarım varlıkları (66)](README.md#category-svg-design-assets) · [İnfografikler (32)](README.md#category-infographics) · [İç mekân ve mimari (21)](README.md#category-interiors-architecture) · [İşaretleme ve hedefli düzenlemeler (17)](README.md#category-markup-edits)
+[Tümü (985)](README.md#all-cases) · [Afişler ve tipografi (350)](README.md#category-posters-typography) · [Karakterler ve tutarlılık (255)](README.md#category-characters-consistency) · [Marka ve ürün görselleri (149)](README.md#category-brand-products) · [GIF ve animasyon (95)](README.md#category-gif-animation) · [SVG ve tasarım varlıkları (66)](README.md#category-svg-design-assets) · [İnfografikler (32)](README.md#category-infographics) · [İç mekân ve mimari (21)](README.md#category-interiors-architecture) · [İşaretleme ve hedefli düzenlemeler (17)](README.md#category-markup-edits)
 
 <a id="contents"></a>
 
@@ -154,12 +154,12 @@ curl https://api.openai.com/v1/images/generations \
 
 | **Ölçüt** | **Sayı** |
 | --- | --- |
-| 📝 Toplam istem | **981** |
+| 📝 Toplam istem | **983** |
 | ⭐ Öne çıkanlar | **12** |
-| 🗂️ CMS materyal sayısı | **854** |
-| 🔄 Son güncelleme | **2026-12-21 UTC 09:50:24** |
+| 🗂️ CMS materyal sayısı | **856** |
+| 🔄 Son güncelleme | **2026-12-21 UTC 16:02:27** |
 
-<!-- cms-stats 854 2026-12-21T09:50:24Z -->
+<!-- cms-stats 856 2026-12-21T16:02:27Z -->
 
 <a id="featured"></a>
 
@@ -537,28 +537,28 @@ Video önizlemeleri ilk sabit karedir; hareketi görmek için bağlantılı dosy
 
 ## 📋 Tüm örnekler
 
-Bu yerelleştirilmiş sürüm çevrilmiş genel bakışı, API hızlı başlangıcını, canlı istatistikleri ve öne çıkan tüm örnekleri içerir. Çevrilmemiş İngilizce istemlerin 14 dosyada tekrarlanmasını önlemek için aşağıdaki kategorilerden tüm 983 örneğe geçin veya yerelleştirilmiş web galerisini açın.
+Bu yerelleştirilmiş sürüm çevrilmiş genel bakışı, API hızlı başlangıcını, canlı istatistikleri ve öne çıkan tüm örnekleri içerir. Çevrilmemiş İngilizce istemlerin 14 dosyada tekrarlanmasını önlemek için aşağıdaki kategorilerden tüm 985 örneğe geçin veya yerelleştirilmiş web galerisini açın.
 
 | Kategori | Örnek sayısı | Örnekleri incele |
 | --- | ---: | --- |
 | Afişler ve tipografi | **350** | [İngilizce okuyun](README.md#category-posters-typography) |
-| Karakterler ve tutarlılık | **254** | [İngilizce okuyun](README.md#category-characters-consistency) |
-| Marka ve ürün görselleri | **148** | [İngilizce okuyun](README.md#category-brand-products) |
+| Karakterler ve tutarlılık | **255** | [İngilizce okuyun](README.md#category-characters-consistency) |
+| Marka ve ürün görselleri | **149** | [İngilizce okuyun](README.md#category-brand-products) |
 | GIF ve animasyon | **95** | [İngilizce okuyun](README.md#category-gif-animation) |
 | SVG ve tasarım varlıkları | **66** | [İngilizce okuyun](README.md#category-svg-design-assets) |
 | İnfografikler | **32** | [İngilizce okuyun](README.md#category-infographics) |
 | İç mekân ve mimari | **21** | [İngilizce okuyun](README.md#category-interiors-architecture) |
 | İşaretleme ve hedefli düzenlemeler | **17** | [İngilizce okuyun](README.md#category-markup-edits) |
 
-**[👉 İngilizce tam koleksiyonu görüntüle (tüm 983 örnek) →](README.md#all-cases)**
+**[👉 İngilizce tam koleksiyonu görüntüle (tüm 985 örnek) →](README.md#all-cases)**
 
 [Raphael Türkçe web galerisini aç ↗](https://raphael.app/tr/gpt-image-2-6-prompts?utm_source=github&utm_medium=repository&utm_campaign=gpt_image_2_6_launch&utm_content=localized_all_cases&utm_term=tr-TR)
 
 <a id="cms-latest"></a>
 
-## 🆕 Son eklenenler (854)
+## 🆕 Son eklenenler (856)
 
-[Son eklenenler (854) →](README.md#cms-latest)
+[Son eklenenler (856) →](README.md#cms-latest)
 
 <a id="using"></a>
 
