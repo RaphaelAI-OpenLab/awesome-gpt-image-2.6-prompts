@@ -58,7 +58,7 @@
 
 ## 🏷️ श्रेणी के अनुसार देखें
 
-[सभी (985)](README.md#all-cases) · [पोस्टर और टाइपोग्राफ़ी (350)](README.md#category-posters-typography) · [पात्र और एकरूपता (255)](README.md#category-characters-consistency) · [ब्रांड और उत्पाद के दृश्य (149)](README.md#category-brand-products) · [GIF और ऐनिमेशन (95)](README.md#category-gif-animation) · [SVG और डिज़ाइन संसाधन (66)](README.md#category-svg-design-assets) · [इन्फ़ोग्राफ़िक्स (32)](README.md#category-infographics) · [आंतरिक सज्जा और वास्तुकला (21)](README.md#category-interiors-architecture) · [चिह्नांकन और लक्षित संपादन (17)](README.md#category-markup-edits)
+[सभी (987)](README.md#all-cases) · [पोस्टर और टाइपोग्राफ़ी (352)](README.md#category-posters-typography) · [पात्र और एकरूपता (255)](README.md#category-characters-consistency) · [ब्रांड और उत्पाद के दृश्य (149)](README.md#category-brand-products) · [GIF और ऐनिमेशन (95)](README.md#category-gif-animation) · [SVG और डिज़ाइन संसाधन (66)](README.md#category-svg-design-assets) · [इन्फ़ोग्राफ़िक्स (32)](README.md#category-infographics) · [आंतरिक सज्जा और वास्तुकला (21)](README.md#category-interiors-architecture) · [चिह्नांकन और लक्षित संपादन (17)](README.md#category-markup-edits)
 
 <a id="contents"></a>
 
@@ -154,12 +154,12 @@ curl https://api.openai.com/v1/images/generations \
 
 | **मानदंड** | **संख्या** |
 | --- | --- |
-| 📝 कुल प्रॉम्प्ट | **983** |
+| 📝 कुल प्रॉम्प्ट | **985** |
 | ⭐ चुनिंदा | **12** |
-| 🗂️ CMS सामग्री की संख्या | **856** |
-| 🔄 अंतिम अपडेट | **2026-12-21 UTC 16:02:27** |
+| 🗂️ CMS सामग्री की संख्या | **858** |
+| 🔄 अंतिम अपडेट | **2026-12-21 UTC 17:55:13** |
 
-<!-- cms-stats 856 2026-12-21T16:02:27Z -->
+<!-- cms-stats 858 2026-12-21T17:55:13Z -->
 
 <a id="featured"></a>
 
@@ -537,11 +537,11 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 
 ## 📋 सभी उदाहरण
 
-इस स्थानीयकृत संस्करण में अनुवादित परिचय, API क्विकस्टार्ट, लाइव आँकड़े और सभी चुनिंदा उदाहरण शामिल हैं। 14 फ़ाइलों में अनूदित न हुए अंग्रेज़ी प्रॉम्प्ट की पुनरावृत्ति से बचने के लिए नीचे श्रेणी के अनुसार सभी 985 उदाहरण देखें या स्थानीयकृत वेब गैलरी खोलें।
+इस स्थानीयकृत संस्करण में अनुवादित परिचय, API क्विकस्टार्ट, लाइव आँकड़े और सभी चुनिंदा उदाहरण शामिल हैं। 14 फ़ाइलों में अनूदित न हुए अंग्रेज़ी प्रॉम्प्ट की पुनरावृत्ति से बचने के लिए नीचे श्रेणी के अनुसार सभी 987 उदाहरण देखें या स्थानीयकृत वेब गैलरी खोलें।
 
 | श्रेणी | उदाहरण | उदाहरण देखें |
 | --- | ---: | --- |
-| पोस्टर और टाइपोग्राफ़ी | **350** | [अंग्रेज़ी में पढ़ें](README.md#category-posters-typography) |
+| पोस्टर और टाइपोग्राफ़ी | **352** | [अंग्रेज़ी में पढ़ें](README.md#category-posters-typography) |
 | पात्र और एकरूपता | **255** | [अंग्रेज़ी में पढ़ें](README.md#category-characters-consistency) |
 | ब्रांड और उत्पाद के दृश्य | **149** | [अंग्रेज़ी में पढ़ें](README.md#category-brand-products) |
 | GIF और ऐनिमेशन | **95** | [अंग्रेज़ी में पढ़ें](README.md#category-gif-animation) |
@@ -550,15 +550,15 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 | आंतरिक सज्जा और वास्तुकला | **21** | [अंग्रेज़ी में पढ़ें](README.md#category-interiors-architecture) |
 | चिह्नांकन और लक्षित संपादन | **17** | [अंग्रेज़ी में पढ़ें](README.md#category-markup-edits) |
 
-**[👉 अंग्रेज़ी में पूरा संग्रह देखें (सभी 985 उदाहरण) →](README.md#all-cases)**
+**[👉 अंग्रेज़ी में पूरा संग्रह देखें (सभी 987 उदाहरण) →](README.md#all-cases)**
 
 [Raphael हिंदी वेब गैलरी खोलें ↗](https://raphael.app/hi/gpt-image-2-6-prompts?utm_source=github&utm_medium=repository&utm_campaign=gpt_image_2_6_launch&utm_content=localized_all_cases&utm_term=hi-IN)
 
 <a id="cms-latest"></a>
 
-## 🆕 हाल में जोड़े गए (856)
+## 🆕 हाल में जोड़े गए (858)
 
-[हाल में जोड़े गए (856) →](README.md#cms-latest)
+[हाल में जोड़े गए (858) →](README.md#cms-latest)
 
 <a id="using"></a>
 

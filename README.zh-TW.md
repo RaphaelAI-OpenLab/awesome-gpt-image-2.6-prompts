@@ -58,7 +58,7 @@
 
 ## 🏷️ 依分類瀏覽
 
-[全部 (985)](README.md#all-cases) · [海報與文字排版 (350)](README.md#category-posters-typography) · [角色與一致性 (255)](README.md#category-characters-consistency) · [品牌與產品視覺 (149)](README.md#category-brand-products) · [GIF 與動畫 (95)](README.md#category-gif-animation) · [SVG 與設計素材 (66)](README.md#category-svg-design-assets) · [資訊圖表 (32)](README.md#category-infographics) · [室內設計與建築 (21)](README.md#category-interiors-architecture) · [標註與局部編輯 (17)](README.md#category-markup-edits)
+[全部 (987)](README.md#all-cases) · [海報與文字排版 (352)](README.md#category-posters-typography) · [角色與一致性 (255)](README.md#category-characters-consistency) · [品牌與產品視覺 (149)](README.md#category-brand-products) · [GIF 與動畫 (95)](README.md#category-gif-animation) · [SVG 與設計素材 (66)](README.md#category-svg-design-assets) · [資訊圖表 (32)](README.md#category-infographics) · [室內設計與建築 (21)](README.md#category-interiors-architecture) · [標註與局部編輯 (17)](README.md#category-markup-edits)
 
 <a id="contents"></a>
 
@@ -154,12 +154,12 @@ curl https://api.openai.com/v1/images/generations \
 
 | **指標** | **數量** |
 | --- | --- |
-| 📝 提示詞總數 | **983** |
+| 📝 提示詞總數 | **985** |
 | ⭐ 精選 | **12** |
-| 🗂️ CMS 素材總數 | **856** |
-| 🔄 最後更新 | **2026年12月21日星期一 UTC 16:02:27** |
+| 🗂️ CMS 素材總數 | **858** |
+| 🔄 最後更新 | **2026年12月21日星期一 UTC 17:55:13** |
 
-<!-- cms-stats 856 2026-12-21T16:02:27Z -->
+<!-- cms-stats 858 2026-12-21T17:55:13Z -->
 
 <a id="featured"></a>
 
@@ -537,11 +537,11 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 
 ## 📋 所有案例
 
-本語言版本提供本地化簡介、API 速查、即時統計與全部精選案例。為避免在 14 個檔案中重複堆砌未翻譯的英文提示詞，請在下方依分類前往完整 985 個案例，或開啟本地化網頁圖庫。
+本語言版本提供本地化簡介、API 速查、即時統計與全部精選案例。為避免在 14 個檔案中重複堆砌未翻譯的英文提示詞，請在下方依分類前往完整 987 個案例，或開啟本地化網頁圖庫。
 
 | 分類 | 案例數 | 查看案例 |
 | --- | ---: | --- |
-| 海報與文字排版 | **350** | [閱讀英文版](README.md#category-posters-typography) |
+| 海報與文字排版 | **352** | [閱讀英文版](README.md#category-posters-typography) |
 | 角色與一致性 | **255** | [閱讀英文版](README.md#category-characters-consistency) |
 | 品牌與產品視覺 | **149** | [閱讀英文版](README.md#category-brand-products) |
 | GIF 與動畫 | **95** | [閱讀英文版](README.md#category-gif-animation) |
@@ -550,15 +550,15 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 | 室內設計與建築 | **21** | [閱讀英文版](README.md#category-interiors-architecture) |
 | 標註與局部編輯 | **17** | [閱讀英文版](README.md#category-markup-edits) |
 
-**[👉 在英文主文件查看全部 985 個案例 →](README.md#all-cases)**
+**[👉 在英文主文件查看全部 987 個案例 →](README.md#all-cases)**
 
 [開啟 Raphael 繁體中文網頁圖庫 ↗](https://raphael.app/zh-Hant/gpt-image-2-6-prompts?utm_source=github&utm_medium=repository&utm_campaign=gpt_image_2_6_launch&utm_content=localized_all_cases&utm_term=zh-TW)
 
 <a id="cms-latest"></a>
 
-## 🆕 最近新增 (856)
+## 🆕 最近新增 (858)
 
-[最近新增 (856) →](README.md#cms-latest)
+[最近新增 (858) →](README.md#cms-latest)
 
 <a id="using"></a>
 
