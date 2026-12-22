@@ -4,7 +4,7 @@
 
 [← Back to README](../README.md) · [All cases](../docs/ALL_CASES.md) · [简体中文](gif-animation.zh-CN.md)
 
-Total: **95** (89 curated + 6 new CMS) · Last sync: `2026-12-22 00:01:54 UTC` / `2026-12-22 08:01:54 UTC+8`
+Total: **95** (89 curated + 6 new CMS) · Last sync: `2026-12-22 02:09:31 UTC` / `2026-12-22 10:09:31 UTC+8`
 
 [← Previous](gif-animation.md) · Page 2 of 2
 
