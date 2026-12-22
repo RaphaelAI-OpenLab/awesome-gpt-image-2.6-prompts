@@ -25,7 +25,7 @@
 
 | 去重案例总数 | CMS 同步记录 | 最后同步（UTC） | 最后同步（北京时间） | 完整索引 |
 | ---: | ---: | --- | --- | --- |
-| **987** | **858** | `2026-12-21 17:55:13` | `2026-12-22 01:55:13` | [浏览全部 987 个案例 →](docs/ALL_CASES.zh-CN.md) |
+| **990** | **861** | `2026-12-22 00:01:54` | `2026-12-22 08:01:54` | [浏览全部 990 个案例 →](docs/ALL_CASES.zh-CN.md) |
 
 ---
 
@@ -58,7 +58,7 @@
 
 ## 🏷️ 按分类浏览
 
-[全部 (987)](#all-cases) · [海报与文字排版 (352)](#category-posters-typography) · [角色与一致性 (255)](#category-characters-consistency) · [品牌与商品 (149)](#category-brand-products) · [GIF 与动画 (95)](#category-gif-animation) · [SVG 与设计素材 (66)](#category-svg-design-assets) · [信息图 (32)](#category-infographics) · [室内与建筑 (21)](#category-interiors-architecture) · [标注与局部编辑 (17)](#category-markup-edits)
+[全部 (990)](#all-cases) · [海报与文字排版 (355)](#category-posters-typography) · [角色与一致性 (255)](#category-characters-consistency) · [品牌与商品 (149)](#category-brand-products) · [GIF 与动画 (95)](#category-gif-animation) · [SVG 与设计素材 (66)](#category-svg-design-assets) · [信息图 (32)](#category-infographics) · [室内与建筑 (21)](#category-interiors-architecture) · [标注与局部编辑 (17)](#category-markup-edits)
 
 <a id="contents"></a>
 
@@ -154,14 +154,14 @@ curl https://api.openai.com/v1/images/generations \
 
 | **指标** | **数量** |
 | --- | --- |
-| 📝 提示词总数 | **985** |
+| 📝 提示词总数 | **988** |
 | ⭐ 精选 | **12** |
-| 🗂️ CMS 素材总数 | **858** |
-| 🔄 最后更新 | **2026年12月21日星期一 UTC 17:55:13** |
-| 📚 去重案例总数 | **987**（158 精选 + 829 CMS 新增；29 条与精选同源合并） |
-| 📂 完整分页目录 | [全部 987 个案例（分页直出，&lt;=96 KB）](docs/ALL_CASES.zh-CN.md) · [按分类目录](#all-cases) |
+| 🗂️ CMS 素材总数 | **861** |
+| 🔄 最后更新 | **2026年12月22日星期二 UTC 00:01:54** |
+| 📚 去重案例总数 | **990**（158 精选 + 832 CMS 新增；29 条与精选同源合并） |
+| 📂 完整分页目录 | [全部 990 个案例（分页直出，&lt;=96 KB）](docs/ALL_CASES.zh-CN.md) · [按分类目录](#all-cases) |
 
-<!-- cms-stats 858 2026-12-21T17:55:13Z -->
+<!-- cms-stats 861 2026-12-22T00:01:54Z -->
 
 <a id="featured"></a>
 
@@ -544,7 +544,7 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 | 分类 | 精选 | CMS 新增 | 合计 | 分类目录 |
 | --- | ---: | ---: | ---: | --- |
 | <a id="category-brand-products"></a>品牌与商品 | 8 | 141 | **149** | [查看分类 →](categories/brand-products.zh-CN.md) |
-| <a id="category-posters-typography"></a>海报与文字排版 | 9 | 343 | **352** | [查看分类 →](categories/posters-typography.zh-CN.md) |
+| <a id="category-posters-typography"></a>海报与文字排版 | 9 | 346 | **355** | [查看分类 →](categories/posters-typography.zh-CN.md) |
 | <a id="category-infographics"></a>信息图 | 8 | 24 | **32** | [查看分类 →](categories/infographics.zh-CN.md) |
 | <a id="category-interiors-architecture"></a>室内与建筑 | 3 | 18 | **21** | [查看分类 →](categories/interiors-architecture.zh-CN.md) |
 | <a id="category-characters-consistency"></a>角色与一致性 | 26 | 229 | **255** | [查看分类 →](categories/characters-consistency.zh-CN.md) |
@@ -552,7 +552,7 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 | <a id="category-svg-design-assets"></a>SVG 与设计素材 | 4 | 62 | **66** | [查看分类 →](categories/svg-design-assets.zh-CN.md) |
 | <a id="category-gif-animation"></a>GIF 与动画 | 89 | 6 | **95** | [查看分类 →](categories/gif-animation.zh-CN.md) |
 
-**[👉 浏览全部 987 个去重案例（完整分页目录）→](docs/ALL_CASES.zh-CN.md)**
+**[👉 浏览全部 990 个去重案例（完整分页目录）→](docs/ALL_CASES.zh-CN.md)**
 
 <a id="collection"></a>
 
@@ -562,49 +562,49 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 
 <a id="cms-latest"></a>
 
-## 🆕 最近收录 (858)
+## 🆕 最近收录 (861)
 
 由 GitHub Actions 从 Directus CMS 自动拉取至 `content/cms-materials.json`。图片均使用第一方 R2 外链加载不撑爆仓库，每条素材都在 `cases/cms-*/` 生成独立详情页。
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="cases/cms-1ed35fd2/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/71c2e090-6324-47d8-bb87-4aced4c901b1.jpg" alt="花海中的白马线描海报" width="360" /></a><br /><strong><a href="cases/cms-1ed35fd2/README.zh-CN.md">花海中的白马线描海报</a></strong><br /><sub>海报与文字排版 · 2026-12-21 · @Ziha_ai</sub><br /><sub>Using the only material provided by my uploaded photo, create a 3:4 vertical and horizontal cross-section image. The top and bottom two i…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-81d779ed/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/4dbfa972-0fe2-485e-829c-cbaff58f1a3a.jpg" alt="红色拖车上的女孩线描海报" width="360" /></a><br /><strong><a href="cases/cms-81d779ed/README.zh-CN.md">红色拖车上的女孩线描海报</a></strong><br /><sub>海报与文字排版 · 2026-12-21 · @Ziha_ai</sub><br /><sub>Using the only material provided by my uploaded photo, create a 3:4 vertical and horizontal cross-section image. The top and bottom two i…</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="cases/cms-9057d407/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/b7f6f1b4-cb17-4a0e-a517-704986c0d3dd.jpg" alt="抱着郁金香的小企鹅线描海报" width="360" /></a><br /><strong><a href="cases/cms-9057d407/README.zh-CN.md">抱着郁金香的小企鹅线描海报</a></strong><br /><sub>海报与文字排版 · 2026-12-21 · @Ziha_ai</sub><br /><sub>Using the only material provided by my uploaded photo, create a 3:4 vertical and horizontal cross-section image. The top and bottom two i…</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-d6cd9e81/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/496f00cc-fd03-4bb2-82a4-65cebeeff243.jpg" alt="旅行照片的纤维刺绣海报" width="360" /></a><br /><strong><a href="cases/cms-d6cd9e81/README.zh-CN.md">旅行照片的纤维刺绣海报</a></strong><br /><sub>海报与文字排版 · 2026-12-21 · @Ziha_ai</sub><br /><sub>Using only the single photo uploaded this time, create a 3:4 vertical &quot;original photo + contemporary fiber embroidery editorial poster,&quot;…</sub></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="cases/cms-2ff1c34e/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/d3fe6739-2688-42f2-b2ce-af9c62cce0bf.jpg" alt="原照与手绘插画分屏海报" width="360" /></a><br /><strong><a href="cases/cms-2ff1c34e/README.zh-CN.md">原照与手绘插画分屏海报</a></strong><br /><sub>海报与文字排版 · 2026-12-21 · @Ziha_ai</sub><br /><sub>Transform my uploaded photo into a vertical 3:4 split poster with two equal halves. TOP HALF: My original photo, unchanged. Keep faces, c…</sub></td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="cases/cms-f57dc8b9/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/fa97c360-2c62-4a3b-94c6-1fec2eb06e88.jpg" alt="阿尔卑斯雪山暮色中的眨眼抓拍" width="360" /></a><br /><strong><a href="cases/cms-f57dc8b9/README.zh-CN.md">阿尔卑斯雪山暮色中的眨眼抓拍</a></strong><br /><sub>品牌与商品 · 2026-12-21 · @simonecanciello</sub><br /><sub>Generate an ultra-photorealistic candid smartphone photograph of a young woman in a snowy Alpine mountain landscape at dusk.  COMPOSITION…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-ab78cb0f/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/5baa907d-e4b8-49a7-916e-c65a3588bb6b.jpg" alt="温室棱镜中的虹彩人像" width="360" /></a><br /><strong><a href="cases/cms-ab78cb0f/README.zh-CN.md">温室棱镜中的虹彩人像</a></strong><br /><sub>角色与一致性 · 2026-12-21 · @DeepBlueX0</sub><br /><sub>真人化動漫遊戲女角色 × Zoom Burst 變焦爆炸攝影 × Prism Photography 稜鏡攝影 × Optical Abstraction 光學抽象藝術。  每張獨立抽取一位不同的成年動漫遊戲女角色，保留原作具有辨識度的五官、髮型、服飾、身形比例及人物氣質。…</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="cases/cms-21439778/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/ea686df2-65e0-4d18-86d2-e09ad26b34ef.jpg" alt="墨绿展室里的富江侧影白瓷雕塑" width="360" /></a><br /><strong><a href="cases/cms-21439778/README.zh-CN.md">墨绿展室里的富江侧影白瓷雕塑</a></strong><br /><sub>角色与一致性 · 2026-12-21 · @DeepBlueX0</sub><br /><sub>川上富江 × Porcelain Sculpture 陶瓷雕塑 × Material Metamorphosis 材質變形 × Conceptual Still Life 觀念靜物攝影。  一尊成年東亞女性白瓷半身像，朝畫面左方微微仰首，從她的左側近乎正側面拍攝，冷艷的眼尾…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-26a71e29/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/d6536b4e-2afd-401a-9a08-ddab362e14ee.jpg" alt="裂瓷中层叠的富江白瓷半身像" width="360" /></a><br /><strong><a href="cases/cms-26a71e29/README.zh-CN.md">裂瓷中层叠的富江白瓷半身像</a></strong><br /><sub>角色与一致性 · 2026-12-21 · @DeepBlueX0</sub><br /><sub>川上富江 × Porcelain Sculpture 陶瓷雕塑 × Material Metamorphosis 材質變形 × Conceptual Still Life 觀念靜物攝影。  正面近拍一尊成年東亞女性白瓷半身像，目光冷艷，烏黑長髮以整片黑釉刻出髮流，左眼下方一…</sub></td>
 </tr>
 </table>
 
 | # | 收录日期 | 案例 | 分类 | 作者 | 原始来源 |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-21 | [旅行照片的纤维刺绣海报](cases/cms-d6cd9e81/README.zh-CN.md) | 海报与文字排版 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2132124901293363275) · [R2](https://awesome.raphael.app/materials/496f00cc-fd03-4bb2-82a4-65cebeeff243.jpg) |
-| 2 | 2026-12-21 | [原照与手绘插画分屏海报](cases/cms-2ff1c34e/README.zh-CN.md) | 海报与文字排版 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2131959480133038500) · [R2](https://awesome.raphael.app/materials/d3fe6739-2688-42f2-b2ce-af9c62cce0bf.jpg) |
-| 3 | 2026-12-21 | [阿尔卑斯雪山暮色中的眨眼抓拍](cases/cms-f57dc8b9/README.zh-CN.md) | 品牌与商品 | [@simonecanciello](https://x.com/simonecanciello) | [原帖](https://x.com/simonecanciello/status/2130379137022075200) · [R2](https://awesome.raphael.app/materials/fa97c360-2c62-4a3b-94c6-1fec2eb06e88.jpg) |
-| 4 | 2026-12-21 | [温室棱镜中的虹彩人像](cases/cms-ab78cb0f/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2132785549182464511) · [R2](https://awesome.raphael.app/materials/5baa907d-e4b8-49a7-916e-c65a3588bb6b.jpg) |
-| 5 | 2026-12-21 | [墨绿展室里的富江侧影白瓷雕塑](cases/cms-21439778/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2134915419748356137) · [R2](https://awesome.raphael.app/materials/ea686df2-65e0-4d18-86d2-e09ad26b34ef.jpg) |
-| 6 | 2026-12-21 | [裂瓷中层叠的富江白瓷半身像](cases/cms-26a71e29/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2134915419748356137) · [R2](https://awesome.raphael.app/materials/d6536b4e-2afd-401a-9a08-ddab362e14ee.jpg) |
-| 7 | 2026-12-21 | [薄纱云海中的丝绸孤峰](cases/cms-0ab9d6f6/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2134821641230438624) · [R2](https://awesome.raphael.app/materials/d5e68289-4e79-4260-b266-05416006f5ba.jpg) |
-| 8 | 2026-12-21 | [青瓷色丝缎湖面与茅亭](cases/cms-6a14b6c4/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2134821641230438624) · [R2](https://awesome.raphael.app/materials/8704b494-7577-4a5c-a372-3bdb8077d9b0.jpg) |
-| 9 | 2026-12-21 | [丝绸峡谷中的银青溪流](cases/cms-51caa9e4/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2134821641230438624) · [R2](https://awesome.raphael.app/materials/c019a42a-fb62-4a7b-abba-0cfbac312075.jpg) |
-| 10 | 2026-12-21 | [背着巨型行囊的探险家](cases/cms-43c88a66/README.zh-CN.md) | 品牌与商品 | [@MrDasCreates](https://x.com/MrDasCreates) | [原帖](https://x.com/MrDasCreates/status/2118962873431154933) · [R2](https://awesome.raphael.app/materials/06590703-fa9a-4d77-8c94-c80844437710.jpg) |
-| 11 | 2026-12-21 | [戴发光耳机的全息夹克 DJ](cases/cms-79773332/README.zh-CN.md) | 品牌与商品 | [@MrDasCreates](https://x.com/MrDasCreates) | [原帖](https://x.com/MrDasCreates/status/2118962873431154933) · [R2](https://awesome.raphael.app/materials/33e6c46c-d1f7-40ee-866f-3dd61fffd4d2.jpg) |
-| 12 | 2026-12-21 | [踏着发光滑板的绿发少年](cases/cms-215033b2/README.zh-CN.md) | 角色与一致性 | [@MrDasCreates](https://x.com/MrDasCreates) | [原帖](https://x.com/MrDasCreates/status/2118962873431154933) · [R2](https://awesome.raphael.app/materials/8cf18874-9aa8-4630-91fc-48662140c968.jpg) |
-| 13 | 2026-12-21 | [抱着掌机的毛绒小猫](cases/cms-e702a604/README.zh-CN.md) | 角色与一致性 | [@MrDasCreates](https://x.com/MrDasCreates) | [原帖](https://x.com/MrDasCreates/status/2118962873431154933) · [R2](https://awesome.raphael.app/materials/6c574d65-e3f1-46e6-aadc-0d638650df56.jpg) |
-| 14 | 2026-12-21 | [热带风暴前的稻田人像](cases/cms-a8fed104/README.zh-CN.md) | 品牌与商品 | [@iamdomprompt](https://x.com/iamdomprompt) | [原帖](https://x.com/iamdomprompt/status/2132147876285260040) · [R2](https://awesome.raphael.app/materials/6e65084c-1764-436a-8a23-9f1d66cdfbfb.jpg) |
-| 15 | 2026-12-20 | [石板路上的黑靴夜景街拍](cases/cms-5753e3fb/README.zh-CN.md) | 角色与一致性 | [@CyberTotal2026](https://x.com/CyberTotal2026) | [原帖](https://x.com/CyberTotal2026/status/2130576936535805986) · [R2](https://awesome.raphael.app/materials/74ef38b4-49ac-4bb1-b8cf-0cbb0d655ede.jpg) |
-| 16 | 2026-12-20 | [深灰影棚三栏角色参考图](cases/cms-c644d453/README.zh-CN.md) | SVG 与设计素材 | [@VibeEverything](https://x.com/VibeEverything) | [原帖](https://x.com/VibeEverything/status/2133179304234398081) · [R2](https://awesome.raphael.app/materials/109da7de-ec12-43c8-8fda-bf348656cfdc.jpg) |
-| 17 | 2026-12-20 | [金色水面上的翠鸟俯冲（图2）](cases/cms-51738282/README.zh-CN.md) | 品牌与商品 | [@Bhavani_00007](https://x.com/Bhavani_00007) | [原帖](https://x.com/Bhavani_00007/status/2130347222781091920) · [R2](https://awesome.raphael.app/materials/68b7e6d1-37c6-4074-9457-632f1351b6a9.jpg) |
-| 18 | 2026-12-20 | [金色水面上的翠鸟俯冲（图1）](cases/cms-7e49f88e/README.zh-CN.md) | 品牌与商品 | [@Bhavani_00007](https://x.com/Bhavani_00007) | [原帖](https://x.com/Bhavani_00007/status/2130347222781091920) · [R2](https://awesome.raphael.app/materials/b9bcf2a5-2679-4a64-b7e8-7d71dfd9a5f0.jpg) |
-| 19 | 2026-12-20 | [雨夜霓虹街头回眸](cases/cms-fb05e81f/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2118262391301636429) · [R2](https://awesome.raphael.app/materials/7055ba31-4398-4a2f-8b3c-4256490f0865.jpg) |
-| 20 | 2026-12-20 | [雨夜漫游｜街头雨迹](cases/cms-f433a4c0/README.zh-CN.md) | 海报与文字排版 | [@MrLarus](https://x.com/MrLarus) | [原帖](https://x.com/MrLarus/status/2131038572237246512) · [R2](https://awesome.raphael.app/materials/0a180d34-b3c0-47a5-a39c-e47c842993af.jpg) |
+| 1 | 2026-12-21 | [花海中的白马线描海报](cases/cms-1ed35fd2/README.zh-CN.md) | 海报与文字排版 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2130514631496282502) · [R2](https://awesome.raphael.app/materials/71c2e090-6324-47d8-bb87-4aced4c901b1.jpg) |
+| 2 | 2026-12-21 | [红色拖车上的女孩线描海报](cases/cms-81d779ed/README.zh-CN.md) | 海报与文字排版 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2130514631496282502) · [R2](https://awesome.raphael.app/materials/4dbfa972-0fe2-485e-829c-cbaff58f1a3a.jpg) |
+| 3 | 2026-12-21 | [抱着郁金香的小企鹅线描海报](cases/cms-9057d407/README.zh-CN.md) | 海报与文字排版 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2130514631496282502) · [R2](https://awesome.raphael.app/materials/b7f6f1b4-cb17-4a0e-a517-704986c0d3dd.jpg) |
+| 4 | 2026-12-21 | [旅行照片的纤维刺绣海报](cases/cms-d6cd9e81/README.zh-CN.md) | 海报与文字排版 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2132124901293363275) · [R2](https://awesome.raphael.app/materials/496f00cc-fd03-4bb2-82a4-65cebeeff243.jpg) |
+| 5 | 2026-12-21 | [原照与手绘插画分屏海报](cases/cms-2ff1c34e/README.zh-CN.md) | 海报与文字排版 | [@Ziha_ai](https://x.com/Ziha_ai) | [原帖](https://x.com/Ziha_ai/status/2131959480133038500) · [R2](https://awesome.raphael.app/materials/d3fe6739-2688-42f2-b2ce-af9c62cce0bf.jpg) |
+| 6 | 2026-12-21 | [阿尔卑斯雪山暮色中的眨眼抓拍](cases/cms-f57dc8b9/README.zh-CN.md) | 品牌与商品 | [@simonecanciello](https://x.com/simonecanciello) | [原帖](https://x.com/simonecanciello/status/2130379137022075200) · [R2](https://awesome.raphael.app/materials/fa97c360-2c62-4a3b-94c6-1fec2eb06e88.jpg) |
+| 7 | 2026-12-21 | [温室棱镜中的虹彩人像](cases/cms-ab78cb0f/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2132785549182464511) · [R2](https://awesome.raphael.app/materials/5baa907d-e4b8-49a7-916e-c65a3588bb6b.jpg) |
+| 8 | 2026-12-21 | [墨绿展室里的富江侧影白瓷雕塑](cases/cms-21439778/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2134915419748356137) · [R2](https://awesome.raphael.app/materials/ea686df2-65e0-4d18-86d2-e09ad26b34ef.jpg) |
+| 9 | 2026-12-21 | [裂瓷中层叠的富江白瓷半身像](cases/cms-26a71e29/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2134915419748356137) · [R2](https://awesome.raphael.app/materials/d6536b4e-2afd-401a-9a08-ddab362e14ee.jpg) |
+| 10 | 2026-12-21 | [薄纱云海中的丝绸孤峰](cases/cms-0ab9d6f6/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2134821641230438624) · [R2](https://awesome.raphael.app/materials/d5e68289-4e79-4260-b266-05416006f5ba.jpg) |
+| 11 | 2026-12-21 | [青瓷色丝缎湖面与茅亭](cases/cms-6a14b6c4/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2134821641230438624) · [R2](https://awesome.raphael.app/materials/8704b494-7577-4a5c-a372-3bdb8077d9b0.jpg) |
+| 12 | 2026-12-21 | [丝绸峡谷中的银青溪流](cases/cms-51caa9e4/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2134821641230438624) · [R2](https://awesome.raphael.app/materials/c019a42a-fb62-4a7b-abba-0cfbac312075.jpg) |
+| 13 | 2026-12-21 | [背着巨型行囊的探险家](cases/cms-43c88a66/README.zh-CN.md) | 品牌与商品 | [@MrDasCreates](https://x.com/MrDasCreates) | [原帖](https://x.com/MrDasCreates/status/2118962873431154933) · [R2](https://awesome.raphael.app/materials/06590703-fa9a-4d77-8c94-c80844437710.jpg) |
+| 14 | 2026-12-21 | [戴发光耳机的全息夹克 DJ](cases/cms-79773332/README.zh-CN.md) | 品牌与商品 | [@MrDasCreates](https://x.com/MrDasCreates) | [原帖](https://x.com/MrDasCreates/status/2118962873431154933) · [R2](https://awesome.raphael.app/materials/33e6c46c-d1f7-40ee-866f-3dd61fffd4d2.jpg) |
+| 15 | 2026-12-21 | [踏着发光滑板的绿发少年](cases/cms-215033b2/README.zh-CN.md) | 角色与一致性 | [@MrDasCreates](https://x.com/MrDasCreates) | [原帖](https://x.com/MrDasCreates/status/2118962873431154933) · [R2](https://awesome.raphael.app/materials/8cf18874-9aa8-4630-91fc-48662140c968.jpg) |
+| 16 | 2026-12-21 | [抱着掌机的毛绒小猫](cases/cms-e702a604/README.zh-CN.md) | 角色与一致性 | [@MrDasCreates](https://x.com/MrDasCreates) | [原帖](https://x.com/MrDasCreates/status/2118962873431154933) · [R2](https://awesome.raphael.app/materials/6c574d65-e3f1-46e6-aadc-0d638650df56.jpg) |
+| 17 | 2026-12-21 | [热带风暴前的稻田人像](cases/cms-a8fed104/README.zh-CN.md) | 品牌与商品 | [@iamdomprompt](https://x.com/iamdomprompt) | [原帖](https://x.com/iamdomprompt/status/2132147876285260040) · [R2](https://awesome.raphael.app/materials/6e65084c-1764-436a-8a23-9f1d66cdfbfb.jpg) |
+| 18 | 2026-12-20 | [石板路上的黑靴夜景街拍](cases/cms-5753e3fb/README.zh-CN.md) | 角色与一致性 | [@CyberTotal2026](https://x.com/CyberTotal2026) | [原帖](https://x.com/CyberTotal2026/status/2130576936535805986) · [R2](https://awesome.raphael.app/materials/74ef38b4-49ac-4bb1-b8cf-0cbb0d655ede.jpg) |
+| 19 | 2026-12-20 | [深灰影棚三栏角色参考图](cases/cms-c644d453/README.zh-CN.md) | SVG 与设计素材 | [@VibeEverything](https://x.com/VibeEverything) | [原帖](https://x.com/VibeEverything/status/2133179304234398081) · [R2](https://awesome.raphael.app/materials/109da7de-ec12-43c8-8fda-bf348656cfdc.jpg) |
+| 20 | 2026-12-20 | [金色水面上的翠鸟俯冲（图2）](cases/cms-51738282/README.zh-CN.md) | 品牌与商品 | [@Bhavani_00007](https://x.com/Bhavani_00007) | [原帖](https://x.com/Bhavani_00007/status/2130347222781091920) · [R2](https://awesome.raphael.app/materials/68b7e6d1-37c6-4074-9457-632f1351b6a9.jpg) |
 
-上方展示最新 20 / 858 条 CMS 同步素材；完整记录请查看[分页总索引](docs/ALL_CASES.zh-CN.md)或 [`content/cms-materials.json`](content/cms-materials.json)。
+上方展示最新 20 / 861 条 CMS 同步素材；完整记录请查看[分页总索引](docs/ALL_CASES.zh-CN.md)或 [`content/cms-materials.json`](content/cms-materials.json)。
 
 <a id="using"></a>
 

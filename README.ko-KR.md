@@ -58,7 +58,7 @@
 
 ## 🏷️ 카테고리별 탐색
 
-[전체 (987)](README.md#all-cases) · [포스터 및 타이포그래피 (352)](README.md#category-posters-typography) · [캐릭터 및 일관성 (255)](README.md#category-characters-consistency) · [브랜드 및 제품 비주얼 (149)](README.md#category-brand-products) · [GIF 및 애니메이션 (95)](README.md#category-gif-animation) · [SVG 및 디자인 에셋 (66)](README.md#category-svg-design-assets) · [인포그래픽 (32)](README.md#category-infographics) · [인테리어 및 건축 (21)](README.md#category-interiors-architecture) · [마크업 및 특정 영역 편집 (17)](README.md#category-markup-edits)
+[전체 (990)](README.md#all-cases) · [포스터 및 타이포그래피 (355)](README.md#category-posters-typography) · [캐릭터 및 일관성 (255)](README.md#category-characters-consistency) · [브랜드 및 제품 비주얼 (149)](README.md#category-brand-products) · [GIF 및 애니메이션 (95)](README.md#category-gif-animation) · [SVG 및 디자인 에셋 (66)](README.md#category-svg-design-assets) · [인포그래픽 (32)](README.md#category-infographics) · [인테리어 및 건축 (21)](README.md#category-interiors-architecture) · [마크업 및 특정 영역 편집 (17)](README.md#category-markup-edits)
 
 <a id="contents"></a>
 
@@ -154,12 +154,12 @@ curl https://api.openai.com/v1/images/generations \
 
 | **지표** | **개수** |
 | --- | --- |
-| 📝 전체 프롬프트 | **985** |
+| 📝 전체 프롬프트 | **988** |
 | ⭐ 추천 | **12** |
-| 🗂️ CMS 자료 수 | **858** |
-| 🔄 마지막 업데이트 | **2026-12-21 UTC 17:55:13** |
+| 🗂️ CMS 자료 수 | **861** |
+| 🔄 마지막 업데이트 | **2026-12-22 UTC 00:01:54** |
 
-<!-- cms-stats 858 2026-12-21T17:55:13Z -->
+<!-- cms-stats 861 2026-12-22T00:01:54Z -->
 
 <a id="featured"></a>
 
@@ -537,11 +537,11 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 
 ## 📋 모든 사례
 
-이 언어 버전에는 번역된 개요, API 빠른 시작, 실시간 통계 및 모든 엄선 사례가 포함되어 있습니다. 번역되지 않은 영어 프롬프트 중복을 줄이기 위해 전체 987개 사례는 아래 카테고리 링크 또는 한국어 웹 갤러리에서 확인하세요.
+이 언어 버전에는 번역된 개요, API 빠른 시작, 실시간 통계 및 모든 엄선 사례가 포함되어 있습니다. 번역되지 않은 영어 프롬프트 중복을 줄이기 위해 전체 990개 사례는 아래 카테고리 링크 또는 한국어 웹 갤러리에서 확인하세요.
 
 | 카테고리 | 사례 수 | 사례 보기 |
 | --- | ---: | --- |
-| 포스터 및 타이포그래피 | **352** | [영어로 읽기](README.md#category-posters-typography) |
+| 포스터 및 타이포그래피 | **355** | [영어로 읽기](README.md#category-posters-typography) |
 | 캐릭터 및 일관성 | **255** | [영어로 읽기](README.md#category-characters-consistency) |
 | 브랜드 및 제품 비주얼 | **149** | [영어로 읽기](README.md#category-brand-products) |
 | GIF 및 애니메이션 | **95** | [영어로 읽기](README.md#category-gif-animation) |
@@ -550,15 +550,15 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 | 인테리어 및 건축 | **21** | [영어로 읽기](README.md#category-interiors-architecture) |
 | 마크업 및 특정 영역 편집 | **17** | [영어로 읽기](README.md#category-markup-edits) |
 
-**[👉 영어 메인 페이지에서 전체 987개 사례 보기 →](README.md#all-cases)**
+**[👉 영어 메인 페이지에서 전체 990개 사례 보기 →](README.md#all-cases)**
 
 [Raphael 한국어 웹 갤러리 열기 ↗](https://raphael.app/ko/gpt-image-2-6-prompts?utm_source=github&utm_medium=repository&utm_campaign=gpt_image_2_6_launch&utm_content=localized_all_cases&utm_term=ko-KR)
 
 <a id="cms-latest"></a>
 
-## 🆕 최근 추가 (858)
+## 🆕 최근 추가 (861)
 
-[최근 추가 (858) →](README.md#cms-latest)
+[최근 추가 (861) →](README.md#cms-latest)
 
 <a id="using"></a>
 
