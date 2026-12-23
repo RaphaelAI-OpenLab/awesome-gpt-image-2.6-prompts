@@ -4,7 +4,7 @@
 
 [← 返回首页 README](../README.zh-CN.md) · [全部案例索引](../docs/ALL_CASES.zh-CN.md) · [English](gif-animation.md)
 
-本分类合计：**95**（89 精选 + 6 CMS 新增） · 最后同步：`2026-12-23 00:29:31 UTC` / `2026-12-23 08:29:31 UTC+8`
+本分类合计：**95**（89 精选 + 6 CMS 新增） · 最后同步：`2026-12-23 11:29:02 UTC` / `2026-12-23 19:29:02 UTC+8`
 
 [← 上一页](gif-animation.zh-CN.md) · 第 2 / 2 页
 
