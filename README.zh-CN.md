@@ -25,7 +25,7 @@
 
 | 去重案例总数 | CMS 同步记录 | 最后同步（UTC） | 最后同步（北京时间） | 完整索引 |
 | ---: | ---: | --- | --- | --- |
-| **1027** | **898** | `2026-12-22 19:20:10` | `2026-12-23 03:20:10` | [浏览全部 1027 个案例 →](docs/ALL_CASES.zh-CN.md) |
+| **1029** | **900** | `2026-12-23 00:29:31` | `2026-12-23 08:29:31` | [浏览全部 1029 个案例 →](docs/ALL_CASES.zh-CN.md) |
 
 ---
 
@@ -58,7 +58,7 @@
 
 ## 🏷️ 按分类浏览
 
-[全部 (1027)](#all-cases) · [海报与文字排版 (364)](#category-posters-typography) · [角色与一致性 (270)](#category-characters-consistency) · [品牌与商品 (159)](#category-brand-products) · [GIF 与动画 (95)](#category-gif-animation) · [SVG 与设计素材 (69)](#category-svg-design-assets) · [信息图 (32)](#category-infographics) · [室内与建筑 (21)](#category-interiors-architecture) · [标注与局部编辑 (17)](#category-markup-edits)
+[全部 (1029)](#all-cases) · [海报与文字排版 (364)](#category-posters-typography) · [角色与一致性 (270)](#category-characters-consistency) · [品牌与商品 (160)](#category-brand-products) · [GIF 与动画 (95)](#category-gif-animation) · [SVG 与设计素材 (69)](#category-svg-design-assets) · [信息图 (32)](#category-infographics) · [室内与建筑 (22)](#category-interiors-architecture) · [标注与局部编辑 (17)](#category-markup-edits)
 
 <a id="contents"></a>
 
@@ -154,14 +154,14 @@ curl https://api.openai.com/v1/images/generations \
 
 | **指标** | **数量** |
 | --- | --- |
-| 📝 提示词总数 | **1025** |
+| 📝 提示词总数 | **1027** |
 | ⭐ 精选 | **12** |
-| 🗂️ CMS 素材总数 | **898** |
-| 🔄 最后更新 | **2026年12月22日星期二 UTC 19:20:10** |
-| 📚 去重案例总数 | **1027**（158 精选 + 869 CMS 新增；29 条与精选同源合并） |
-| 📂 完整分页目录 | [全部 1027 个案例（分页直出，&lt;=96 KB）](docs/ALL_CASES.zh-CN.md) · [按分类目录](#all-cases) |
+| 🗂️ CMS 素材总数 | **900** |
+| 🔄 最后更新 | **2026年12月23日星期三 UTC 00:29:31** |
+| 📚 去重案例总数 | **1029**（158 精选 + 871 CMS 新增；29 条与精选同源合并） |
+| 📂 完整分页目录 | [全部 1029 个案例（分页直出，&lt;=96 KB）](docs/ALL_CASES.zh-CN.md) · [按分类目录](#all-cases) |
 
-<!-- cms-stats 898 2026-12-22T19:20:10Z -->
+<!-- cms-stats 900 2026-12-23T00:29:31Z -->
 
 <a id="featured"></a>
 
@@ -543,16 +543,16 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 
 | 分类 | 精选 | CMS 新增 | 合计 | 分类目录 |
 | --- | ---: | ---: | ---: | --- |
-| <a id="category-brand-products"></a>品牌与商品 | 8 | 151 | **159** | [查看分类 →](categories/brand-products.zh-CN.md) |
+| <a id="category-brand-products"></a>品牌与商品 | 8 | 152 | **160** | [查看分类 →](categories/brand-products.zh-CN.md) |
 | <a id="category-posters-typography"></a>海报与文字排版 | 9 | 355 | **364** | [查看分类 →](categories/posters-typography.zh-CN.md) |
 | <a id="category-infographics"></a>信息图 | 8 | 24 | **32** | [查看分类 →](categories/infographics.zh-CN.md) |
-| <a id="category-interiors-architecture"></a>室内与建筑 | 3 | 18 | **21** | [查看分类 →](categories/interiors-architecture.zh-CN.md) |
+| <a id="category-interiors-architecture"></a>室内与建筑 | 3 | 19 | **22** | [查看分类 →](categories/interiors-architecture.zh-CN.md) |
 | <a id="category-characters-consistency"></a>角色与一致性 | 26 | 244 | **270** | [查看分类 →](categories/characters-consistency.zh-CN.md) |
 | <a id="category-markup-edits"></a>标注与局部编辑 | 11 | 6 | **17** | [查看分类 →](categories/markup-edits.zh-CN.md) |
 | <a id="category-svg-design-assets"></a>SVG 与设计素材 | 4 | 65 | **69** | [查看分类 →](categories/svg-design-assets.zh-CN.md) |
 | <a id="category-gif-animation"></a>GIF 与动画 | 89 | 6 | **95** | [查看分类 →](categories/gif-animation.zh-CN.md) |
 
-**[👉 浏览全部 1027 个去重案例（完整分页目录）→](docs/ALL_CASES.zh-CN.md)**
+**[👉 浏览全部 1029 个去重案例（完整分页目录）→](docs/ALL_CASES.zh-CN.md)**
 
 <a id="collection"></a>
 
@@ -562,11 +562,15 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 
 <a id="cms-latest"></a>
 
-## 🆕 最近收录 (898)
+## 🆕 最近收录 (900)
 
 由 GitHub Actions 从 Directus CMS 自动拉取至 `content/cms-materials.json`。图片均使用第一方 R2 外链加载不撑爆仓库，每条素材都在 `cases/cms-*/` 生成独立详情页。
 
 <table>
+<tr>
+<td width="50%" valign="top"><a href="cases/cms-493ad2a0/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/49873367-4d47-4877-bd96-0a8d62ab1173.jpg" alt="浪花边的深绿泳装人像" width="360" /></a><br /><strong><a href="cases/cms-493ad2a0/README.zh-CN.md">浪花边的深绿泳装人像</a></strong><br /><sub>品牌与商品 · 2026-12-23 · @sammgrowth</sub><br /><sub>{   &quot;image_type&quot;: &quot;Ultra-photorealistic candid smartphone-style beach portrait of one adult woman standing on wet sand by the surf. Use x…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-f1633f3b/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/81be15b2-ee3d-4e82-a5c3-5c7b67ca0c94.jpg" alt="午后阳光下的薄荷绿卫衣人像" width="360" /></a><br /><strong><a href="cases/cms-f1633f3b/README.zh-CN.md">午后阳光下的薄荷绿卫衣人像</a></strong><br /><sub>室内与建筑 · 2026-12-22 · @alanblogsooooo</sub><br /><sub>创建图像 暖粉卧室午后侧窗阳光 × 碎刘海薄荷绿卫衣牛仔裤 × 双臂过顶左微侧身暖阳洒满身前肉感小腹 × iPhone前摄轻微柔焦直出 × 午睡初醒的慵懒感 9:16</sub></td>
+</tr>
 <tr>
 <td width="50%" valign="top"><a href="cases/cms-65611281/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/df02dd28-5368-482a-a9e3-eefa1f95e26a.jpg" alt="2B 的几何切片波普海报" width="360" /></a><br /><strong><a href="cases/cms-65611281/README.zh-CN.md">2B 的几何切片波普海报</a></strong><br /><sub>SVG 与设计素材 · 2026-12-22 · @spark_chenlin</sub><br /><sub>【角色】，保留最具辨识度的发型、发色、瞳色、服饰轮廓与关键配饰，重新构建为几何切片与色彩错位的现代欧美扁平肖像海报。  Geometric Fragmentation × Abstract Pop Portrait × Color Blocking × Modernist…</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-901f71b6/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/b33bff78-4c0f-405a-840f-22db8cbb1dda.jpg" alt="卡芙卡的几何切片波普海报" width="360" /></a><br /><strong><a href="cases/cms-901f71b6/README.zh-CN.md">卡芙卡的几何切片波普海报</a></strong><br /><sub>SVG 与设计素材 · 2026-12-22 · @spark_chenlin</sub><br /><sub>【角色】，保留最具辨识度的发型、发色、瞳色、服饰轮廓与关键配饰，重新构建为几何切片与色彩错位的现代欧美扁平肖像海报。  Geometric Fragmentation × Abstract Pop Portrait × Color Blocking × Modernist…</sub></td>
@@ -575,36 +579,32 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 <td width="50%" valign="top"><a href="cases/cms-1a67b230/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/2b9996bb-9a54-4946-aa2c-e57c3eabf0f1.jpg" alt="雷电将军的几何切片波普海报" width="360" /></a><br /><strong><a href="cases/cms-1a67b230/README.zh-CN.md">雷电将军的几何切片波普海报</a></strong><br /><sub>SVG 与设计素材 · 2026-12-22 · @spark_chenlin</sub><br /><sub>【角色】，保留最具辨识度的发型、发色、瞳色、服饰轮廓与关键配饰，重新构建为几何切片与色彩错位的现代欧美扁平肖像海报。  Geometric Fragmentation × Abstract Pop Portrait × Color Blocking × Modernist…</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-7e714c22/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/c7ee1170-785d-4208-8cbf-99db773b994a.jpg" alt="红楼美食图鉴｜碧粳粥" width="360" /></a><br /><strong><a href="cases/cms-7e714c22/README.zh-CN.md">红楼美食图鉴｜碧粳粥</a></strong><br /><sub>海报与文字排版 · 2026-12-22 · @DeepBlueX0</sub><br /><sub>紅樓夢美食還原 × Exploded View 爆炸分解圖 × Food Photography 美食攝影 × Natural History Illustration 博物學圖譜。  每張獨立抽取原著中的一道不同美食，根據原文及合理的歷史飲食考據還原其食材、製作工藝與成品…</sub></td>
 </tr>
-<tr>
-<td width="50%" valign="top"><a href="cases/cms-15c2475b/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/8bfadb55-67e7-4167-9faa-b99eb39d0513.jpg" alt="红楼美食图鉴｜藕粉桂糖糕" width="360" /></a><br /><strong><a href="cases/cms-15c2475b/README.zh-CN.md">红楼美食图鉴｜藕粉桂糖糕</a></strong><br /><sub>海报与文字排版 · 2026-12-22 · @DeepBlueX0</sub><br /><sub>紅樓夢美食還原 × Exploded View 爆炸分解圖 × Food Photography 美食攝影 × Natural History Illustration 博物學圖譜。  每張獨立抽取原著中的一道不同美食，根據原文及合理的歷史飲食考據還原其食材、製作工藝與成品…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-6ee2e7e8/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/59408a7f-931c-45a9-b080-9074c82b2e43.jpg" alt="红楼美食图鉴｜枣泥山药糕" width="360" /></a><br /><strong><a href="cases/cms-6ee2e7e8/README.zh-CN.md">红楼美食图鉴｜枣泥山药糕</a></strong><br /><sub>海报与文字排版 · 2026-12-22 · @DeepBlueX0</sub><br /><sub>紅樓夢美食還原 × Exploded View 爆炸分解圖 × Food Photography 美食攝影 × Natural History Illustration 博物學圖譜。  每張獨立抽取原著中的一道不同美食，根據原文及合理的歷史飲食考據還原其食材、製作工藝與成品…</sub></td>
-</tr>
 </table>
 
 | # | 收录日期 | 案例 | 分类 | 作者 | 原始来源 |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-22 | [2B 的几何切片波普海报](cases/cms-65611281/README.zh-CN.md) | SVG 与设计素材 | [@spark_chenlin](https://x.com/spark_chenlin) | [原帖](https://x.com/spark_chenlin/status/2134287651046097087) · [R2](https://awesome.raphael.app/materials/df02dd28-5368-482a-a9e3-eefa1f95e26a.jpg) |
-| 2 | 2026-12-22 | [卡芙卡的几何切片波普海报](cases/cms-901f71b6/README.zh-CN.md) | SVG 与设计素材 | [@spark_chenlin](https://x.com/spark_chenlin) | [原帖](https://x.com/spark_chenlin/status/2134287651046097087) · [R2](https://awesome.raphael.app/materials/b33bff78-4c0f-405a-840f-22db8cbb1dda.jpg) |
-| 3 | 2026-12-22 | [雷电将军的几何切片波普海报](cases/cms-1a67b230/README.zh-CN.md) | SVG 与设计素材 | [@spark_chenlin](https://x.com/spark_chenlin) | [原帖](https://x.com/spark_chenlin/status/2134287651046097087) · [R2](https://awesome.raphael.app/materials/2b9996bb-9a54-4946-aa2c-e57c3eabf0f1.jpg) |
-| 4 | 2026-12-22 | [红楼美食图鉴｜碧粳粥](cases/cms-7e714c22/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2134279764160774435) · [R2](https://awesome.raphael.app/materials/c7ee1170-785d-4208-8cbf-99db773b994a.jpg) |
-| 5 | 2026-12-22 | [红楼美食图鉴｜藕粉桂糖糕](cases/cms-15c2475b/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2134279764160774435) · [R2](https://awesome.raphael.app/materials/8bfadb55-67e7-4167-9faa-b99eb39d0513.jpg) |
-| 6 | 2026-12-22 | [红楼美食图鉴｜枣泥山药糕](cases/cms-6ee2e7e8/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2134279764160774435) · [R2](https://awesome.raphael.app/materials/59408a7f-931c-45a9-b080-9074c82b2e43.jpg) |
-| 7 | 2026-12-22 | [红楼美食图鉴｜酒酿清蒸鸭子](cases/cms-c32519d9/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2134279764160774435) · [R2](https://awesome.raphael.app/materials/ac32042f-2760-42c7-b344-b991eb3c0ce6.jpg) |
-| 8 | 2026-12-22 | [红楼美食图鉴｜桂花糖蒸新栗粉糕](cases/cms-6f67c5e4/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2134279764160774435) · [R2](https://awesome.raphael.app/materials/959a9cdd-fd9d-4e67-838e-64ef81c88bae.jpg) |
-| 9 | 2026-12-22 | [红楼美食图鉴｜火腿鲜笋汤](cases/cms-92f2d119/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2134279764160774435) · [R2](https://awesome.raphael.app/materials/cec07122-1f3a-48cc-aecb-6d90b8015eca.jpg) |
-| 10 | 2026-12-22 | [红楼美食图鉴｜烤鹿肉](cases/cms-104135ce/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2134279764160774435) · [R2](https://awesome.raphael.app/materials/e2fe2b20-435f-44a2-aa6f-bf86b5ea1559.jpg) |
-| 11 | 2026-12-22 | [红楼美食图鉴｜蒸螃蟹](cases/cms-a246183b/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2134279764160774435) · [R2](https://awesome.raphael.app/materials/e5ade5da-a6ff-4722-bad3-dfff58353cb1.jpg) |
-| 12 | 2026-12-22 | [红楼美食图鉴｜豆腐皮包子](cases/cms-2ebf9e5d/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2134279764160774435) · [R2](https://awesome.raphael.app/materials/49c43c90-9a96-4e92-a023-a06d74fe040e.jpg) |
-| 13 | 2026-12-22 | [半Q版搪胶手办 · 图 6](cases/cms-2d47b47d/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129450298100121802) · [R2](https://awesome.raphael.app/materials/18748dbf-35af-45e2-81fe-6ad3b82ee953.jpg) |
-| 14 | 2026-12-22 | [半Q版搪胶手办 · 图 5](cases/cms-c8378475/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129450298100121802) · [R2](https://awesome.raphael.app/materials/ca0aa070-4c19-46bb-bbeb-c7de05022bac.jpg) |
-| 15 | 2026-12-22 | [半Q版搪胶手办 · 图 4](cases/cms-5cab202c/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129450298100121802) · [R2](https://awesome.raphael.app/materials/9a05b8cb-19bd-4758-bca5-6c3a00cff47b.jpg) |
-| 16 | 2026-12-22 | [半Q版搪胶手办 · 图 3](cases/cms-aab06c61/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129450298100121802) · [R2](https://awesome.raphael.app/materials/6daac5aa-c732-474f-9796-40440805ea6e.jpg) |
-| 17 | 2026-12-22 | [半Q版搪胶手办 · 图 2](cases/cms-90a061e7/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129450298100121802) · [R2](https://awesome.raphael.app/materials/a0aa9ae6-1cfc-4820-a10e-624e6c4d0303.jpg) |
-| 18 | 2026-12-22 | [半Q版搪胶手办 · 图 1](cases/cms-e9697fca/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129450298100121802) · [R2](https://awesome.raphael.app/materials/1ae44833-dd9a-4396-9062-bfabda19d29a.jpg) |
-| 19 | 2026-12-22 | [搪瓷日用品角色印花 · 图 10](cases/cms-4753dca8/README.zh-CN.md) | 品牌与商品 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127733435414515983) · [R2](https://awesome.raphael.app/materials/42d79e5b-0a9d-439b-8628-b3ad95f3e4d9.jpg) |
-| 20 | 2026-12-22 | [搪瓷日用品角色印花 · 图 9](cases/cms-0fa772a5/README.zh-CN.md) | 品牌与商品 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127733435414515983) · [R2](https://awesome.raphael.app/materials/8753b854-4586-43d8-be99-b7e5744ae896.jpg) |
+| 1 | 2026-12-23 | [浪花边的深绿泳装人像](cases/cms-493ad2a0/README.zh-CN.md) | 品牌与商品 | [@sammgrowth](https://x.com/sammgrowth) | [原帖](https://x.com/sammgrowth/status/2129829698389823912) · [R2](https://awesome.raphael.app/materials/49873367-4d47-4877-bd96-0a8d62ab1173.jpg) |
+| 2 | 2026-12-22 | [午后阳光下的薄荷绿卫衣人像](cases/cms-f1633f3b/README.zh-CN.md) | 室内与建筑 | [@alanblogsooooo](https://x.com/alanblogsooooo) | [原帖](https://x.com/alanblogsooooo/status/2132310422888067409) · [R2](https://awesome.raphael.app/materials/81be15b2-ee3d-4e82-a5c3-5c7b67ca0c94.jpg) |
+| 3 | 2026-12-22 | [2B 的几何切片波普海报](cases/cms-65611281/README.zh-CN.md) | SVG 与设计素材 | [@spark_chenlin](https://x.com/spark_chenlin) | [原帖](https://x.com/spark_chenlin/status/2134287651046097087) · [R2](https://awesome.raphael.app/materials/df02dd28-5368-482a-a9e3-eefa1f95e26a.jpg) |
+| 4 | 2026-12-22 | [卡芙卡的几何切片波普海报](cases/cms-901f71b6/README.zh-CN.md) | SVG 与设计素材 | [@spark_chenlin](https://x.com/spark_chenlin) | [原帖](https://x.com/spark_chenlin/status/2134287651046097087) · [R2](https://awesome.raphael.app/materials/b33bff78-4c0f-405a-840f-22db8cbb1dda.jpg) |
+| 5 | 2026-12-22 | [雷电将军的几何切片波普海报](cases/cms-1a67b230/README.zh-CN.md) | SVG 与设计素材 | [@spark_chenlin](https://x.com/spark_chenlin) | [原帖](https://x.com/spark_chenlin/status/2134287651046097087) · [R2](https://awesome.raphael.app/materials/2b9996bb-9a54-4946-aa2c-e57c3eabf0f1.jpg) |
+| 6 | 2026-12-22 | [红楼美食图鉴｜碧粳粥](cases/cms-7e714c22/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2134279764160774435) · [R2](https://awesome.raphael.app/materials/c7ee1170-785d-4208-8cbf-99db773b994a.jpg) |
+| 7 | 2026-12-22 | [红楼美食图鉴｜藕粉桂糖糕](cases/cms-15c2475b/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2134279764160774435) · [R2](https://awesome.raphael.app/materials/8bfadb55-67e7-4167-9faa-b99eb39d0513.jpg) |
+| 8 | 2026-12-22 | [红楼美食图鉴｜枣泥山药糕](cases/cms-6ee2e7e8/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2134279764160774435) · [R2](https://awesome.raphael.app/materials/59408a7f-931c-45a9-b080-9074c82b2e43.jpg) |
+| 9 | 2026-12-22 | [红楼美食图鉴｜酒酿清蒸鸭子](cases/cms-c32519d9/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2134279764160774435) · [R2](https://awesome.raphael.app/materials/ac32042f-2760-42c7-b344-b991eb3c0ce6.jpg) |
+| 10 | 2026-12-22 | [红楼美食图鉴｜桂花糖蒸新栗粉糕](cases/cms-6f67c5e4/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2134279764160774435) · [R2](https://awesome.raphael.app/materials/959a9cdd-fd9d-4e67-838e-64ef81c88bae.jpg) |
+| 11 | 2026-12-22 | [红楼美食图鉴｜火腿鲜笋汤](cases/cms-92f2d119/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2134279764160774435) · [R2](https://awesome.raphael.app/materials/cec07122-1f3a-48cc-aecb-6d90b8015eca.jpg) |
+| 12 | 2026-12-22 | [红楼美食图鉴｜烤鹿肉](cases/cms-104135ce/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2134279764160774435) · [R2](https://awesome.raphael.app/materials/e2fe2b20-435f-44a2-aa6f-bf86b5ea1559.jpg) |
+| 13 | 2026-12-22 | [红楼美食图鉴｜蒸螃蟹](cases/cms-a246183b/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2134279764160774435) · [R2](https://awesome.raphael.app/materials/e5ade5da-a6ff-4722-bad3-dfff58353cb1.jpg) |
+| 14 | 2026-12-22 | [红楼美食图鉴｜豆腐皮包子](cases/cms-2ebf9e5d/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2134279764160774435) · [R2](https://awesome.raphael.app/materials/49c43c90-9a96-4e92-a023-a06d74fe040e.jpg) |
+| 15 | 2026-12-22 | [半Q版搪胶手办 · 图 6](cases/cms-2d47b47d/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129450298100121802) · [R2](https://awesome.raphael.app/materials/18748dbf-35af-45e2-81fe-6ad3b82ee953.jpg) |
+| 16 | 2026-12-22 | [半Q版搪胶手办 · 图 5](cases/cms-c8378475/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129450298100121802) · [R2](https://awesome.raphael.app/materials/ca0aa070-4c19-46bb-bbeb-c7de05022bac.jpg) |
+| 17 | 2026-12-22 | [半Q版搪胶手办 · 图 4](cases/cms-5cab202c/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129450298100121802) · [R2](https://awesome.raphael.app/materials/9a05b8cb-19bd-4758-bca5-6c3a00cff47b.jpg) |
+| 18 | 2026-12-22 | [半Q版搪胶手办 · 图 3](cases/cms-aab06c61/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129450298100121802) · [R2](https://awesome.raphael.app/materials/6daac5aa-c732-474f-9796-40440805ea6e.jpg) |
+| 19 | 2026-12-22 | [半Q版搪胶手办 · 图 2](cases/cms-90a061e7/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129450298100121802) · [R2](https://awesome.raphael.app/materials/a0aa9ae6-1cfc-4820-a10e-624e6c4d0303.jpg) |
+| 20 | 2026-12-22 | [半Q版搪胶手办 · 图 1](cases/cms-e9697fca/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2129450298100121802) · [R2](https://awesome.raphael.app/materials/1ae44833-dd9a-4396-9062-bfabda19d29a.jpg) |
 
-上方展示最新 20 / 898 条 CMS 同步素材；完整记录请查看[分页总索引](docs/ALL_CASES.zh-CN.md)或 [`content/cms-materials.json`](content/cms-materials.json)。
+上方展示最新 20 / 900 条 CMS 同步素材；完整记录请查看[分页总索引](docs/ALL_CASES.zh-CN.md)或 [`content/cms-materials.json`](content/cms-materials.json)。
 
 <a id="using"></a>
 
