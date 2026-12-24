@@ -58,7 +58,7 @@ Neden web sitesinde oluşturmalısınız?
 
 ## 🏷️ Kategoriye göre göz atın
 
-[Tümü (1072)](README.md#all-cases) · [Afişler ve tipografi (378)](README.md#category-posters-typography) · [Karakterler ve tutarlılık (291)](README.md#category-characters-consistency) · [Marka ve ürün görselleri (162)](README.md#category-brand-products) · [GIF ve animasyon (95)](README.md#category-gif-animation) · [SVG ve tasarım varlıkları (74)](README.md#category-svg-design-assets) · [İnfografikler (33)](README.md#category-infographics) · [İç mekân ve mimari (22)](README.md#category-interiors-architecture) · [İşaretleme ve hedefli düzenlemeler (17)](README.md#category-markup-edits)
+[Tümü (1075)](README.md#all-cases) · [Afişler ve tipografi (378)](README.md#category-posters-typography) · [Karakterler ve tutarlılık (293)](README.md#category-characters-consistency) · [Marka ve ürün görselleri (163)](README.md#category-brand-products) · [GIF ve animasyon (95)](README.md#category-gif-animation) · [SVG ve tasarım varlıkları (74)](README.md#category-svg-design-assets) · [İnfografikler (33)](README.md#category-infographics) · [İç mekân ve mimari (22)](README.md#category-interiors-architecture) · [İşaretleme ve hedefli düzenlemeler (17)](README.md#category-markup-edits)
 
 <a id="contents"></a>
 
@@ -154,12 +154,12 @@ curl https://api.openai.com/v1/images/generations \
 
 | **Ölçüt** | **Sayı** |
 | --- | --- |
-| 📝 Toplam istem | **1070** |
+| 📝 Toplam istem | **1073** |
 | ⭐ Öne çıkanlar | **12** |
-| 🗂️ CMS materyal sayısı | **943** |
-| 🔄 Son güncelleme | **2026-12-24 UTC 11:28:59** |
+| 🗂️ CMS materyal sayısı | **946** |
+| 🔄 Son güncelleme | **2026-12-24 UTC 18:44:56** |
 
-<!-- cms-stats 943 2026-12-24T11:28:59Z -->
+<!-- cms-stats 946 2026-12-24T18:44:56Z -->
 
 <a id="featured"></a>
 
@@ -537,28 +537,28 @@ Video önizlemeleri ilk sabit karedir; hareketi görmek için bağlantılı dosy
 
 ## 📋 Tüm örnekler
 
-Bu yerelleştirilmiş sürüm çevrilmiş genel bakışı, API hızlı başlangıcını, canlı istatistikleri ve öne çıkan tüm örnekleri içerir. Çevrilmemiş İngilizce istemlerin 14 dosyada tekrarlanmasını önlemek için aşağıdaki kategorilerden tüm 1072 örneğe geçin veya yerelleştirilmiş web galerisini açın.
+Bu yerelleştirilmiş sürüm çevrilmiş genel bakışı, API hızlı başlangıcını, canlı istatistikleri ve öne çıkan tüm örnekleri içerir. Çevrilmemiş İngilizce istemlerin 14 dosyada tekrarlanmasını önlemek için aşağıdaki kategorilerden tüm 1075 örneğe geçin veya yerelleştirilmiş web galerisini açın.
 
 | Kategori | Örnek sayısı | Örnekleri incele |
 | --- | ---: | --- |
 | Afişler ve tipografi | **378** | [İngilizce okuyun](README.md#category-posters-typography) |
-| Karakterler ve tutarlılık | **291** | [İngilizce okuyun](README.md#category-characters-consistency) |
-| Marka ve ürün görselleri | **162** | [İngilizce okuyun](README.md#category-brand-products) |
+| Karakterler ve tutarlılık | **293** | [İngilizce okuyun](README.md#category-characters-consistency) |
+| Marka ve ürün görselleri | **163** | [İngilizce okuyun](README.md#category-brand-products) |
 | GIF ve animasyon | **95** | [İngilizce okuyun](README.md#category-gif-animation) |
 | SVG ve tasarım varlıkları | **74** | [İngilizce okuyun](README.md#category-svg-design-assets) |
 | İnfografikler | **33** | [İngilizce okuyun](README.md#category-infographics) |
 | İç mekân ve mimari | **22** | [İngilizce okuyun](README.md#category-interiors-architecture) |
 | İşaretleme ve hedefli düzenlemeler | **17** | [İngilizce okuyun](README.md#category-markup-edits) |
 
-**[👉 İngilizce tam koleksiyonu görüntüle (tüm 1072 örnek) →](README.md#all-cases)**
+**[👉 İngilizce tam koleksiyonu görüntüle (tüm 1075 örnek) →](README.md#all-cases)**
 
 [Raphael Türkçe web galerisini aç ↗](https://raphael.app/tr/gpt-image-2-6-prompts?utm_source=github&utm_medium=repository&utm_campaign=gpt_image_2_6_launch&utm_content=localized_all_cases&utm_term=tr-TR)
 
 <a id="cms-latest"></a>
 
-## 🆕 Son eklenenler (943)
+## 🆕 Son eklenenler (946)
 
-[Son eklenenler (943) →](README.md#cms-latest)
+[Son eklenenler (946) →](README.md#cms-latest)
 
 <a id="using"></a>
 
