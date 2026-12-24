@@ -25,7 +25,7 @@
 
 | 去重案例总数 | CMS 同步记录 | 最后同步（UTC） | 最后同步（北京时间） | 完整索引 |
 | ---: | ---: | --- | --- | --- |
-| **1048** | **919** | `2026-12-23 18:59:32` | `2026-12-24 02:59:32` | [浏览全部 1048 个案例 →](docs/ALL_CASES.zh-CN.md) |
+| **1059** | **930** | `2026-12-24 00:21:39` | `2026-12-24 08:21:39` | [浏览全部 1059 个案例 →](docs/ALL_CASES.zh-CN.md) |
 
 ---
 
@@ -58,7 +58,7 @@
 
 ## 🏷️ 按分类浏览
 
-[全部 (1048)](#all-cases) · [海报与文字排版 (372)](#category-posters-typography) · [角色与一致性 (277)](#category-characters-consistency) · [品牌与商品 (161)](#category-brand-products) · [GIF 与动画 (95)](#category-gif-animation) · [SVG 与设计素材 (72)](#category-svg-design-assets) · [信息图 (32)](#category-infographics) · [室内与建筑 (22)](#category-interiors-architecture) · [标注与局部编辑 (17)](#category-markup-edits)
+[全部 (1059)](#all-cases) · [海报与文字排版 (377)](#category-posters-typography) · [角色与一致性 (283)](#category-characters-consistency) · [品牌与商品 (161)](#category-brand-products) · [GIF 与动画 (95)](#category-gif-animation) · [SVG 与设计素材 (72)](#category-svg-design-assets) · [信息图 (32)](#category-infographics) · [室内与建筑 (22)](#category-interiors-architecture) · [标注与局部编辑 (17)](#category-markup-edits)
 
 <a id="contents"></a>
 
@@ -154,14 +154,14 @@ curl https://api.openai.com/v1/images/generations \
 
 | **指标** | **数量** |
 | --- | --- |
-| 📝 提示词总数 | **1046** |
+| 📝 提示词总数 | **1057** |
 | ⭐ 精选 | **12** |
-| 🗂️ CMS 素材总数 | **919** |
-| 🔄 最后更新 | **2026年12月23日星期三 UTC 18:59:32** |
-| 📚 去重案例总数 | **1048**（158 精选 + 890 CMS 新增；29 条与精选同源合并） |
-| 📂 完整分页目录 | [全部 1048 个案例（分页直出，&lt;=96 KB）](docs/ALL_CASES.zh-CN.md) · [按分类目录](#all-cases) |
+| 🗂️ CMS 素材总数 | **930** |
+| 🔄 最后更新 | **2026年12月24日星期四 UTC 00:21:39** |
+| 📚 去重案例总数 | **1059**（158 精选 + 901 CMS 新增；29 条与精选同源合并） |
+| 📂 完整分页目录 | [全部 1059 个案例（分页直出，&lt;=96 KB）](docs/ALL_CASES.zh-CN.md) · [按分类目录](#all-cases) |
 
-<!-- cms-stats 919 2026-12-23T18:59:32Z -->
+<!-- cms-stats 930 2026-12-24T00:21:39Z -->
 
 <a id="featured"></a>
 
@@ -544,15 +544,15 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 | 分类 | 精选 | CMS 新增 | 合计 | 分类目录 |
 | --- | ---: | ---: | ---: | --- |
 | <a id="category-brand-products"></a>品牌与商品 | 8 | 153 | **161** | [查看分类 →](categories/brand-products.zh-CN.md) |
-| <a id="category-posters-typography"></a>海报与文字排版 | 9 | 363 | **372** | [查看分类 →](categories/posters-typography.zh-CN.md) |
+| <a id="category-posters-typography"></a>海报与文字排版 | 9 | 368 | **377** | [查看分类 →](categories/posters-typography.zh-CN.md) |
 | <a id="category-infographics"></a>信息图 | 8 | 24 | **32** | [查看分类 →](categories/infographics.zh-CN.md) |
 | <a id="category-interiors-architecture"></a>室内与建筑 | 3 | 19 | **22** | [查看分类 →](categories/interiors-architecture.zh-CN.md) |
-| <a id="category-characters-consistency"></a>角色与一致性 | 26 | 251 | **277** | [查看分类 →](categories/characters-consistency.zh-CN.md) |
+| <a id="category-characters-consistency"></a>角色与一致性 | 26 | 257 | **283** | [查看分类 →](categories/characters-consistency.zh-CN.md) |
 | <a id="category-markup-edits"></a>标注与局部编辑 | 11 | 6 | **17** | [查看分类 →](categories/markup-edits.zh-CN.md) |
 | <a id="category-svg-design-assets"></a>SVG 与设计素材 | 4 | 68 | **72** | [查看分类 →](categories/svg-design-assets.zh-CN.md) |
 | <a id="category-gif-animation"></a>GIF 与动画 | 89 | 6 | **95** | [查看分类 →](categories/gif-animation.zh-CN.md) |
 
-**[👉 浏览全部 1048 个去重案例（完整分页目录）→](docs/ALL_CASES.zh-CN.md)**
+**[👉 浏览全部 1059 个去重案例（完整分页目录）→](docs/ALL_CASES.zh-CN.md)**
 
 <a id="collection"></a>
 
@@ -562,49 +562,49 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 
 <a id="cms-latest"></a>
 
-## 🆕 最近收录 (919)
+## 🆕 最近收录 (930)
 
 由 GitHub Actions 从 Directus CMS 自动拉取至 `content/cms-materials.json`。图片均使用第一方 R2 外链加载不撑爆仓库，每条素材都在 `cases/cms-*/` 生成独立详情页。
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-28245b0a/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/971d3337-4c28-4db4-bc4c-c9cd06b37968.jpg" alt="红色墨镜暗调棚拍人像" width="360" /></a><br /><strong><a href="cases/cms-28245b0a/README.zh-CN.md">红色墨镜暗调棚拍人像</a></strong><br /><sub>品牌与商品 · 2026-12-23 · @rovvmut_</sub><br /><sub>Ultra-realistic cinematic fashion portrait of a handsome young man with thick, messy, wavy dark brown hair, a defined jawline, subtle stu…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-27a9e4e3/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/a949d704-7d2c-4f9b-a059-b89a6bb4bf64.jpg" alt="《我的世界》方块世界截图" width="360" /></a><br /><strong><a href="cases/cms-27a9e4e3/README.zh-CN.md">《我的世界》方块世界截图</a></strong><br /><sub>角色与一致性 · 2026-12-23 · @Angaisb_</sub><br /><sub>Screenshot of Minecraft</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-cc333d3a/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/a51b504b-5284-4486-85df-a7646753db4a.jpg" alt="叶脉微缩世界｜粉色叶片里的蘑菇" width="360" /></a><br /><strong><a href="cases/cms-cc333d3a/README.zh-CN.md">叶脉微缩世界｜粉色叶片里的蘑菇</a></strong><br /><sub>角色与一致性 · 2026-12-24 · @DeepBlueX0</sub><br /><sub>光之子（Sky Kid） × Botanical Skeleton Art 植物葉脈藝術 × Transmitted Light 透射光藝術 × Miniature Art 微縮藝術。  每張獨立抽取一種具有獨特葉脈結構的植物，將巨大的半透明葉片轉化為光之子所處的微縮世界。…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-9e108492/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/b1f1ce34-500a-4551-97c1-911c890de962.jpg" alt="叶脉微缩世界｜金光下的叶脉桥" width="360" /></a><br /><strong><a href="cases/cms-9e108492/README.zh-CN.md">叶脉微缩世界｜金光下的叶脉桥</a></strong><br /><sub>角色与一致性 · 2026-12-24 · @DeepBlueX0</sub><br /><sub>光之子（Sky Kid） × Botanical Skeleton Art 植物葉脈藝術 × Transmitted Light 透射光藝術 × Miniature Art 微縮藝術。  每張獨立抽取一種具有獨特葉脈結構的植物，將巨大的半透明葉片轉化為光之子所處的微縮世界。…</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-e2e96e26/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/03c53449-76a8-4ec8-bdb4-ea64c41f5c31.jpg" alt="罗马复古手绘旅行海报" width="360" /></a><br /><strong><a href="cases/cms-e2e96e26/README.zh-CN.md">罗马复古手绘旅行海报</a></strong><br /><sub>SVG 与设计素材 · 2026-12-23 · @Aiwithkami</sub><br /><sub>INTERNATIONAL CITY TRAVEL ART PRINT COLLECTION  Create a charming, vintage-inspired travel poster featuring [CITY / COUNTRY], illustrated…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-efe0fa27/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/1fc1c9f3-bc24-489e-8d27-90e210ea5899.jpg" alt="巴黎复古手绘旅行海报" width="360" /></a><br /><strong><a href="cases/cms-efe0fa27/README.zh-CN.md">巴黎复古手绘旅行海报</a></strong><br /><sub>SVG 与设计素材 · 2026-12-23 · @Aiwithkami</sub><br /><sub>INTERNATIONAL CITY TRAVEL ART PRINT COLLECTION  Create a charming, vintage-inspired travel poster featuring [CITY / COUNTRY], illustrated…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-aa373202/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/e9d0d338-49ff-4a0b-996b-3c13523c0594.jpg" alt="冬至宋锦海报｜星夜暖窗" width="360" /></a><br /><strong><a href="cases/cms-aa373202/README.zh-CN.md">冬至宋锦海报｜星夜暖窗</a></strong><br /><sub>海报与文字排版 · 2026-12-24 · @DeepBlueX0</sub><br /><sub>中國二十四節氣 × Song Brocade 宋錦藝術 × 宋畫留白 × 東方文字藝術。  中國傳統節氣：冬至。  以陰極陽生、寒中有暖為創作意境，自由選擇三種具有冬至代表性與東方美感的自然物象或民俗元素。  以素色絲絹為底，將冬至文字與時令物象共同織入局部錦紋，使文字筆畫…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-b41f2fba/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/af91fb52-654c-479a-b941-fde0197b0e48.jpg" alt="冬至宋锦海报｜金绢汤圆" width="360" /></a><br /><strong><a href="cases/cms-b41f2fba/README.zh-CN.md">冬至宋锦海报｜金绢汤圆</a></strong><br /><sub>海报与文字排版 · 2026-12-24 · @DeepBlueX0</sub><br /><sub>中國二十四節氣 × Song Brocade 宋錦藝術 × 宋畫留白 × 東方文字藝術。  中國傳統節氣：冬至。  以陰極陽生、寒中有暖為創作意境，自由選擇三種具有冬至代表性與東方美感的自然物象或民俗元素。  以素色絲絹為底，將冬至文字與時令物象共同織入局部錦紋，使文字筆畫…</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-c55b2e82/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/0a978d92-e7b5-40c9-8069-bc12d7c41568.jpg" alt="东京复古手绘旅行海报" width="360" /></a><br /><strong><a href="cases/cms-c55b2e82/README.zh-CN.md">东京复古手绘旅行海报</a></strong><br /><sub>SVG 与设计素材 · 2026-12-23 · @Aiwithkami</sub><br /><sub>INTERNATIONAL CITY TRAVEL ART PRINT COLLECTION  Create a charming, vintage-inspired travel poster featuring [CITY / COUNTRY], illustrated…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-97204210/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/a7d8e0f1-f179-4aab-94ae-d93fa20cd799.jpg" alt="走查的速度｜深棕发动漫海报" width="360" /></a><br /><strong><a href="cases/cms-97204210/README.zh-CN.md">走查的速度｜深棕发动漫海报</a></strong><br /><sub>海报与文字排版 · 2026-12-23 · @DeepBlueX0</sub><br /><sub>千禧年经典动漫档案 × 递归复印失真 × 先锋字体实验 × 艺术出版海报。  一张仿佛从2003年日本动漫杂志中发现、又经过多轮数字加工的实验海报。  画面主体为一位具有鲜明辨识度的成年动漫女性角色肖像。保留角色的经典发色、眼睛、发饰和局部服装特征。  人物面部局部经过重复…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-ff92e147/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/29459fb9-fefe-4cbc-8961-fcc57f2fc00f.jpg" alt="冬至宋锦海报｜日影与长线" width="360" /></a><br /><strong><a href="cases/cms-ff92e147/README.zh-CN.md">冬至宋锦海报｜日影与长线</a></strong><br /><sub>海报与文字排版 · 2026-12-24 · @DeepBlueX0</sub><br /><sub>中國二十四節氣 × Song Brocade 宋錦藝術 × 宋畫留白 × 東方文字藝術。  中國傳統節氣：冬至。  以陰極陽生、寒中有暖為創作意境，自由選擇三種具有冬至代表性與東方美感的自然物象或民俗元素。  以素色絲絹為底，將冬至文字與時令物象共同織入局部錦紋，使文字筆畫…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-16e4bd44/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/1fc9e6bd-f1a9-4835-a8d7-6d745d7ac288.jpg" alt="冬至宋锦海报｜紫绢雪景" width="360" /></a><br /><strong><a href="cases/cms-16e4bd44/README.zh-CN.md">冬至宋锦海报｜紫绢雪景</a></strong><br /><sub>海报与文字排版 · 2026-12-24 · @DeepBlueX0</sub><br /><sub>中國二十四節氣 × Song Brocade 宋錦藝術 × 宋畫留白 × 東方文字藝術。  中國傳統節氣：冬至。  以陰極陽生、寒中有暖為創作意境，自由選擇三種具有冬至代表性與東方美感的自然物象或民俗元素。  以素色絲絹為底，將冬至文字與時令物象共同織入局部錦紋，使文字筆畫…</sub></td>
 </tr>
 </table>
 
 | # | 收录日期 | 案例 | 分类 | 作者 | 原始来源 |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-23 | [红色墨镜暗调棚拍人像](cases/cms-28245b0a/README.zh-CN.md) | 品牌与商品 | [@rovvmut_](https://x.com/rovvmut_) | [原帖](https://x.com/rovvmut_/status/2130514411542696435) · [R2](https://awesome.raphael.app/materials/971d3337-4c28-4db4-bc4c-c9cd06b37968.jpg) |
-| 2 | 2026-12-23 | [《我的世界》方块世界截图](cases/cms-27a9e4e3/README.zh-CN.md) | 角色与一致性 | [@Angaisb_](https://x.com/Angaisb_) | [原帖](https://x.com/Angaisb_/status/2130342931278291325) · [R2](https://awesome.raphael.app/materials/a949d704-7d2c-4f9b-a059-b89a6bb4bf64.jpg) |
-| 3 | 2026-12-23 | [罗马复古手绘旅行海报](cases/cms-e2e96e26/README.zh-CN.md) | SVG 与设计素材 | [@Aiwithkami](https://x.com/Aiwithkami) | [原帖](https://x.com/Aiwithkami/status/2124401464932184540) · [R2](https://awesome.raphael.app/materials/03c53449-76a8-4ec8-bdb4-ea64c41f5c31.jpg) |
-| 4 | 2026-12-23 | [巴黎复古手绘旅行海报](cases/cms-efe0fa27/README.zh-CN.md) | SVG 与设计素材 | [@Aiwithkami](https://x.com/Aiwithkami) | [原帖](https://x.com/Aiwithkami/status/2124401464932184540) · [R2](https://awesome.raphael.app/materials/1fc1c9f3-bc24-489e-8d27-90e210ea5899.jpg) |
-| 5 | 2026-12-23 | [东京复古手绘旅行海报](cases/cms-c55b2e82/README.zh-CN.md) | SVG 与设计素材 | [@Aiwithkami](https://x.com/Aiwithkami) | [原帖](https://x.com/Aiwithkami/status/2124401464932184540) · [R2](https://awesome.raphael.app/materials/0a978d92-e7b5-40c9-8069-bc12d7c41568.jpg) |
-| 6 | 2026-12-23 | [走查的速度｜深棕发动漫海报](cases/cms-97204210/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2122850410411221406) · [R2](https://awesome.raphael.app/materials/a7d8e0f1-f179-4aab-94ae-d93fa20cd799.jpg) |
-| 7 | 2026-12-23 | [遥远的残像｜金发动漫海报](cases/cms-19ac9171/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2122850410411221406) · [R2](https://awesome.raphael.app/materials/d0c5f509-e962-4e98-a25f-ca62c5ddd0ce.jpg) |
-| 8 | 2026-12-23 | [反转之声｜白发动漫海报](cases/cms-a7ab16a9/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2122850410411221406) · [R2](https://awesome.raphael.app/materials/87018024-21bb-40c1-be52-9f3548b9d70e.jpg) |
-| 9 | 2026-12-23 | [复印的痕迹｜侧脸动漫海报](cases/cms-4ac1b207/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2122850410411221406) · [R2](https://awesome.raphael.app/materials/1cb6488a-b851-442e-bb1a-43ae3e2563f6.jpg) |
-| 10 | 2026-12-23 | [复印的陷阱｜卷发动漫海报](cases/cms-51d5a90b/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2122850410411221406) · [R2](https://awesome.raphael.app/materials/f94c363c-3dcf-46d7-ba34-fd4ea93c56d1.jpg) |
-| 11 | 2026-12-23 | [残光的证言｜银发动漫海报](cases/cms-be247cb9/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2122850410411221406) · [R2](https://awesome.raphael.app/materials/00eac71d-316b-438e-b5be-673505b4fe2a.jpg) |
-| 12 | 2026-12-23 | [记忆的断片｜斗笠动漫海报](cases/cms-7b18a14f/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2122850410411221406) · [R2](https://awesome.raphael.app/materials/662ed939-d952-41d4-b811-56fa439a067c.jpg) |
-| 13 | 2026-12-23 | [残像的记录｜红衣动漫海报](cases/cms-0de24ba5/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2122850410411221406) · [R2](https://awesome.raphael.app/materials/58cb435f-6c11-4077-a7ad-5b2546ecc52d.jpg) |
-| 14 | 2026-12-23 | [窗边吹泡泡的女子](cases/cms-9deec76b/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2135393146884481295) · [R2](https://awesome.raphael.app/materials/f0f1101c-26ac-4d4c-a1af-4d8a5d652805.jpg) |
-| 15 | 2026-12-23 | [桌边专注的蓝衣女子](cases/cms-188126b7/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2135393146884481295) · [R2](https://awesome.raphael.app/materials/a25b247a-5771-4dc2-9bf5-299541f5ab8b.jpg) |
-| 16 | 2026-12-23 | [绿叶间的金发人像](cases/cms-1a8454a3/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2135393146884481295) · [R2](https://awesome.raphael.app/materials/f77fca77-f871-4dfa-ae5f-b20f9ed13faa.jpg) |
-| 17 | 2026-12-23 | [橙皮螺旋旁的笑颜](cases/cms-4c57b9b6/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2135393146884481295) · [R2](https://awesome.raphael.app/materials/5eb63d7c-da86-4d35-be33-778ac8a54199.jpg) |
-| 18 | 2026-12-23 | [花枝旁的晨光人像](cases/cms-b0592a82/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2135393146884481295) · [R2](https://awesome.raphael.app/materials/34b18f72-bb0e-4616-a4a4-ca90a6c21412.jpg) |
-| 19 | 2026-12-23 | [窗边仰望的人像](cases/cms-351a9d3f/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2135393146884481295) · [R2](https://awesome.raphael.app/materials/ed69658f-9b84-4adf-8718-3cb2fd160c3f.jpg) |
-| 20 | 2026-12-23 | [浪花边的深绿泳装人像](cases/cms-493ad2a0/README.zh-CN.md) | 品牌与商品 | [@sammgrowth](https://x.com/sammgrowth) | [原帖](https://x.com/sammgrowth/status/2129829698389823912) · [R2](https://awesome.raphael.app/materials/49873367-4d47-4877-bd96-0a8d62ab1173.jpg) |
+| 1 | 2026-12-24 | [叶脉微缩世界｜粉色叶片里的蘑菇](cases/cms-cc333d3a/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2135191726281433577) · [R2](https://awesome.raphael.app/materials/a51b504b-5284-4486-85df-a7646753db4a.jpg) |
+| 2 | 2026-12-24 | [叶脉微缩世界｜金光下的叶脉桥](cases/cms-9e108492/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2135191726281433577) · [R2](https://awesome.raphael.app/materials/b1f1ce34-500a-4551-97c1-911c890de962.jpg) |
+| 3 | 2026-12-24 | [冬至宋锦海报｜星夜暖窗](cases/cms-aa373202/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2135285260913193067) · [R2](https://awesome.raphael.app/materials/e9d0d338-49ff-4a0b-996b-3c13523c0594.jpg) |
+| 4 | 2026-12-24 | [冬至宋锦海报｜金绢汤圆](cases/cms-b41f2fba/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2135285260913193067) · [R2](https://awesome.raphael.app/materials/af91fb52-654c-479a-b941-fde0197b0e48.jpg) |
+| 5 | 2026-12-24 | [冬至宋锦海报｜日影与长线](cases/cms-ff92e147/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2135285260913193067) · [R2](https://awesome.raphael.app/materials/29459fb9-fefe-4cbc-8961-fcc57f2fc00f.jpg) |
+| 6 | 2026-12-24 | [冬至宋锦海报｜紫绢雪景](cases/cms-16e4bd44/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2135285260913193067) · [R2](https://awesome.raphael.app/materials/1fc9e6bd-f1a9-4835-a8d7-6d745d7ac288.jpg) |
+| 7 | 2026-12-24 | [冬至宋锦海报｜雪松与初阳](cases/cms-0c373e5b/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2135285260913193067) · [R2](https://awesome.raphael.app/materials/b7640db5-3b3c-4683-a4e7-9f2d5e891c0c.jpg) |
+| 8 | 2026-12-23 | [紫色缎带的开片青瓷胸像](cases/cms-fd2e8ed1/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127333312297378099) · [R2](https://awesome.raphael.app/materials/c9603779-60a7-44dd-ac4f-f33a3fec3d7b.jpg) |
+| 9 | 2026-12-23 | [玫瑰发饰的开片青瓷胸像](cases/cms-7491c3ae/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127333312297378099) · [R2](https://awesome.raphael.app/materials/a5c7398e-189e-436e-bc1f-70bca4ca14dd.jpg) |
+| 10 | 2026-12-23 | [骨盔绿发的开片青瓷胸像](cases/cms-9af62e49/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127333312297378099) · [R2](https://awesome.raphael.app/materials/a2d27935-b49a-4721-8391-13c99e78b855.jpg) |
+| 11 | 2026-12-23 | [黑色眼罩的开片青瓷胸像](cases/cms-0245b155/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2127333312297378099) · [R2](https://awesome.raphael.app/materials/2fd48599-cf0c-47e5-9dc7-778b956e64c4.jpg) |
+| 12 | 2026-12-23 | [红色墨镜暗调棚拍人像](cases/cms-28245b0a/README.zh-CN.md) | 品牌与商品 | [@rovvmut_](https://x.com/rovvmut_) | [原帖](https://x.com/rovvmut_/status/2130514411542696435) · [R2](https://awesome.raphael.app/materials/971d3337-4c28-4db4-bc4c-c9cd06b37968.jpg) |
+| 13 | 2026-12-23 | [《我的世界》方块世界截图](cases/cms-27a9e4e3/README.zh-CN.md) | 角色与一致性 | [@Angaisb_](https://x.com/Angaisb_) | [原帖](https://x.com/Angaisb_/status/2130342931278291325) · [R2](https://awesome.raphael.app/materials/a949d704-7d2c-4f9b-a059-b89a6bb4bf64.jpg) |
+| 14 | 2026-12-23 | [罗马复古手绘旅行海报](cases/cms-e2e96e26/README.zh-CN.md) | SVG 与设计素材 | [@Aiwithkami](https://x.com/Aiwithkami) | [原帖](https://x.com/Aiwithkami/status/2124401464932184540) · [R2](https://awesome.raphael.app/materials/03c53449-76a8-4ec8-bdb4-ea64c41f5c31.jpg) |
+| 15 | 2026-12-23 | [巴黎复古手绘旅行海报](cases/cms-efe0fa27/README.zh-CN.md) | SVG 与设计素材 | [@Aiwithkami](https://x.com/Aiwithkami) | [原帖](https://x.com/Aiwithkami/status/2124401464932184540) · [R2](https://awesome.raphael.app/materials/1fc1c9f3-bc24-489e-8d27-90e210ea5899.jpg) |
+| 16 | 2026-12-23 | [东京复古手绘旅行海报](cases/cms-c55b2e82/README.zh-CN.md) | SVG 与设计素材 | [@Aiwithkami](https://x.com/Aiwithkami) | [原帖](https://x.com/Aiwithkami/status/2124401464932184540) · [R2](https://awesome.raphael.app/materials/0a978d92-e7b5-40c9-8069-bc12d7c41568.jpg) |
+| 17 | 2026-12-23 | [走查的速度｜深棕发动漫海报](cases/cms-97204210/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2122850410411221406) · [R2](https://awesome.raphael.app/materials/a7d8e0f1-f179-4aab-94ae-d93fa20cd799.jpg) |
+| 18 | 2026-12-23 | [遥远的残像｜金发动漫海报](cases/cms-19ac9171/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2122850410411221406) · [R2](https://awesome.raphael.app/materials/d0c5f509-e962-4e98-a25f-ca62c5ddd0ce.jpg) |
+| 19 | 2026-12-23 | [反转之声｜白发动漫海报](cases/cms-a7ab16a9/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2122850410411221406) · [R2](https://awesome.raphael.app/materials/87018024-21bb-40c1-be52-9f3548b9d70e.jpg) |
+| 20 | 2026-12-23 | [复印的痕迹｜侧脸动漫海报](cases/cms-4ac1b207/README.zh-CN.md) | 海报与文字排版 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2122850410411221406) · [R2](https://awesome.raphael.app/materials/1cb6488a-b851-442e-bb1a-43ae3e2563f6.jpg) |
 
-上方展示最新 20 / 919 条 CMS 同步素材；完整记录请查看[分页总索引](docs/ALL_CASES.zh-CN.md)或 [`content/cms-materials.json`](content/cms-materials.json)。
+上方展示最新 20 / 930 条 CMS 同步素材；完整记录请查看[分页总索引](docs/ALL_CASES.zh-CN.md)或 [`content/cms-materials.json`](content/cms-materials.json)。
 
 <a id="using"></a>
 
