@@ -58,7 +58,7 @@ Webサイトで作成するメリットは？
 
 ## 🏷️ カテゴリーから探す
 
-[すべて (1059)](README.md#all-cases) · [ポスター・タイポグラフィ (377)](README.md#category-posters-typography) · [キャラクターと一貫性 (283)](README.md#category-characters-consistency) · [ブランド・製品ビジュアル (161)](README.md#category-brand-products) · [GIF・アニメーション (95)](README.md#category-gif-animation) · [SVG・デザイン素材 (72)](README.md#category-svg-design-assets) · [インフォグラフィック (32)](README.md#category-infographics) · [インテリア・建築 (22)](README.md#category-interiors-architecture) · [マークアップ・部分編集 (17)](README.md#category-markup-edits)
+[すべて (1072)](README.md#all-cases) · [ポスター・タイポグラフィ (378)](README.md#category-posters-typography) · [キャラクターと一貫性 (291)](README.md#category-characters-consistency) · [ブランド・製品ビジュアル (162)](README.md#category-brand-products) · [GIF・アニメーション (95)](README.md#category-gif-animation) · [SVG・デザイン素材 (74)](README.md#category-svg-design-assets) · [インフォグラフィック (33)](README.md#category-infographics) · [インテリア・建築 (22)](README.md#category-interiors-architecture) · [マークアップ・部分編集 (17)](README.md#category-markup-edits)
 
 <a id="contents"></a>
 
@@ -154,12 +154,12 @@ curl https://api.openai.com/v1/images/generations \
 
 | **指標** | **件数** |
 | --- | --- |
-| 📝 プロンプト総数 | **1057** |
+| 📝 プロンプト総数 | **1070** |
 | ⭐ 厳選 | **12** |
-| 🗂️ CMS 素材数 | **930** |
-| 🔄 最終更新 | **2026-12-24 UTC 00:21:39** |
+| 🗂️ CMS 素材数 | **943** |
+| 🔄 最終更新 | **2026-12-24 UTC 11:28:59** |
 
-<!-- cms-stats 930 2026-12-24T00:21:39Z -->
+<!-- cms-stats 943 2026-12-24T11:28:59Z -->
 
 <a id="featured"></a>
 
@@ -537,28 +537,28 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 
 ## 📋 すべての事例
 
-この言語版には翻訳済みの概要、API クイックスタート、最新統計、すべての注目作例を収録しています。未翻訳の英語プロンプトの重複を避けるため、全 1059 件の一覧は下のカテゴリ別リンクまたは日本語 Web ギャラリーからご覧ください。
+この言語版には翻訳済みの概要、API クイックスタート、最新統計、すべての注目作例を収録しています。未翻訳の英語プロンプトの重複を避けるため、全 1072 件の一覧は下のカテゴリ別リンクまたは日本語 Web ギャラリーからご覧ください。
 
 | カテゴリー | 件数 | 作例を見る |
 | --- | ---: | --- |
-| ポスター・タイポグラフィ | **377** | [英語で読む](README.md#category-posters-typography) |
-| キャラクターと一貫性 | **283** | [英語で読む](README.md#category-characters-consistency) |
-| ブランド・製品ビジュアル | **161** | [英語で読む](README.md#category-brand-products) |
+| ポスター・タイポグラフィ | **378** | [英語で読む](README.md#category-posters-typography) |
+| キャラクターと一貫性 | **291** | [英語で読む](README.md#category-characters-consistency) |
+| ブランド・製品ビジュアル | **162** | [英語で読む](README.md#category-brand-products) |
 | GIF・アニメーション | **95** | [英語で読む](README.md#category-gif-animation) |
-| SVG・デザイン素材 | **72** | [英語で読む](README.md#category-svg-design-assets) |
-| インフォグラフィック | **32** | [英語で読む](README.md#category-infographics) |
+| SVG・デザイン素材 | **74** | [英語で読む](README.md#category-svg-design-assets) |
+| インフォグラフィック | **33** | [英語で読む](README.md#category-infographics) |
 | インテリア・建築 | **22** | [英語で読む](README.md#category-interiors-architecture) |
 | マークアップ・部分編集 | **17** | [英語で読む](README.md#category-markup-edits) |
 
-**[👉 英語版メインページで全 1059 件の作例を見る →](README.md#all-cases)**
+**[👉 英語版メインページで全 1072 件の作例を見る →](README.md#all-cases)**
 
 [Raphael 日本語 Web ギャラリーを開く ↗](https://raphael.app/ja/gpt-image-2-6-prompts?utm_source=github&utm_medium=repository&utm_campaign=gpt_image_2_6_launch&utm_content=localized_all_cases&utm_term=ja-JP)
 
 <a id="cms-latest"></a>
 
-## 🆕 最近の追加 (930)
+## 🆕 最近の追加 (943)
 
-[最近の追加 (930) →](README.md#cms-latest)
+[最近の追加 (943) →](README.md#cms-latest)
 
 <a id="using"></a>
 
