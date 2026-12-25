@@ -58,7 +58,7 @@ Tạo ảnh miễn phí sử dụng chế độ cơ bản. Yêu cầu về tín 
 
 ## 🏷️ Duyệt theo danh mục
 
-[Tất cả (1077)](README.md#all-cases) · [Áp phích và nghệ thuật chữ (378)](README.md#category-posters-typography) · [Nhân vật và tính nhất quán (293)](README.md#category-characters-consistency) · [Hình ảnh thương hiệu và sản phẩm (164)](README.md#category-brand-products) · [GIF và hoạt ảnh (95)](README.md#category-gif-animation) · [SVG và tài nguyên thiết kế (74)](README.md#category-svg-design-assets) · [Đồ họa thông tin (33)](README.md#category-infographics) · [Nội thất và kiến trúc (23)](README.md#category-interiors-architecture) · [Đánh dấu và chỉnh sửa có mục tiêu (17)](README.md#category-markup-edits)
+[Tất cả (1082)](README.md#all-cases) · [Áp phích và nghệ thuật chữ (378)](README.md#category-posters-typography) · [Nhân vật và tính nhất quán (298)](README.md#category-characters-consistency) · [Hình ảnh thương hiệu và sản phẩm (164)](README.md#category-brand-products) · [GIF và hoạt ảnh (95)](README.md#category-gif-animation) · [SVG và tài nguyên thiết kế (74)](README.md#category-svg-design-assets) · [Đồ họa thông tin (33)](README.md#category-infographics) · [Nội thất và kiến trúc (23)](README.md#category-interiors-architecture) · [Đánh dấu và chỉnh sửa có mục tiêu (17)](README.md#category-markup-edits)
 
 <a id="contents"></a>
 
@@ -154,12 +154,12 @@ curl https://api.openai.com/v1/images/generations \
 
 | **Chỉ số** | **Số lượng** |
 | --- | --- |
-| 📝 Tổng số prompt | **1075** |
+| 📝 Tổng số prompt | **1080** |
 | ⭐ Nổi bật | **12** |
-| 🗂️ Tổng số tư liệu trong CMS | **948** |
-| 🔄 Cập nhật lần cuối | **2026-12-25 UTC 00:15:16** |
+| 🗂️ Tổng số tư liệu trong CMS | **953** |
+| 🔄 Cập nhật lần cuối | **2026-12-25 UTC 06:13:31** |
 
-<!-- cms-stats 948 2026-12-25T00:15:16Z -->
+<!-- cms-stats 953 2026-12-25T06:13:31Z -->
 
 <a id="featured"></a>
 
@@ -537,12 +537,12 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 
 ## 📋 Tất cả trường hợp
 
-Phiên bản ngôn ngữ này gồm phần giới thiệu đã dịch, hướng dẫn API nhanh, thống kê trực tiếp và toàn bộ ví dụ nổi bật. Để tránh lặp lại prompt tiếng Anh chưa dịch ở 14 tệp, hãy duyệt danh mục đầy đủ 1077 ví dụ bên dưới hoặc mở thư viện web bản địa hóa.
+Phiên bản ngôn ngữ này gồm phần giới thiệu đã dịch, hướng dẫn API nhanh, thống kê trực tiếp và toàn bộ ví dụ nổi bật. Để tránh lặp lại prompt tiếng Anh chưa dịch ở 14 tệp, hãy duyệt danh mục đầy đủ 1082 ví dụ bên dưới hoặc mở thư viện web bản địa hóa.
 
 | Danh mục | Số ví dụ | Xem ví dụ |
 | --- | ---: | --- |
 | Áp phích và nghệ thuật chữ | **378** | [Đọc bằng tiếng Anh](README.md#category-posters-typography) |
-| Nhân vật và tính nhất quán | **293** | [Đọc bằng tiếng Anh](README.md#category-characters-consistency) |
+| Nhân vật và tính nhất quán | **298** | [Đọc bằng tiếng Anh](README.md#category-characters-consistency) |
 | Hình ảnh thương hiệu và sản phẩm | **164** | [Đọc bằng tiếng Anh](README.md#category-brand-products) |
 | GIF và hoạt ảnh | **95** | [Đọc bằng tiếng Anh](README.md#category-gif-animation) |
 | SVG và tài nguyên thiết kế | **74** | [Đọc bằng tiếng Anh](README.md#category-svg-design-assets) |
@@ -550,15 +550,15 @@ Phiên bản ngôn ngữ này gồm phần giới thiệu đã dịch, hướng 
 | Nội thất và kiến trúc | **23** | [Đọc bằng tiếng Anh](README.md#category-interiors-architecture) |
 | Đánh dấu và chỉnh sửa có mục tiêu | **17** | [Đọc bằng tiếng Anh](README.md#category-markup-edits) |
 
-**[👉 Xem toàn bộ bộ sưu tập bằng tiếng Anh (đủ 1077 ví dụ) →](README.md#all-cases)**
+**[👉 Xem toàn bộ bộ sưu tập bằng tiếng Anh (đủ 1082 ví dụ) →](README.md#all-cases)**
 
 [Mở thư viện web Raphael tiếng Việt ↗](https://raphael.app/vi/gpt-image-2-6-prompts?utm_source=github&utm_medium=repository&utm_campaign=gpt_image_2_6_launch&utm_content=localized_all_cases&utm_term=vi-VN)
 
 <a id="cms-latest"></a>
 
-## 🆕 Mới thêm gần đây (948)
+## 🆕 Mới thêm gần đây (953)
 
-[Mới thêm gần đây (948) →](README.md#cms-latest)
+[Mới thêm gần đây (953) →](README.md#cms-latest)
 
 <a id="using"></a>
 
