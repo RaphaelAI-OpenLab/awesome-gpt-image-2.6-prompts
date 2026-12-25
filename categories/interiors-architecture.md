@@ -4,7 +4,7 @@
 
 [← Back to README](../README.md) · [All cases](../docs/ALL_CASES.md) · [简体中文](interiors-architecture.zh-CN.md)
 
-Total: **23** (3 curated + 20 new CMS) · Last sync: `2026-12-25 06:13:31 UTC` / `2026-12-25 14:13:31 UTC+8`
+Total: **23** (3 curated + 20 new CMS) · Last sync: `2026-12-25 15:44:10 UTC` / `2026-12-25 23:44:10 UTC+8`
 
 | # | Added / Type | Example | Author | Prompt | Original source |
 | ---: | --- | --- | --- | --- | --- |

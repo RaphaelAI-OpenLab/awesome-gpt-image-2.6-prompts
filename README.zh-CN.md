@@ -25,7 +25,7 @@
 
 | 去重案例总数 | CMS 同步记录 | 最后同步（UTC） | 最后同步（北京时间） | 完整索引 |
 | ---: | ---: | --- | --- | --- |
-| **1082** | **953** | `2026-12-25 06:13:31` | `2026-12-25 14:13:31` | [浏览全部 1082 个案例 →](docs/ALL_CASES.zh-CN.md) |
+| **1085** | **956** | `2026-12-25 15:44:10` | `2026-12-25 23:44:10` | [浏览全部 1085 个案例 →](docs/ALL_CASES.zh-CN.md) |
 
 ---
 
@@ -58,7 +58,7 @@
 
 ## 🏷️ 按分类浏览
 
-[全部 (1082)](#all-cases) · [海报与文字排版 (378)](#category-posters-typography) · [角色与一致性 (298)](#category-characters-consistency) · [品牌与商品 (164)](#category-brand-products) · [GIF 与动画 (95)](#category-gif-animation) · [SVG 与设计素材 (74)](#category-svg-design-assets) · [信息图 (33)](#category-infographics) · [室内与建筑 (23)](#category-interiors-architecture) · [标注与局部编辑 (17)](#category-markup-edits)
+[全部 (1085)](#all-cases) · [海报与文字排版 (378)](#category-posters-typography) · [角色与一致性 (298)](#category-characters-consistency) · [品牌与商品 (165)](#category-brand-products) · [GIF 与动画 (96)](#category-gif-animation) · [SVG 与设计素材 (75)](#category-svg-design-assets) · [信息图 (33)](#category-infographics) · [室内与建筑 (23)](#category-interiors-architecture) · [标注与局部编辑 (17)](#category-markup-edits)
 
 <a id="contents"></a>
 
@@ -154,14 +154,14 @@ curl https://api.openai.com/v1/images/generations \
 
 | **指标** | **数量** |
 | --- | --- |
-| 📝 提示词总数 | **1080** |
+| 📝 提示词总数 | **1083** |
 | ⭐ 精选 | **12** |
-| 🗂️ CMS 素材总数 | **953** |
-| 🔄 最后更新 | **2026年12月25日星期五 UTC 06:13:31** |
-| 📚 去重案例总数 | **1082**（158 精选 + 924 CMS 新增；29 条与精选同源合并） |
-| 📂 完整分页目录 | [全部 1082 个案例（分页直出，&lt;=96 KB）](docs/ALL_CASES.zh-CN.md) · [按分类目录](#all-cases) |
+| 🗂️ CMS 素材总数 | **956** |
+| 🔄 最后更新 | **2026年12月25日星期五 UTC 15:44:10** |
+| 📚 去重案例总数 | **1085**（158 精选 + 927 CMS 新增；29 条与精选同源合并） |
+| 📂 完整分页目录 | [全部 1085 个案例（分页直出，&lt;=96 KB）](docs/ALL_CASES.zh-CN.md) · [按分类目录](#all-cases) |
 
-<!-- cms-stats 953 2026-12-25T06:13:31Z -->
+<!-- cms-stats 956 2026-12-25T15:44:10Z -->
 
 <a id="featured"></a>
 
@@ -543,16 +543,16 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 
 | 分类 | 精选 | CMS 新增 | 合计 | 分类目录 |
 | --- | ---: | ---: | ---: | --- |
-| <a id="category-brand-products"></a>品牌与商品 | 8 | 156 | **164** | [查看分类 →](categories/brand-products.zh-CN.md) |
+| <a id="category-brand-products"></a>品牌与商品 | 8 | 157 | **165** | [查看分类 →](categories/brand-products.zh-CN.md) |
 | <a id="category-posters-typography"></a>海报与文字排版 | 9 | 369 | **378** | [查看分类 →](categories/posters-typography.zh-CN.md) |
 | <a id="category-infographics"></a>信息图 | 8 | 25 | **33** | [查看分类 →](categories/infographics.zh-CN.md) |
 | <a id="category-interiors-architecture"></a>室内与建筑 | 3 | 20 | **23** | [查看分类 →](categories/interiors-architecture.zh-CN.md) |
 | <a id="category-characters-consistency"></a>角色与一致性 | 26 | 272 | **298** | [查看分类 →](categories/characters-consistency.zh-CN.md) |
 | <a id="category-markup-edits"></a>标注与局部编辑 | 11 | 6 | **17** | [查看分类 →](categories/markup-edits.zh-CN.md) |
-| <a id="category-svg-design-assets"></a>SVG 与设计素材 | 4 | 70 | **74** | [查看分类 →](categories/svg-design-assets.zh-CN.md) |
-| <a id="category-gif-animation"></a>GIF 与动画 | 89 | 6 | **95** | [查看分类 →](categories/gif-animation.zh-CN.md) |
+| <a id="category-svg-design-assets"></a>SVG 与设计素材 | 4 | 71 | **75** | [查看分类 →](categories/svg-design-assets.zh-CN.md) |
+| <a id="category-gif-animation"></a>GIF 与动画 | 89 | 7 | **96** | [查看分类 →](categories/gif-animation.zh-CN.md) |
 
-**[👉 浏览全部 1082 个去重案例（完整分页目录）→](docs/ALL_CASES.zh-CN.md)**
+**[👉 浏览全部 1085 个去重案例（完整分页目录）→](docs/ALL_CASES.zh-CN.md)**
 
 <a id="collection"></a>
 
@@ -562,49 +562,49 @@ Recolor the striped vase inside the red circle to solid cobalt blue ceramic. Kee
 
 <a id="cms-latest"></a>
 
-## 🆕 最近收录 (953)
+## 🆕 最近收录 (956)
 
 由 GitHub Actions 从 Directus CMS 自动拉取至 `content/cms-materials.json`。图片均使用第一方 R2 外链加载不撑爆仓库，每条素材都在 `cases/cms-*/` 生成独立详情页。
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="cases/cms-a1fa9f78/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/5c96cfeb-ed62-4ac0-ae65-9d73e8af4aad.jpg" alt="星空望远镜旁的卡尔·萨根风格肖像" width="360" /></a><br /><strong><a href="cases/cms-a1fa9f78/README.zh-CN.md">星空望远镜旁的卡尔·萨根风格肖像</a></strong><br /><sub>SVG 与设计素材 · 2026-12-25 · @SethCritchley</sub><br /><sub>Using the uploaded reference image, transform ANY person, character, avatar, animal, or creature into a spectacular, hyperrealistic 3D CA…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-6e263846/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/c3edcf9c-35d2-492c-a660-cedf273e65bd.jpg" alt="《小红伞》定格动画分镜" width="360" /></a><br /><strong><a href="cases/cms-6e263846/README.zh-CN.md">《小红伞》定格动画分镜</a></strong><br /><sub>GIF 与动画 · 2026-12-25 · @HeyAbhishek</sub><br /><sub>Create a single vertical 9:16 professional stop-motion animation development board for an original emotional animated short film titled “…</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="cases/cms-ccf5aba4/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/7559b155-02e9-4703-8879-0623a10d9537.jpg" alt="红色拳击绷带训练肖像" width="360" /></a><br /><strong><a href="cases/cms-ccf5aba4/README.zh-CN.md">红色拳击绷带训练肖像</a></strong><br /><sub>品牌与商品 · 2026-12-25 · @Xaroon_x</sub><br /><sub>CREATE A VERTICAL PORTRAIT OF ME AFTER A WORKOUT. SAVE MY FACE AS ACCURATELY AS POSSIBLE FROM A SEPARATELY UPLOADED PHOTO: FEATURES, PROP…</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-a4f4eb1e/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/6dae17d7-9688-4808-8d5f-556868644cc8.jpg" alt="花边瓷盘上的粉色冰淇淋" width="360" /></a><br /><strong><a href="cases/cms-a4f4eb1e/README.zh-CN.md">花边瓷盘上的粉色冰淇淋</a></strong><br /><sub>角色与一致性 · 2026-12-25 · @DeepBlueX0</sub><br /><sub>熱門成年動漫遊戲女性角色 × 中國外銷紋章瓷 × 餐桌視覺喜劇。  每張獨立隨機抽取一位不同的熱門成年動漫或遊戲女性角色。先選她最具辨識度的一個招牌動作、能力、道具或習慣，再從這個特徵出發，設計一樁出乎意料的餐桌小事。讓她的性格或能力決定事情怎麼發生，也可以讓食客無意中惹到…</sub></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="cases/cms-4e98a9a8/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/afb709dc-2480-4d4d-b6c3-6810d4eb384d.jpg" alt="青花瓷盘上被勾住的点心" width="360" /></a><br /><strong><a href="cases/cms-4e98a9a8/README.zh-CN.md">青花瓷盘上被勾住的点心</a></strong><br /><sub>角色与一致性 · 2026-12-25 · @DeepBlueX0</sub><br /><sub>熱門成年動漫遊戲女性角色 × 中國外銷紋章瓷 × 餐桌視覺喜劇。  每張獨立隨機抽取一位不同的熱門成年動漫或遊戲女性角色。先選她最具辨識度的一個招牌動作、能力、道具或習慣，再從這個特徵出發，設計一樁出乎意料的餐桌小事。讓她的性格或能力決定事情怎麼發生，也可以讓食客無意中惹到…</sub></td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="cases/cms-bbde5db3/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/b1507080-0163-40cc-aa06-c93d5b185bdb.jpg" alt="焦糖布丁旁的紫色釉彩武者" width="360" /></a><br /><strong><a href="cases/cms-bbde5db3/README.zh-CN.md">焦糖布丁旁的紫色釉彩武者</a></strong><br /><sub>角色与一致性 · 2026-12-25 · @DeepBlueX0</sub><br /><sub>熱門成年動漫遊戲女性角色 × 中國外銷紋章瓷 × 餐桌視覺喜劇。  每張獨立隨機抽取一位不同的熱門成年動漫或遊戲女性角色。先選她最具辨識度的一個招牌動作、能力、道具或習慣，再從這個特徵出發，設計一樁出乎意料的餐桌小事。讓她的性格或能力決定事情怎麼發生，也可以讓食客無意中惹到…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-cbaa18d6/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/ce96b1be-a497-4556-a53d-2fc778b693d4.jpg" alt="纹章瓷盘上的草莓与叉子" width="360" /></a><br /><strong><a href="cases/cms-cbaa18d6/README.zh-CN.md">纹章瓷盘上的草莓与叉子</a></strong><br /><sub>角色与一致性 · 2026-12-25 · @DeepBlueX0</sub><br /><sub>熱門成年動漫遊戲女性角色 × 中國外銷紋章瓷 × 餐桌視覺喜劇。  每張獨立隨機抽取一位不同的熱門成年動漫或遊戲女性角色。先選她最具辨識度的一個招牌動作、能力、道具或習慣，再從這個特徵出發，設計一樁出乎意料的餐桌小事。讓她的性格或能力決定事情怎麼發生，也可以讓食客無意中惹到…</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="cases/cms-1840dc80/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/17a22e1f-b4bf-4e57-a4ca-27146ce00276.jpg" alt="瓷盘上的拳套与馅饼" width="360" /></a><br /><strong><a href="cases/cms-1840dc80/README.zh-CN.md">瓷盘上的拳套与馅饼</a></strong><br /><sub>角色与一致性 · 2026-12-25 · @DeepBlueX0</sub><br /><sub>熱門成年動漫遊戲女性角色 × 中國外銷紋章瓷 × 餐桌視覺喜劇。  每張獨立隨機抽取一位不同的熱門成年動漫或遊戲女性角色。先選她最具辨識度的一個招牌動作、能力、道具或習慣，再從這個特徵出發，設計一樁出乎意料的餐桌小事。讓她的性格或能力決定事情怎麼發生，也可以讓食客無意中惹到…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-ff85256a/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/aa115675-b352-4ebc-a974-7bb73f16464b.jpg" alt="金色衣帽间里的电影感人像" width="360" /></a><br /><strong><a href="cases/cms-ff85256a/README.zh-CN.md">金色衣帽间里的电影感人像</a></strong><br /><sub>室内与建筑 · 2026-12-25 · @johnAGI168</sub><br /><sub>An intimate, luminous thigh-up cinema still photograph captured at eye level inside a warmly glowing luxury walk-in dressing room, framin…</sub></td>
 </tr>
 </table>
 
 | # | 收录日期 | 案例 | 分类 | 作者 | 原始来源 |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-25 | [花边瓷盘上的粉色冰淇淋](cases/cms-a4f4eb1e/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126311879857549543) · [R2](https://awesome.raphael.app/materials/6dae17d7-9688-4808-8d5f-556868644cc8.jpg) |
-| 2 | 2026-12-25 | [青花瓷盘上被勾住的点心](cases/cms-4e98a9a8/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126311879857549543) · [R2](https://awesome.raphael.app/materials/afb709dc-2480-4d4d-b6c3-6810d4eb384d.jpg) |
-| 3 | 2026-12-25 | [焦糖布丁旁的紫色釉彩武者](cases/cms-bbde5db3/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126311879857549543) · [R2](https://awesome.raphael.app/materials/b1507080-0163-40cc-aa06-c93d5b185bdb.jpg) |
-| 4 | 2026-12-25 | [纹章瓷盘上的草莓与叉子](cases/cms-cbaa18d6/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126311879857549543) · [R2](https://awesome.raphael.app/materials/ce96b1be-a497-4556-a53d-2fc778b693d4.jpg) |
-| 5 | 2026-12-25 | [瓷盘上的拳套与馅饼](cases/cms-1840dc80/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126311879857549543) · [R2](https://awesome.raphael.app/materials/17a22e1f-b4bf-4e57-a4ca-27146ce00276.jpg) |
-| 6 | 2026-12-25 | [金色衣帽间里的电影感人像](cases/cms-ff85256a/README.zh-CN.md) | 室内与建筑 | [@johnAGI168](https://x.com/johnAGI168) | [原帖](https://x.com/johnAGI168/status/2127799697054027825) · [R2](https://awesome.raphael.app/materials/aa115675-b352-4ebc-a974-7bb73f16464b.jpg) |
-| 7 | 2026-12-24 | [拉面馆窗边的暖光人像](cases/cms-67c786e2/README.zh-CN.md) | 品牌与商品 | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [原帖](https://x.com/Goodmanprotocol/status/2135291346781184096) · [R2](https://awesome.raphael.app/materials/93c406e4-a5b0-40a2-8664-479de403a8e7.jpg) |
-| 8 | 2026-12-24 | [露天咖啡馆里的黑大衣人像](cases/cms-6075fe82/README.zh-CN.md) | 角色与一致性 | [@pictsbyai](https://x.com/pictsbyai) | [原帖](https://x.com/pictsbyai/status/2135288733322596701) · [R2](https://awesome.raphael.app/materials/d218f362-24fe-431e-88e8-8ef6d2794a24.jpg) |
-| 9 | 2026-12-24 | [鹅卵石街道上的黑大衣人像](cases/cms-f92f111a/README.zh-CN.md) | 品牌与商品 | [@pictsbyai](https://x.com/pictsbyai) | [原帖](https://x.com/pictsbyai/status/2134563957553676708) · [R2](https://awesome.raphael.app/materials/f5a8f489-73a1-41c8-8005-b0771f315789.jpg) |
-| 10 | 2026-12-24 | [瓷盘上的人先动手](cases/cms-61a6c6cb/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126311879857549543) · [R2](https://awesome.raphael.app/materials/2a6b66b7-7c64-4d00-ac2c-23d3bed694f7.jpg) |
-| 11 | 2026-12-24 | [娜美与掐丝珐琅河网](cases/cms-b35523cc/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2135926455817433130) · [R2](https://awesome.raphael.app/materials/30341b74-3c24-42e6-b4ee-10906da70272.jpg) |
-| 12 | 2026-12-24 | [满月水域的镜像剪影](cases/cms-7ebc0238/README.zh-CN.md) | 信息图 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2135720610223489444) · [R2](https://awesome.raphael.app/materials/c65eb44a-c6af-42eb-a131-526293258e5d.jpg) |
-| 13 | 2026-12-24 | [复古种子图鉴与蜂巢纸雕](cases/cms-eca928c1/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2135886169317712202) · [R2](https://awesome.raphael.app/materials/e7c46aed-66de-48c1-9077-054236d961ee.jpg) |
-| 14 | 2026-12-24 | [35 毫米胶片相机零件分解海报](cases/cms-f1e6fbf9/README.zh-CN.md) | 海报与文字排版 | [@necrophosalpha](https://x.com/necrophosalpha) | [原帖](https://x.com/necrophosalpha/status/2135558000316174404) · [R2](https://awesome.raphael.app/materials/4cf32588-423a-43d2-8431-2258b369c372.jpg) |
-| 15 | 2026-12-24 | [花墙旁的紫衣写实人像](cases/cms-048b7831/README.zh-CN.md) | 品牌与商品 | [@PromptUniverse7](https://x.com/PromptUniverse7) | [原帖](https://x.com/PromptUniverse7/status/2127773728037900658) · [R2](https://awesome.raphael.app/materials/e97c726e-254b-4002-88d0-d4e8951b4e33.jpg) |
-| 16 | 2026-12-24 | [扶墨镜的酒红衬衫人像](cases/cms-c226672d/README.zh-CN.md) | SVG 与设计素材 | [@AaqibVx](https://x.com/AaqibVx) | [原帖](https://x.com/AaqibVx/status/2132065423478981035) · [R2](https://awesome.raphael.app/materials/cca67cef-0980-4460-b7be-5a4aa9964bca.jpg) |
-| 17 | 2026-12-24 | [酒红衬衫时尚人像](cases/cms-02ac36be/README.zh-CN.md) | SVG 与设计素材 | [@AaqibVx](https://x.com/AaqibVx) | [原帖](https://x.com/AaqibVx/status/2132065423478981035) · [R2](https://awesome.raphael.app/materials/b20f9b36-5455-44f9-a137-85630cc3ee34.jpg) |
-| 18 | 2026-12-24 | [从电视屏幕爬出的粉发角色](cases/cms-08a397f9/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2132464622372581551) · [R2](https://awesome.raphael.app/materials/42a66087-4a00-4712-84a0-a6a5e19cbadc.jpg) |
-| 19 | 2026-12-24 | [落日船首张开双臂](cases/cms-cebf6c9b/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2132464622372581551) · [R2](https://awesome.raphael.app/materials/be3ae7d9-ab96-468e-a1de-0be0290227d0.jpg) |
-| 20 | 2026-12-24 | [霓虹街头摩托漂移](cases/cms-edfec0e5/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2132464622372581551) · [R2](https://awesome.raphael.app/materials/e1474cf0-b6cc-4c09-b872-d7f1538a9cb6.jpg) |
+| 1 | 2026-12-25 | [星空望远镜旁的卡尔·萨根风格肖像](cases/cms-a1fa9f78/README.zh-CN.md) | SVG 与设计素材 | [@SethCritchley](https://x.com/SethCritchley) | [原帖](https://x.com/SethCritchley/status/2119779478654312642) · [R2](https://awesome.raphael.app/materials/5c96cfeb-ed62-4ac0-ae65-9d73e8af4aad.jpg) |
+| 2 | 2026-12-25 | [《小红伞》定格动画分镜](cases/cms-6e263846/README.zh-CN.md) | GIF 与动画 | [@HeyAbhishek](https://x.com/HeyAbhishek) | [原帖](https://x.com/HeyAbhishek/status/2134986536370455025) · [R2](https://awesome.raphael.app/materials/c3edcf9c-35d2-492c-a660-cedf273e65bd.jpg) |
+| 3 | 2026-12-25 | [红色拳击绷带训练肖像](cases/cms-ccf5aba4/README.zh-CN.md) | 品牌与商品 | [@Xaroon_x](https://x.com/Xaroon_x) | [原帖](https://x.com/Xaroon_x/status/2132102061449703759) · [R2](https://awesome.raphael.app/materials/7559b155-02e9-4703-8879-0623a10d9537.jpg) |
+| 4 | 2026-12-25 | [花边瓷盘上的粉色冰淇淋](cases/cms-a4f4eb1e/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126311879857549543) · [R2](https://awesome.raphael.app/materials/6dae17d7-9688-4808-8d5f-556868644cc8.jpg) |
+| 5 | 2026-12-25 | [青花瓷盘上被勾住的点心](cases/cms-4e98a9a8/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126311879857549543) · [R2](https://awesome.raphael.app/materials/afb709dc-2480-4d4d-b6c3-6810d4eb384d.jpg) |
+| 6 | 2026-12-25 | [焦糖布丁旁的紫色釉彩武者](cases/cms-bbde5db3/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126311879857549543) · [R2](https://awesome.raphael.app/materials/b1507080-0163-40cc-aa06-c93d5b185bdb.jpg) |
+| 7 | 2026-12-25 | [纹章瓷盘上的草莓与叉子](cases/cms-cbaa18d6/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126311879857549543) · [R2](https://awesome.raphael.app/materials/ce96b1be-a497-4556-a53d-2fc778b693d4.jpg) |
+| 8 | 2026-12-25 | [瓷盘上的拳套与馅饼](cases/cms-1840dc80/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126311879857549543) · [R2](https://awesome.raphael.app/materials/17a22e1f-b4bf-4e57-a4ca-27146ce00276.jpg) |
+| 9 | 2026-12-25 | [金色衣帽间里的电影感人像](cases/cms-ff85256a/README.zh-CN.md) | 室内与建筑 | [@johnAGI168](https://x.com/johnAGI168) | [原帖](https://x.com/johnAGI168/status/2127799697054027825) · [R2](https://awesome.raphael.app/materials/aa115675-b352-4ebc-a974-7bb73f16464b.jpg) |
+| 10 | 2026-12-24 | [拉面馆窗边的暖光人像](cases/cms-67c786e2/README.zh-CN.md) | 品牌与商品 | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [原帖](https://x.com/Goodmanprotocol/status/2135291346781184096) · [R2](https://awesome.raphael.app/materials/93c406e4-a5b0-40a2-8664-479de403a8e7.jpg) |
+| 11 | 2026-12-24 | [露天咖啡馆里的黑大衣人像](cases/cms-6075fe82/README.zh-CN.md) | 角色与一致性 | [@pictsbyai](https://x.com/pictsbyai) | [原帖](https://x.com/pictsbyai/status/2135288733322596701) · [R2](https://awesome.raphael.app/materials/d218f362-24fe-431e-88e8-8ef6d2794a24.jpg) |
+| 12 | 2026-12-24 | [鹅卵石街道上的黑大衣人像](cases/cms-f92f111a/README.zh-CN.md) | 品牌与商品 | [@pictsbyai](https://x.com/pictsbyai) | [原帖](https://x.com/pictsbyai/status/2134563957553676708) · [R2](https://awesome.raphael.app/materials/f5a8f489-73a1-41c8-8005-b0771f315789.jpg) |
+| 13 | 2026-12-24 | [瓷盘上的人先动手](cases/cms-61a6c6cb/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2126311879857549543) · [R2](https://awesome.raphael.app/materials/2a6b66b7-7c64-4d00-ac2c-23d3bed694f7.jpg) |
+| 14 | 2026-12-24 | [娜美与掐丝珐琅河网](cases/cms-b35523cc/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2135926455817433130) · [R2](https://awesome.raphael.app/materials/30341b74-3c24-42e6-b4ee-10906da70272.jpg) |
+| 15 | 2026-12-24 | [满月水域的镜像剪影](cases/cms-7ebc0238/README.zh-CN.md) | 信息图 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2135720610223489444) · [R2](https://awesome.raphael.app/materials/c65eb44a-c6af-42eb-a131-526293258e5d.jpg) |
+| 16 | 2026-12-24 | [复古种子图鉴与蜂巢纸雕](cases/cms-eca928c1/README.zh-CN.md) | 角色与一致性 | [@DeepBlueX0](https://x.com/DeepBlueX0) | [原帖](https://x.com/DeepBlueX0/status/2135886169317712202) · [R2](https://awesome.raphael.app/materials/e7c46aed-66de-48c1-9077-054236d961ee.jpg) |
+| 17 | 2026-12-24 | [35 毫米胶片相机零件分解海报](cases/cms-f1e6fbf9/README.zh-CN.md) | 海报与文字排版 | [@necrophosalpha](https://x.com/necrophosalpha) | [原帖](https://x.com/necrophosalpha/status/2135558000316174404) · [R2](https://awesome.raphael.app/materials/4cf32588-423a-43d2-8431-2258b369c372.jpg) |
+| 18 | 2026-12-24 | [花墙旁的紫衣写实人像](cases/cms-048b7831/README.zh-CN.md) | 品牌与商品 | [@PromptUniverse7](https://x.com/PromptUniverse7) | [原帖](https://x.com/PromptUniverse7/status/2127773728037900658) · [R2](https://awesome.raphael.app/materials/e97c726e-254b-4002-88d0-d4e8951b4e33.jpg) |
+| 19 | 2026-12-24 | [扶墨镜的酒红衬衫人像](cases/cms-c226672d/README.zh-CN.md) | SVG 与设计素材 | [@AaqibVx](https://x.com/AaqibVx) | [原帖](https://x.com/AaqibVx/status/2132065423478981035) · [R2](https://awesome.raphael.app/materials/cca67cef-0980-4460-b7be-5a4aa9964bca.jpg) |
+| 20 | 2026-12-24 | [酒红衬衫时尚人像](cases/cms-02ac36be/README.zh-CN.md) | SVG 与设计素材 | [@AaqibVx](https://x.com/AaqibVx) | [原帖](https://x.com/AaqibVx/status/2132065423478981035) · [R2](https://awesome.raphael.app/materials/b20f9b36-5455-44f9-a137-85630cc3ee34.jpg) |
 
-上方展示最新 20 / 953 条 CMS 同步素材；完整记录请查看[分页总索引](docs/ALL_CASES.zh-CN.md)或 [`content/cms-materials.json`](content/cms-materials.json)。
+上方展示最新 20 / 956 条 CMS 同步素材；完整记录请查看[分页总索引](docs/ALL_CASES.zh-CN.md)或 [`content/cms-materials.json`](content/cms-materials.json)。
 
 <a id="using"></a>
 

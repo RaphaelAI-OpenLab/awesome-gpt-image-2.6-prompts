@@ -4,7 +4,7 @@
 
 [← Back to README](../README.md) · [All cases](../docs/ALL_CASES.md) · [简体中文](posters-typography.zh-CN.md)
 
-Total: **378** (9 curated + 369 new CMS) · Last sync: `2026-12-25 06:13:31 UTC` / `2026-12-25 14:13:31 UTC+8`
+Total: **378** (9 curated + 369 new CMS) · Last sync: `2026-12-25 15:44:10 UTC` / `2026-12-25 23:44:10 UTC+8`
 
 Page 1 of 5 · [Next →](posters-typography-page-2.md)
 
